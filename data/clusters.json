@@ -208,7 +208,7 @@
      "title": "Month-End Close: A Checklist for Small Business Books",
      "intent": "Run a monthly close: the steps and checklist to finalize a month's books",
      "angle": "Numbered close checklist (reconcile, review AR/AP, accruals, adjusting entries, review P&L and balance sheet, lock the period) with how long each step takes and which ranked tools offer period locking/closing dates (vendor docs fetched that day). One sentence + link for reconciliation, AR, AP rather than repeating them.",
-     "status": "todo",
+     "status": "done",
      "url": "/guides/month-end-close/",
      "target_keyword": "month end close",
      "bing_3m": null,
@@ -216,7 +216,8 @@
      "google_us_range": null,
      "google_us_est": null,
      "kd": 72,
-     "priority": null
+     "priority": null,
+     "date": "2026-11-29"
     },
     {
      "slug": "balance-sheet",

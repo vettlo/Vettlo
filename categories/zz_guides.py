@@ -2563,3 +2563,143 @@ guide_page({
         ("QuickBooks Online pricing", "https://quickbooks.intuit.com/pricing/"),
     ],
 })
+
+
+# ---------- Month-end close (supporting article for the accounting pillar)
+# Lock/close settings from vendor help pages fetched Nov 29, 2026 (QuickBooks "Lock your books" updated Sep 15, 2026;
+# "Edit your closed books" updated Aug 5, 2026; Zoho Books Transaction Locking; FreshBooks Financial Lock).
+# The QuickBooks entry plan and price come from ACC and data/review_depth.json, so they follow the daily refresh.
+_mc_steps = [
+    # (step, what to do, done when, suggested business day)
+    ("Record the month's transactions",
+     "Enter every invoice, sales receipt, bill and expense dated in the month, and clear the bank feed queue so nothing waits uncategorized.",
+     "No uncategorized income or expense items and no unmatched bank feed lines for the month", 1),
+    ("Reconcile bank and card accounts",
+     "Match every cash and credit card account to its statement balance for the last day of the month.",
+     "Each account shows a zero difference to the statement", 2),
+    ("Review accounts receivable",
+     "Run the A/R aging, apply customer payments to the right invoices and follow up on overdue ones.",
+     "Aging total equals the A/R balance on the balance sheet", 2),
+    ("Review accounts payable",
+     "Run the A/P aging, enter any bills received but not yet recorded, and check nothing was paid twice.",
+     "Aging total equals the A/P balance on the balance sheet", 2),
+    ("Post adjusting entries (accrual books)",
+     "Record depreciation, prepaid expenses used up in the month, and expenses incurred but not yet billed.",
+     "Recurring adjustments are posted and dated the last day of the month", 3),
+    ("Check balance sheet accounts",
+     "Tie loans, sales tax payable, payroll liabilities and inventory to statements, filings or counts; clear suspense and undeposited-funds balances.",
+     "Each balance sheet account has a reason for its balance", 3),
+    ("Review the profit and loss",
+     "Compare the month with the prior month and the same month last year and investigate any line that moved unexpectedly.",
+     "Every large change has an explanation", 4),
+    ("Lock the period",
+     "Set the closing or lock date in your accounting software to the last day of the month.",
+     "The software warns, asks for a password or blocks edits dated in the closed month", 5),
+]
+_mc_rows = "".join(f"<tr><td>{i}</td><td>{s}</td><td>{d}</td><td>{day}</td></tr>" for i, (s, w, d, day) in enumerate(_mc_steps, 1))
+_mc_ol = "".join(f"<li><b>{s}.</b> {w}</li>" for s, w, d, day in _mc_steps)
+_mc_n = len(_mc_steps)
+_mc_days = max(day for *_r, day in _mc_steps)
+_mc_qb_plan = _ac_depth.get("QuickBooks Online", {}).get("plans", [[None]])[0][0] if "quickbooks" in _ac else None
+_mc_qb_price = _ac["quickbooks"]["price"] if "quickbooks" in _ac else ""
+_mc_rv = lambda k: f'<a href="/tools/{_tslug(_ac[k]["name"])}-review/">{_ac[k]["name"]}</a>' if k in _ac else ""
+_mc_lock = [
+    ("quickbooks", "Close the books (closing date)",
+     "Settings &gt; Account and settings &gt; Advanced &gt; Accounting &gt; Edit, then turn on Close the books",
+     "Primary or company admin",
+     "Warn before changes, or warn and require a password",
+     "Exceptions to Closing Date report lists changes made to closed periods"),
+    ("zohobooks", "Transaction Locking",
+     "Accountant &gt; Transaction Locking",
+     "Not stated on the help page",
+     "Blocks adding, editing or deleting transactions dated before the lock date; lock by module (Sales, Purchases, Banking, Accounts) or all at once, with a required reason",
+     "Unlock, or Unlock Partially for a set period; partial unlock isn't available if you track inventory items"),
+    ("freshbooks", "Financial Lock",
+     "Settings &gt; Accounting preferences &gt; Advanced Preferences &gt; Accounting, then the Financial Lock toggle",
+     "Business owner or Accountant - Full Access user",
+     "Blocks edits to invoices, payments, bills, expenses, credits, other income and manual journal entries in the locked period",
+     "Can be unlocked at any time; the lock date defaults to your fiscal year end the first time"),
+]
+_mc_lock_rows = "".join(f"<tr><td>{_mc_rv(k)}</td><td>{f}</td><td>{p}</td><td>{who}</td><td>{eff}</td><td>{re_}</td></tr>" for k, f, p, who, eff, re_ in _mc_lock if k in _ac)
+_mc_lock_n = sum(1 for k, *_r in _mc_lock if k in _ac)
+
+guide_page({
+    "slug": "month-end-close", "crumb": "Month-end close", "dept": "Finance", "cats": ["best-accounting-software"],
+    "date": "2026-11-29", "kicker": "How-to",
+    "title": "Month-End Close: A Checklist for Small Business Books",
+    "seo_title": "Month-End Close Checklist for Small Business Books | Vettlo",
+    "desc": "Month-end close checklist for small business books: 8 steps in order, a 5-day schedule and how to lock the month in QuickBooks, Zoho Books or FreshBooks.",
+    "card": f"An {_mc_n}-step month-end close checklist, a {_mc_days}-day schedule and how three accounting tools lock a closed period.",
+    "answer": ("A month-end close is the routine of finishing a month's books so its numbers are complete, correct and can't change by accident: record every transaction, reconcile bank and card accounts, review receivables and payables, post adjusting entries, review the reports, then lock the period. "
+               f"For a small business on accounting software, the {_mc_n} steps below fit comfortably into the first {_mc_days} business days of the next month, and the lock date in QuickBooks Online, Zoho Books or FreshBooks keeps the closed month from moving afterwards."),
+    "sections": [
+        ("what", "What is the month-end close?", f"""<p>The month-end close (also called closing the books or the monthly close) is the set of checks you run after a month ends to make its books final. Once it's done, the month's profit and loss and balance sheet are numbers you can rely on for decisions, loan applications, sales tax returns and, at year end, your tax return.</p>
+<p>The accounting software in our <a href="{_ac_cat}">ranking of the best accounting software for small businesses</a> does the arithmetic, but it can't tell whether a bill is missing or a deposit was booked twice. The close is where a person catches those things, every month, before they pile up.</p>
+<p>It's easy to confuse the close with the tasks inside it:</p>
+<div class="table-wrap"><table><thead><tr><th>Term</th><th>What it means</th><th>How often</th></tr></thead><tbody>
+<tr><td>Bank reconciliation</td><td>Matching one bank or card account to its statement</td><td>Monthly, per account; one step of the close</td></tr>
+<tr><td>Month-end close</td><td>All the checks that make a month final, ending with locking the period</td><td>Monthly</td></tr>
+<tr><td>Year-end close</td><td>The twelfth month-end close plus annual tasks: net income moves to retained earnings and the year is handed to your tax preparer</td><td>Once a year</td></tr>
+</tbody></table></div>"""),
+        ("checklist", f"Month-end close checklist: {_mc_n} steps in order", f"""<p>Work through the close in this order, because each step relies on the one before it: adjusting entries only make sense once the cash accounts are reconciled, and the reports are only worth reviewing once the adjustments are in.</p>
+<ol>{_mc_ol}</ol>
+<p>Several steps have their own guides, so this checklist doesn't repeat them:</p>
+<ul>
+<li>For matching accounts to statements and fixing differences, see the <a href="/guides/bank-reconciliation/">bank reconciliation guide</a>.</li>
+<li>For the aging report and collections, see <a href="/guides/accounts-receivable/">what accounts receivable is and how to manage it</a>; for bills, the <a href="/guides/accounts-payable-process/">accounts payable process</a>.</li>
+<li>Adjusting entries apply to accrual books; <a href="/guides/cash-vs-accrual-accounting/">cash vs accrual accounting</a> explains why cash-basis books need fewer of them.</li>
+<li>For reading the month's results line by line, see <a href="/guides/profit-and-loss-statement/">how to read a profit and loss statement</a>.</li>
+</ul>
+<p class="small muted">General bookkeeping guidance, not accounting or tax advice. Your accountant may add steps for payroll, inventory or sales tax.</p>"""),
+        ("schedule", "How long should a month-end close take?", f"""<p>For a small business with one or two bank accounts and books kept up during the month, a close can realistically be planned around the first {_mc_days} business days of the next month. The table below is a suggested schedule, not a benchmark: a business that leaves a month of transactions uncategorized will need longer, and one that categorizes weekly may finish in a day or two.</p>
+<div class="table-wrap"><table><thead><tr><th>#</th><th>Step</th><th>Done when</th><th>Target business day</th></tr></thead><tbody>{_mc_rows}</tbody></table></div>
+<p>Two habits shorten the close more than anything else:</p>
+<ul>
+<li><b>Categorize as you go.</b> Clearing the bank feed weekly turns step 1 from a day's work into a quick check.</li>
+<li><b>Wait for statements, not for perfection.</b> Reconciliation needs the month-end statement balance, which usually arrives in the first few days of the month. Do the other steps while you wait.</li>
+</ul>
+<p>If an accountant or bookkeeper does your close, agree on the target day up front, and give them their own login so they don't need yours. Many plans include free accountant access; our <a href="/guides/accounting-software-cost/">accounting software cost guide</a> covers what each plan includes.</p>"""),
+        ("lock", "How do you lock a closed month in accounting software?", f"""<p>Lock the month by setting a closing or lock date equal to its last day; transactions dated on or before it then can't be changed without a warning, a password or an unlock. Here's how {_mc_lock_n} of the tools in our ranking describe the setting in their help centers:</p>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Feature</th><th>Where</th><th>Who can set it</th><th>What it does</th><th>Changing a closed period</th></tr></thead><tbody>{_mc_lock_rows}</tbody></table></div>
+<p class="small muted">From vendor help pages checked Nov 29, 2026. Menu labels can change between versions.</p>
+<h3>How to close the books in QuickBooks Online</h3>
+<ol>
+<li>Sign in as the primary admin or a company admin.</li>
+<li>Go to Settings, then Account and settings, and select the Advanced tab.</li>
+<li>In the Accounting section, select Edit and turn on Close the books.</li>
+<li>Enter the Closing date, usually the last day of the month you just closed.</li>
+<li>Choose Allow changes after viewing a warning, or Allow changes after viewing a warning and entering password, then Save.</li>
+</ol>
+<p>{f"Intuit's help page lists the setting for every QuickBooks Online plan from {_mc_qb_plan} ({_mc_qb_price}) up, so you don't need a higher tier to lock your books. " if _mc_qb_plan else ""}Intuit recommends reconciling your accounts up to the closing date and reviewing inventory quantities before you set it. Each month, move the date forward. The password option is the safer choice when several people work in the books, because a warning alone can be clicked past. For QuickBooks problems that can surface during a close, see <a href="/guides/quickbooks-bank-feed-not-updating/">QuickBooks bank feed not updating</a> and <a href="/guides/undo-reconciliation-quickbooks-online/">how to undo a reconciliation in QuickBooks Online</a>.</p>
+<h3>Zoho Books and FreshBooks</h3>
+<p>Zoho Books lets you lock modules separately, so you could lock sales and banking while the purchases side is still being reviewed, or lock everything at once. Each lock needs a reason, and Zoho Books won't lock a period whose inventory runs negative at any location. FreshBooks applies one lock date to the whole set of books; its help page says the Financial Lock is meant for closing the books after a fiscal period, especially after tax filing. Neither help page names a plan requirement.</p>"""),
+        ("reopen", "What if you find a mistake in a closed month?", f"""<p>If the closed month hasn't been reported to anyone yet, unlock it, fix the error, re-run the checks it touches and lock it again. If its numbers were already used for a sales tax return, a lender or a tax filing, ask your accountant whether to correct it in the closed month or record an adjustment in the current one instead.</p>
+<p>Whichever way you go, leave a trail:</p>
+<ul>
+<li><b>QuickBooks Online:</b> the Exceptions to Closing Date report (Reports, then Standard reports) shows changes made to transactions dated on or before the closing date. Review it at the start of each close.</li>
+<li><b>Zoho Books:</b> use Unlock Partially for just the affected dates rather than unlocking everything, then disable the partial unlock when you're done. The help page notes you must also unlock any other module the change affects.</li>
+<li><b>FreshBooks:</b> switch off Financial Lock, make the change, then turn it back on with the same lock date.</li>
+</ul>
+<p>A change to a reconciled month usually breaks that month's bank reconciliation too, so re-check the reconciliation after any edit. Our <a href="/guides/general-ledger/">general ledger guide</a> explains how one edited entry flows through to every report.</p>"""),
+        ("year-end", "How is the year-end close different?", """<p>The year-end close is the last month-end close of your fiscal year plus a few annual tasks. Accounting software moves the year's net income into retained earnings for you, so there's no manual closing entry to post.</p>
+<ul>
+<li><b>Retained earnings roll over automatically.</b> Intuit says that when a new fiscal year starts, QuickBooks Online moves last year's net income to the retained earnings account on the balance sheet. FreshBooks' Financial Lock help page says the same about its own books.</li>
+<li><b>Lock the year after your accountant finishes,</b> not before: adjusting entries for the tax return are often posted weeks after the year ends. FreshBooks' Financial Lock, for example, is meant to be set after tax filing.</li>
+<li><b>Review the chart of accounts</b> before the new year starts, while merging or renaming accounts is easiest; see our <a href="/guides/chart-of-accounts/">chart of accounts guide</a>.</li>
+</ul>
+<p class="small muted">General guidance, not tax advice. Your fiscal year and filing deadlines depend on your business structure.</p>"""),
+    ],
+    "faqs": [
+        ("What is the difference between month-end close and year-end close?", "The month-end close makes one month's books final: transactions recorded, accounts reconciled, adjustments posted, reports reviewed and the period locked. The year-end close is the last of those for the fiscal year, plus annual work such as handing the books to your tax preparer; accounting software moves the year's net income into retained earnings automatically."),
+        ("Do I need to close the books if I use cash-basis accounting?", "Yes, though the close is shorter. Cash-basis books still need every bank and card account reconciled, transactions categorized and reports reviewed, and locking the month still protects it from accidental edits. Most adjusting entries for accruals and prepaid expenses only apply to accrual books."),
+        ("How do I close a month in QuickBooks Online?", "As a primary or company admin, go to Settings, Account and settings, Advanced, then Edit in the Accounting section. Turn on Close the books, enter the last day of the month as the closing date, choose whether changes need a warning or a password, and save. Move the date forward each month."),
+        ("Can I edit a transaction after closing the books?", "Yes, with permission. QuickBooks Online asks for a warning confirmation or a password depending on your setting and records the change on the Exceptions to Closing Date report; Zoho Books and FreshBooks require you to unlock the period first. Re-check that month's bank reconciliation after any change."),
+    ],
+    "sources": [
+        ("QuickBooks: Lock your books in QuickBooks Online", "https://quickbooks.intuit.com/learn-support/en-us/help-article/close-books/close-books-quickbooks-online/L59LelyPM_US_en_US"),
+        ("QuickBooks: Edit your closed books in QuickBooks", "https://quickbooks.intuit.com/learn-support/en-us/help-article/customer-company-settings/edit-closed-books/L76xHuaZ5_US_en_US"),
+        ("Zoho Books: Transaction Locking", "https://www.zoho.com/en-ng/books/help/accountant/transaction-lock.html"),
+        ("FreshBooks support: What is financial lock?", "https://support.freshbooks.com/hc/en-us/articles/360061299751"),
+        ("QuickBooks Online pricing", "https://quickbooks.intuit.com/pricing/"),
+    ],
+})
