@@ -57,6 +57,7 @@ TC = {
         },
         "lark": {
             "name": "Lark", "short": "Lark", "url": "https://www.larksuite.com/?utm_source=external_mentions",
+            "alt_detail": True,
             "bf": "Best for chat, docs and meetings in one workspace",
             "price": "$6/user/mo", "price_note": "Basic, billed annually; Pro $12 adds group meetings", "trial": "Free Starter plan (up to 20 users, 18 months of history)", "trial_short": "Free plan",
             "g2": ("4.5", "179", "https://www.g2.com/products/lark-lark/reviews"),

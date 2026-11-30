@@ -166,6 +166,8 @@ def alternatives_page(cat, target, slug, lede, reasons, picks, faqs, related):
     ref = tools[target]
     rows = (f'<tr class="ref"><td><b>{ref["name"]}</b> <span class="small muted">(for reference)</span></td><td>{_cap(ref["bf"].replace("Best for ", ""))}</td><td class="num">{ref["price"]}</td><td>{ref["trial_short"]}</td><td class="num"><b>{cat_score(cat, target)}</b>/100</td></tr>'
             + "".join(f'<tr><td><a href="#{k}"><b>{tools[k]["name"]}</b></a></td><td>{fit}</td><td class="num">{tools[k]["price"]}</td><td>{tools[k]["trial_short"]}</td><td class="num"><b>{cat_score(cat, k)}</b>/100</td></tr>' for k, fit, _, _ in picks))
+    for i, (k, fit, gain, lose) in enumerate(picks, 1):
+        ALT_FEATURES.setdefault(tools[k]["name"], []).append((url, tname, i, gain, lose))
     cards = []
     for i, (k, fit, gain, lose) in enumerate(picks, 1):
         t = tools[k]
@@ -206,6 +208,7 @@ def alternatives_page(cat, target, slug, lede, reasons, picks, faqs, related):
 
 
 CATEGORY_PAGES = []  # (url, title, blurb, kind) collected for hubs and llms.txt
+ALT_FEATURES = {}  # tool name -> [(alternatives url, target name, position, gain, give-up)]
 BADGES = []  # (category, slug, tool id, tool name, rank) for /badges/
 CLUSTER = {}  # category slug -> [(url, title, kind)] supporting pages (alternatives, comparisons)
 SCOREBOARD = []  # (category, top tool, score, url, tools scored) for the home scoreboard
@@ -637,6 +640,7 @@ def review_pages(cats):
             links += COMPARES.get(f"{c['slug']}:{kk}", [])
             links += [(h, x) for h, x in c["tools"][kk].get("links", [])]
             links.append((f"/tools/{c['slug']}/", f"Best {_noun(c)}"))
+        links += [(u, f"Best {tn} alternatives") for u, tn, _, _, _ in ALT_FEATURES.get(name, [])]
         seen, lis = set(), ""
         for h, x in links:
             if h not in seen:
@@ -665,10 +669,10 @@ def review_pages(cats):
 {_depth_html(name, dd) if dd else ""}
 <section id="score"><h2>How we scored {name}</h2>{bd}<p class="small muted">Each criterion is rated 0 to 5 and weighted for the category. See our <a href="/methodology/">methodology</a>.</p></section>
 <section id="compare"><h2>How {name} compares</h2><div class="table-wrap"><table><thead><tr><th>#</th><th>Tool</th><th>Best for</th><th>Starting price</th><th>Score</th></tr></thead><tbody>{comp_rows}</tbody></table></div></section>
-<section class="prose"><h2>Alternatives and comparisons</h2><ul>{lis}</ul></section>
+{_alt_vs_html(name, t)}<section class="prose"><h2>Alternatives and comparisons</h2><ul>{lis}</ul></section>
 <section id="faq"><h2>{name} FAQ</h2><div>{_faq(faqs)}</div></section>
 {_author_box()}
-</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><a href="#answer">Short answer</a><a href="#overview">Overview</a><a href="#pros-cons">Pros and cons</a><a href="#pricing">Pricing</a>{'<a href="#plans">Plans</a><a href="#which-plan">Which plan</a>' if dd.get("plans") else ""}<a href="#score">Score</a><a href="#compare">Compared</a><a href="#faq">FAQ</a></nav></div></div>
+</div><nav class="toc" aria-label="On this page"><span class="label">On this page</span><a href="#answer">Short answer</a><a href="#overview">Overview</a><a href="#pros-cons">Pros and cons</a><a href="#pricing">Pricing</a>{'<a href="#plans">Plans</a><a href="#which-plan">Which plan</a>' if dd.get("plans") else ""}<a href="#score">Score</a><a href="#compare">Compared</a>{'<a href="#vs">Vs alternatives</a>' if t.get("alt_detail") and ALT_FEATURES.get(name) else ""}<a href="#faq">FAQ</a></nav></div></div>
 {newsletter()}"""
         ld = _ld(h1, url, date, crumbs, [], faqs)
         item = _software_ld(name, t)
@@ -682,6 +686,19 @@ def review_pages(cats):
              f"{name} review: {s0}/100 in our {_noun(cat)} ranking. {_price_sentence(t)} Pros, cons, who it's for and the best alternatives."[:300],
              body, cur="/reviews/", ptype="article", jsonld=ld)
         CATEGORY_PAGES.append((url, f"{name} Review", f"{name}'s pricing, pros, cons and score, from our {_noun(cat)} ranking.", "Review"))
+
+
+def _alt_vs_html(name, t):
+    """For tools flagged alt_detail, show how they compare with each tool whose alternatives page features them."""
+    feats = ALT_FEATURES.get(name, []) if t.get("alt_detail") else []
+    if not feats:
+        return ""
+    parts = []
+    for u, tn, pos, gain, lose in feats:
+        parts.append(f'<h3>{name} vs {tn}</h3><p class="small muted">{name} is #{pos} in our <a href="{u}">best {tn} alternatives</a>.</p>'
+                     f'<div class="pc"><div class="pros"><h4>What you gain over {tn}</h4><ul>{"".join(f"<li>{g}</li>" for g in gain)}</ul></div>'
+                     f'<div class="cons"><h4>What you give up</h4><ul>{"".join(f"<li>{l}</li>" for l in lose)}</ul></div></div>')
+    return f'<section id="vs" class="prose"><h2>{name} compared with {" and ".join(tn for _, tn, *_ in feats)}</h2>{"".join(parts)}</section>\n'
 
 
 def insert_review_links():
