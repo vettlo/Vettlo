@@ -8,11 +8,11 @@ PM = {
     "desc": "The best project management software for teams, compared on planning views, automation, reporting, ease of use and real per-seat price, including which plan unlocks Gantt charts.",
     "intro": [
         "Project management software is where a team agrees on what's being done, by whom and by when. The tools look alike in a demo; the differences show up in which plan unlocks timelines, how many automations you get, and whether people outside the core team will actually use it.",
-        "We scored seven tools on six weighted criteria. Pay attention to the plan each feature sits on: Gantt and timeline views, portfolios and automations are often one or two tiers above the entry price.",
+        "We scored eight tools on six weighted criteria. Pay attention to the plan each feature sits on: Gantt and timeline views, portfolios and automations are often one or two tiers above the entry price.",
     ],
     "criteria": [("Planning views", 25), ("Workflow automation", 15), ("Reporting & portfolios", 15),
                  ("Collaboration & ease of use", 20), ("Integrations", 10), ("Price & value", 15)],
-    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page, re-checked on Nov 10, 2026, billed annually where shown. Basecamp charges a flat monthly fee rather than per user.",
+    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page, re-checked on Nov 10, 2026, billed annually where shown. Basecamp charges a flat monthly fee rather than per user. Lark's prices were checked on Nov 30, 2026.",
     "tools": {
         "asana": {
             "name": "Asana", "short": "Asana", "url": "https://asana.com/",
@@ -49,7 +49,7 @@ PM = {
             "scores": [4.5, 4, 4, 5, 4, 3.5],
             "what": "monday work management runs projects on colorful, customizable boards. Timeline and Gantt views and 250 automation actions a month start on Standard ($12); Pro ($19) raises that to 25,000 and adds time tracking and private boards.",
             "who": "Teams with many non-technical members who need a tool people will adopt without training.",
-            "why": "It's the easiest tool here to roll out across a whole company, with the highest G2 rating among these seven from a large review base.",
+            "why": "It's the easiest tool here to roll out across a whole company, with the highest G2 rating among these eight from a large review base.",
             "pros": ["Very easy to adopt, with 200+ templates", "Unlimited free viewers on paid plans", "Rated 4.7/5 on G2 from 17,000+ reviews"],
             "cons": ["Gantt and automations need Standard or higher", "Paid plans start from 3 seats", "Automation actions are capped per month below Enterprise"],
             "skip": "You're a team of one or two who only needs a simple task board.",
@@ -93,6 +93,19 @@ PM = {
             "pros": ["Learn it in minutes", "Cheapest paid plan on this list", "Unlimited Power-Ups per board, even on Free"],
             "cons": ["Timeline and calendar views need Premium", "Light on reporting and portfolio management"],
             "skip": "You manage dependencies, budgets or many projects at once.",
+        },
+        "lark": {
+            "name": "Lark", "short": "Lark", "url": "https://www.larksuite.com/?utm_source=external_mentions",
+            "bf": "Best for tracking work next to chat and docs",
+            "price": "$6/user/mo", "price_note": "Basic, billed annually; Pro $12 raises automations to 50,000 a month", "trial": "Free Starter plan (up to 20 users)", "trial_short": "Free plan",
+            "g2": ("4.5", "179", "https://www.g2.com/products/lark-lark/reviews"),
+            "scores": [3, 4, 3.5, 4, 3, 4.5],
+            "what": "Lark is a work suite that tracks projects in Base, a no-code database with dashboards and automations, next to its own chat, docs, wiki, calendar and meetings. The free Starter plan covers up to 20 users with 1,000 automations a month and 2,000 rows per table; Basic ($6 per user billed annually) raises the limit to 500 users, and Pro ($12) adds 50,000 automations a month and 20,000 rows per table.",
+            "who": "Small teams that want project tracking, team chat and documents in one free or low-cost app.",
+            "why": "The free plan covers 20 users and includes 1,000 automations a month, and project records sit next to the chat and documents that explain them.",
+            "pros": ["Free plan for up to 20 users with 1,000 automations a month", "Chat, docs, wiki and meetings in the same workspace", "Basic plan from $6 per user billed annually"],
+            "cons": ["Base is a general no-code database, so project views take more setup than a dedicated tool", "Tables are capped at 2,000 rows on Starter and Basic", "Group video meetings need Pro ($12)"],
+            "skip": "You want a dedicated project tool with portfolios and resource planning out of the box.",
         },
         "basecamp": {
             "name": "Basecamp", "short": "Basecamp", "url": "https://basecamp.com/",
@@ -150,7 +163,7 @@ alternatives_page(PM, "asana", "best-asana-alternatives",
      ("Which Asana alternative has the best free plan?", "ClickUp's Free Forever plan has unlimited tasks, and Trello's free plan covers 10 collaborators per Workspace, versus 2 users on Asana's free plan.")],
     [("/tools/best-project-management-software/", "Best project management software"), ("/best-tools/", "All categories")])
 
-alternatives_page(dict(PM, date="2026-11-06", price_footnote="Starting prices are the cheapest paid plan on each vendor's pricing page on Nov 6, 2026, billed annually where shown."), "monday", "best-monday-alternatives",
+alternatives_page(dict(PM, date="2026-11-06", price_footnote="Starting prices are the cheapest paid plan on each vendor's pricing page on Nov 6, 2026 (Lark on Nov 30, 2026), billed annually where shown."), "monday", "best-monday-alternatives",
     "monday.com is the easiest project management tool on our list to roll out across a company, but its pricing is built around seats and tiers. Teams look elsewhere when the 3-seat minimum or the 3-board free plan doesn't fit, when 250 automation actions a month on Standard run out, or when they need portfolios and resource planning without an Enterprise quote.",
     [("3-seat minimum.", "Paid plans start from 3 seats, so a team of one or two pays for seats it doesn't use; the free plan stops at 2 seats and 3 boards."),
      ("Basic has no timeline or automations.", "Timeline and Gantt views and automations start on Standard at $12 per seat billed annually, not on the $9 Basic plan."),
@@ -171,7 +184,10 @@ alternatives_page(dict(PM, date="2026-11-06", price_footnote="Starting prices ar
       ["Business and higher plans are annual-only", "Resource planning needs a sales-priced plan"]),
      ("trello", "Best cheap, simple alternative",
       ["From $5 per user billed annually, versus $9 for monday.com Basic", "Free plan covers 10 boards and 10 collaborators per Workspace"],
-      ["Timeline, calendar and dashboard views need Premium ($10)", "Light on reporting and portfolios"])],
+      ["Timeline, calendar and dashboard views need Premium ($10)", "Light on reporting and portfolios"]),
+     ("lark", "Best for tracking work next to chat and docs",
+      ["Free plan for up to 20 users with 1,000 automations a month, versus 2 seats on monday.com's free plan", "Team chat, docs and meetings included, with Basic at $6 per user billed annually"],
+      ["Base needs more setup than monday.com's ready-made boards", "Tables are capped at 2,000 rows on Starter and Basic"])],
     [("What is the best alternative to monday.com?", "Asana scores highest in our ranking (87/100 vs 85 for monday.com). Its $10.99 Starter plan includes timeline view and unlimited automations, which on monday.com need Standard ($12) with a 250-action monthly cap."),
      ("Is there a cheaper alternative to monday.com?", "Trello Standard is $5 per user billed annually and ClickUp Core is $9, which includes Gantt charts and time tracking. On monday.com, Basic is $9 per seat with a 3-seat minimum, and time tracking needs Pro at $19."),
      ("Which monday.com alternative has the best free plan?", "Trello's free plan covers 10 boards and 10 collaborators per Workspace, and ClickUp has a Free Forever plan. monday.com's free plan is limited to 2 seats and 3 boards."),
@@ -179,7 +195,7 @@ alternatives_page(dict(PM, date="2026-11-06", price_footnote="Starting prices ar
     [("/tools/best-project-management-software/", "Best project management software"), ("/compare/asana-vs-monday/", "Asana vs monday.com"), ("/tools/best-asana-alternatives/", "Best Asana alternatives"), ("/project-operations-software/", "All project and operations software")])
 
 CATEGORY_PAGES += [
-    ("/tools/best-project-management-software/", "Best Project Management Software", "Six tools compared on planning views, automation and real per-seat price.", "Shortlist"),
+    ("/tools/best-project-management-software/", "Best Project Management Software", "Eight tools compared on planning views, automation and real per-seat price.", "Shortlist"),
     ("/tools/best-asana-alternatives/", "Best Asana Alternatives", "Five tools for teams outgrowing Asana's free plan or pricing.", "Alternatives"),
-    ("/tools/best-monday-alternatives/", "Best monday.com Alternatives", "Five tools for teams hitting monday.com's seat minimum, automation caps or Enterprise-only portfolios.", "Alternatives"),
+    ("/tools/best-monday-alternatives/", "Best monday.com Alternatives", "Six tools for teams hitting monday.com's seat minimum, automation caps or Enterprise-only portfolios.", "Alternatives"),
 ]

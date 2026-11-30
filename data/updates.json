@@ -1,4 +1,14 @@
 {
+  "/tools/best-slack-alternatives/": {
+    "updated": "2026-11-30",
+    "checked": "2026-11-30",
+    "note": "Added Lark as a sixth alternative, with its free-plan limits and the plan where group video meetings start."
+  },
+  "/tools/best-team-chat-apps/": {
+    "updated": "2026-11-30",
+    "checked": "2026-11-30",
+    "note": "Added Lark after checking its plans on Lark's pricing page and its G2 rating; the list now scores eight apps."
+  },
   "/tools/best-crm-software/": {
     "updated": "2026-11-28",
     "checked": "2026-11-28",
@@ -65,9 +75,9 @@
     "note": "Re-verified prices, plans and trials on vendor pages (no price changes found) and refreshed G2 review counts (ratings unchanged). Reply.io's pricing page now shows Free, Starter, Professional, Ultimate and Reply Unlimited plans without per-user prices, so its listed prices are unchanged pending verification; Apollo.io prices were confirmed via Apollo's own plan guide."
   },
   "/tools/best-project-management-software/": {
-    "updated": "2026-11-10",
-    "checked": "2026-11-10",
-    "note": "Re-verified prices, plans, seat limits and trials for all 7 tools on vendor pricing pages (no price changes) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-11-30",
+    "checked": "2026-11-30",
+    "note": "Added Lark after checking its plans, automation limits and table row caps on Lark's pricing page."
   },
   "/tools/best-asana-alternatives/": {
     "updated": "2026-11-10",
@@ -180,9 +190,9 @@
     "note": "Re-verified 1Password and Bitwarden plan prices, SSO/provisioning placement and trials on vendor pricing pages (no changes) and refreshed G2 review counts."
   },
   "/tools/best-monday-alternatives/": {
-    "updated": "2026-11-10",
-    "checked": "2026-11-10",
-    "note": "Re-verified prices, plans, seat limits and trials for all 7 tools on vendor pricing pages (no price changes) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-11-30",
+    "checked": "2026-11-30",
+    "note": "Added Lark as a sixth alternative, with its free-plan automation allowance and table row limits."
   },
   "/compare/clickup-vs-asana/": {
     "updated": "2026-11-10",

@@ -53,14 +53,14 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best Gusto Alternatives](https://vettlo.com/tools/best-gusto-alternatives/): Five payroll services with multi-state pay included or lower per-person fees.
 - [Best Product Analytics Tools](https://vettlo.com/tools/best-product-analytics-tools/): Seven product analytics tools compared on free events, replays and real cost.
 - [Best Mixpanel Alternatives](https://vettlo.com/tools/best-mixpanel-alternatives/): Five tools that cost less at volume or bundle replay and experiments.
-- [Best Project Management Software](https://vettlo.com/tools/best-project-management-software/): Six tools compared on planning views, automation and real per-seat price.
+- [Best Project Management Software](https://vettlo.com/tools/best-project-management-software/): Eight tools compared on planning views, automation and real per-seat price.
 - [Best Asana Alternatives](https://vettlo.com/tools/best-asana-alternatives/): Five tools for teams outgrowing Asana's free plan or pricing.
-- [Best monday.com Alternatives](https://vettlo.com/tools/best-monday-alternatives/): Five tools for teams hitting monday.com's seat minimum, automation caps or Enterprise-only portfolios.
+- [Best monday.com Alternatives](https://vettlo.com/tools/best-monday-alternatives/): Six tools for teams hitting monday.com's seat minimum, automation caps or Enterprise-only portfolios.
 - [Best Sales Engagement Platforms](https://vettlo.com/tools/best-sales-engagement-software/): Outreach tools scored on sequencing, deliverability, data and price.
 - [Best Apollo.io Alternatives](https://vettlo.com/tools/best-apollo-alternatives/): Five tools for teams outgrowing Apollo's credits or sending limits.
 - [Best SEO Tools](https://vettlo.com/tools/best-seo-tools/): Five SEO platforms compared on keyword data, rank tracking limits and yearly cost.
-- [Best Team Chat Apps](https://vettlo.com/tools/best-team-chat-apps/): Seven chat apps compared on free-plan history, calls, SSO and per-user price.
-- [Best Slack Alternatives](https://vettlo.com/tools/best-slack-alternatives/): Five chat apps with unlimited free history, cheaper SSO or chat bundled with your suite.
+- [Best Team Chat Apps](https://vettlo.com/tools/best-team-chat-apps/): Eight chat apps compared on free-plan history, calls, SSO and per-user price.
+- [Best Slack Alternatives](https://vettlo.com/tools/best-slack-alternatives/): Six chat apps with unlimited free history, cheaper SSO or chat bundled with your suite.
 - [Best Time Tracking Software](https://vettlo.com/tools/best-time-tracking-software/): Seven time trackers compared on free plans, approvals and per-user price.
 - [Best Toggl Alternatives](https://vettlo.com/tools/best-toggl-alternatives/): Five time trackers with bigger free plans, cheaper approvals or automatic tracking.
 - [Best Video Conferencing Software](https://vettlo.com/tools/best-video-conferencing-software/): Six meeting tools compared on free-plan limits, recording and per-user price.
@@ -252,6 +252,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Smartsheet Review](https://vettlo.com/tools/smartsheet-review/): Smartsheet's pricing, pros, cons and score, from our project management tools ranking.
 - [Wrike Review](https://vettlo.com/tools/wrike-review/): Wrike's pricing, pros, cons and score, from our project management tools ranking.
 - [Trello Review](https://vettlo.com/tools/trello-review/): Trello's pricing, pros, cons and score, from our project management tools ranking.
+- [Lark Review](https://vettlo.com/tools/lark-review/): Lark's pricing, pros, cons and score, from our team chat apps ranking.
 - [Salesloft Review](https://vettlo.com/tools/salesloft-review/): Salesloft's pricing, pros, cons and score, from our sales engagement platforms ranking.
 - [Outreach Review](https://vettlo.com/tools/outreach-review/): Outreach's pricing, pros, cons and score, from our sales engagement platforms ranking.
 - [Reply.io Review](https://vettlo.com/tools/reply-review/): Reply.io's pricing, pros, cons and score, from our sales engagement platforms ranking.

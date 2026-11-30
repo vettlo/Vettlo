@@ -1,4 +1,4 @@
-# Team chat apps. Published Nov 7, 2026; prices and G2 ratings checked Nov 7, 2026.
+# Team chat apps. Published Nov 7, 2026; prices and G2 ratings checked Nov 7, 2026; Lark added Nov 30, 2026.
 TC = {
     "slug": "best-team-chat-apps",
     "plural": "Team Chat Apps",
@@ -6,14 +6,14 @@ TC = {
     "crumb": "Team chat",
     "choose_title": "a team chat app",
     "date": "2026-11-07", "date_h": "Nov 7, 2026", "checked": "Nov 7, 2026",
-    "desc": "Seven team chat apps compared on free-plan limits, calls, SSO and price, from Pumble at $2.49 a seat to Slack Pro at $7.25, whose free plan keeps 90 days.",
+    "desc": "Eight team chat apps compared on free-plan limits, calls, SSO and price, from Pumble at $2.49 a seat to Slack Pro at $7.25, whose free plan keeps 90 days.",
     "intro": [
         "Every app here does channels and direct messages. The differences are in the limits and in what you already pay for: Slack's free plan keeps 90 days of messages, Zulip's 10,000, and Pumble's and Chanty's unlimited history. Teams comes with Microsoft 365, Google Chat with Google Workspace and Team Chat with Zoom Workplace, so for many companies the real question is whether a standalone chat app is worth a second bill.",
-        "We scored seven team chat apps on six weighted criteria. For each one we list the free-plan limits, the entry paid price per user, and the plan where group calls, SSO and compliance controls start.",
+        "We scored eight team chat apps on six weighted criteria. For each one we list the free-plan limits, the entry paid price per user, and the plan where group calls, SSO and compliance controls start.",
     ],
     "criteria": [("Messaging & channels", 25), ("Calls & huddles", 15), ("Integrations & external chat", 15),
                  ("Admin & security", 15), ("Ease of use", 15), ("Price & value", 15)],
-    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page on Nov 7, 2026, billed annually where shown. Microsoft lists its business plans as paid yearly. Google's pricing page lists Workspace at $7, $14 and $22 per user a month and offers 16% off with a 1-year commitment; it also shows a 50% introductory discount from Nov 10, 2026, which we don't use. Slack offers 50% off monthly billing for 3 months to new teams. G2 lists Google Chat under Google Workspace.",
+    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page on Nov 7, 2026, billed annually where shown. Microsoft lists its business plans as paid yearly. Google's pricing page lists Workspace at $7, $14 and $22 per user a month and offers 16% off with a 1-year commitment; it also shows a 50% introductory discount from Nov 10, 2026, which we don't use. Slack offers 50% off monthly billing for 3 months to new teams. G2 lists Google Chat under Google Workspace. Lark's prices were checked on Nov 30, 2026; Lark says yearly billing saves 16.6% over monthly.",
     "tools": {
         "slack": {
             "name": "Slack", "short": "Slack", "url": "https://slack.com/",
@@ -54,6 +54,19 @@ TC = {
             "pros": ["Included in every Google Workspace plan", "Email, Drive, Docs and Meet in the same subscription", "External chat and guest accounts can be turned on by admins"],
             "cons": ["Fewer chat-specific features and integrations than Slack", "Vault and eDiscovery need Business Plus ($22)", "Outside users can't be added to group messages, only to external spaces"],
             "skip": "You only need chat and don't want to pay for a full office suite.",
+        },
+        "lark": {
+            "name": "Lark", "short": "Lark", "url": "https://www.larksuite.com/?utm_source=external_mentions",
+            "bf": "Best for chat, docs and meetings in one workspace",
+            "price": "$6/user/mo", "price_note": "Basic, billed annually; Pro $12 adds group meetings", "trial": "Free Starter plan (up to 20 users, 18 months of history)", "trial_short": "Free plan",
+            "g2": ("4.5", "179", "https://www.g2.com/products/lark-lark/reviews"),
+            "scores": [4.5, 3, 3.5, 4, 3.5, 4.5],
+            "what": "Lark combines team chat with calendar, email, meetings, docs, a wiki, approvals and Base, a no-code database for tracking projects and workflows. The free Starter plan covers up to 20 users with 18 months of message history and 100 GB of storage; Basic ($6 per user billed annually) raises that to 500 users, unlimited history and 5 TB, and Pro ($12) adds 500-participant video meetings and 50,000 automations a month.",
+            "who": "Teams that want chat, documents and simple workflow tracking in one app instead of paying for several tools.",
+            "why": "Its free plan reaches 20 users with 18 months of history, and every plan includes docs, calendar, email and real-time message translation alongside chat.",
+            "pros": ["Free plan for up to 20 users with 18 months of message history", "Docs, wiki, calendar, email and Base databases included on every plan", "Unlimited real-time message translation on every plan"],
+            "cons": ["Group video meetings need Pro ($12); Starter and Basic include 1-on-1 calls only", "Fewer third-party integrations than Slack"],
+            "skip": "You only need chat and already pay for Microsoft 365 or Google Workspace.",
         },
         "zoom": {
             "name": "Zoom Workplace", "short": "Zoom", "url": "https://www.zoom.com/",
@@ -149,13 +162,16 @@ alternatives_page(TC, "slack", "best-slack-alternatives",
       ["Calls need a linked provider", "Free cloud search covers the last 10,000 messages"]),
      ("chanty", "Best for small teams on a budget",
       ["SSO and a HIPAA BAA on the $3 Business plan", "Built-in task boards"],
-      ["Free plan capped at 5 members", "Fewer integrations"])],
+      ["Free plan capped at 5 members", "Fewer integrations"]),
+     ("lark", "Best for chat, docs and meetings in one workspace",
+      ["Free plan for up to 20 users with 18 months of history, versus 90 days on Slack's free plan", "Docs, calendar, email and Base databases included, with Basic at $6 per user billed annually"],
+      ["Group video meetings need Pro ($12); Starter and Basic allow 1-on-1 calls only", "Fewer third-party integrations"])],
     [("What is the best alternative to Slack?", "Microsoft Teams for value: Teams Essentials is $4 per user paid yearly and includes 300-person meetings. If your company uses Gmail, Google Chat is included in every Google Workspace plan."),
      ("Is there a free Slack alternative with unlimited history?", "Yes. Pumble's free plan keeps unlimited message history for unlimited users, and Chanty's free plan keeps unlimited history for up to 5 members."),
      ("Which Slack alternative is cheapest?", "Pumble Pro at $2.49 per seat billed annually, followed by Chanty Business at $3 per user. Both are less than half of Slack Pro's $7.25.")],
     [("/tools/best-team-chat-apps/", "Best team chat apps"), ("/best-tools/", "All categories")])
 
 CATEGORY_PAGES += [
-    ("/tools/best-team-chat-apps/", "Best Team Chat Apps", "Seven chat apps compared on free-plan history, calls, SSO and per-user price.", "Shortlist"),
-    ("/tools/best-slack-alternatives/", "Best Slack Alternatives", "Five chat apps with unlimited free history, cheaper SSO or chat bundled with your suite.", "Alternatives"),
+    ("/tools/best-team-chat-apps/", "Best Team Chat Apps", "Eight chat apps compared on free-plan history, calls, SSO and per-user price.", "Shortlist"),
+    ("/tools/best-slack-alternatives/", "Best Slack Alternatives", "Six chat apps with unlimited free history, cheaper SSO or chat bundled with your suite.", "Alternatives"),
 ]
