@@ -2021,5 +2021,22 @@
       "Startup program: up to 50% off for companies under 100 employees, under $50M raised and under 5 years old; \"pay what you can\" (from $1) for companies under 25 employees, including Y Combinator startups.",
       "The pricing page doesn't say whether the per-user prices are billed monthly or annually. Rootly is also sold through AWS Marketplace."
     ]
+  },
+  "Lark": {
+    "checked": "2026-11-30",
+    "source": ["Lark pricing", "https://www.larksuite.com/en_us/plans"],
+    "plans": [
+      ["Starter", "Free", "Up to 20 users, 100 GB storage, 18 months of message history, 1-on-1 video meetings, 1,000 automations a month, 2,000 rows per Base table; no credit card needed"],
+      ["Basic", "$6 per user/mo, billed annually", "Up to 500 users, 5 TB storage, unlimited message history, 1-on-1 video meetings, 1,000 automations a month, 2,000 rows per table"],
+      ["Pro", "$12 per user/mo, billed annually", "Up to 500 users, 15 TB storage, 500-participant video meetings, 50,000 automations a month, 20,000 rows per table, advanced Base permissions and security controls"],
+      ["Enterprise", "Contact sales", "Custom pricing for larger organizations"]
+    ],
+    "notes": [
+      "Every plan includes Messenger, Email, Calendar, Approval, Base, Docs, Wiki, Meetings and OKR, with unlimited real-time message translation.",
+      "Group video meetings start on Pro; Starter and Basic include 1-on-1 meetings only.",
+      "Lark says yearly billing saves 16.6% compared with monthly billing.",
+      "AI Meeting Notes is a paid add-on ($1,699 for 1,800 notes), and extra Base automation runs cost $599 per 50,000.",
+      "Lark is rated 4.5/5 on G2 from 179 reviews."
+    ]
   }
 }
