@@ -120,15 +120,15 @@ PM = {
     "choose": [
         ("Find the plan with the views you need.", "Asana and ClickUp include timeline or Gantt views on their first paid plan; monday.com needs Standard and Trello needs Premium. Compare that plan's price, not the entry price."),
         ("Count who needs a paid seat.", "monday.com has free viewers, Smartsheet free Contributors, and Basecamp no per-user fees at all. That changes the cost for wide teams."),
-        ("Check automation limits.", "Asana's automations are unlimited on Starter; monday.com caps automation actions per month by plan."),
+        ("Check automation limits.", "Asana's automations are unlimited on Starter; monday.com caps automation actions per month by plan, and Lark includes 1,000 a month even on its free plan."),
         ("Pilot with a real project.", "Run one live project for two weeks with the people who'll use it daily, including someone who dislikes new tools."),
         ("Plan for portfolios later.", "If leadership will want a cross-project view, check which plan adds portfolios before you commit."),
     ],
     "faqs": [
         ("What is the best project management software?", "Asana scores highest in our ranking for most teams, balancing structure, automation and ease of use. ClickUp is the best value if you want docs and whiteboards in the same tool, and monday.com is the easiest to roll out company-wide."),
-        ("What is the best free project management software?", "ClickUp's Free Forever plan has unlimited tasks, Trello's free plan covers 10 collaborators per Workspace, and Asana and monday.com have free plans for up to 2 users."),
+        ("What is the best free project management software?", "ClickUp's Free Forever plan has unlimited tasks, Trello's free plan covers 10 collaborators per Workspace, Lark's free plan covers up to 20 users with 1,000 automations a month, and Asana and monday.com have free plans for up to 2 users."),
         ("Which project management tools include Gantt charts?", "Asana (Starter), ClickUp (first paid plan), Wrike (Team) and Smartsheet (Pro) include Gantt charts on their entry paid plans. monday.com includes them from Standard."),
-        ("How much does project management software cost?", "Paid plans on this list start between $5 (Trello) and $10.99 (Asana) per user per month billed annually. Features like portfolios and resource planning usually cost $19 to $25 per user or more."),
+        ("How much does project management software cost?", "Paid plans on this list start between $5 (Trello) and $10.99 (Asana) per user per month billed annually, with Lark at $6. Features like portfolios and resource planning usually cost $19 to $25 per user or more."),
     ],
     "related": [("/tools/best-asana-alternatives/", "Best Asana alternatives"), ("/tools/best-monday-alternatives/", "Best monday.com alternatives"), ("/project-operations-software/", "All project and operations software")],
 }
@@ -189,9 +189,10 @@ alternatives_page(dict(PM, date="2026-11-06", price_footnote="Starting prices ar
       ["Free plan for up to 20 users with 1,000 automations a month, versus 2 seats on monday.com's free plan", "Team chat, docs and meetings included, with Basic at $6 per user billed annually"],
       ["Base needs more setup than monday.com's ready-made boards", "Tables are capped at 2,000 rows on Starter and Basic"])],
     [("What is the best alternative to monday.com?", "Asana scores highest in our ranking (87/100 vs 85 for monday.com). Its $10.99 Starter plan includes timeline view and unlimited automations, which on monday.com need Standard ($12) with a 250-action monthly cap."),
-     ("Is there a cheaper alternative to monday.com?", "Trello Standard is $5 per user billed annually and ClickUp Core is $9, which includes Gantt charts and time tracking. On monday.com, Basic is $9 per seat with a 3-seat minimum, and time tracking needs Pro at $19."),
-     ("Which monday.com alternative has the best free plan?", "Trello's free plan covers 10 boards and 10 collaborators per Workspace, and ClickUp has a Free Forever plan. monday.com's free plan is limited to 2 seats and 3 boards."),
-     ("Which alternative has portfolios without an Enterprise plan?", "Asana Advanced ($24.99 per user billed annually) includes portfolios and goals. monday.com and Smartsheet list portfolios only on Enterprise.")],
+     ("Is there a cheaper alternative to monday.com?", "Trello Standard is $5 per user billed annually, Lark Basic is $6 and includes team chat and docs, and ClickUp Core is $9, which includes Gantt charts and time tracking. On monday.com, Basic is $9 per seat with a 3-seat minimum, and time tracking needs Pro at $19."),
+     ("Which monday.com alternative has the best free plan?", "Lark's free plan covers up to 20 users with 1,000 automations a month, Trello's covers 10 boards and 10 collaborators per Workspace, and ClickUp has a Free Forever plan. monday.com's free plan is limited to 2 seats and 3 boards."),
+     ("Which alternative has portfolios without an Enterprise plan?", "Asana Advanced ($24.99 per user billed annually) includes portfolios and goals. monday.com and Smartsheet list portfolios only on Enterprise."),
+     ("Which monday.com alternative includes team chat?", "Lark. It tracks work in Base tables next to its own chat, docs, calendar and meetings, with a free plan for up to 20 users. Group video meetings need Lark Pro at $12 per user billed annually.")],
     [("/tools/best-project-management-software/", "Best project management software"), ("/compare/asana-vs-monday/", "Asana vs monday.com"), ("/tools/best-asana-alternatives/", "Best Asana alternatives"), ("/project-operations-software/", "All project and operations software")])
 
 CATEGORY_PAGES += [

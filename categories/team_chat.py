@@ -123,14 +123,14 @@ TC = {
     },
     "choose": [
         ("Check what you already pay for.", "Microsoft 365 includes Teams, Google Workspace includes Google Chat and Zoom Workplace includes Team Chat. A standalone app like Slack or Pumble is a second bill, so be clear about what it adds."),
-        ("Look at free-plan history limits.", "Slack's free plan keeps 90 days of messages and Zulip Cloud's free plan searches the last 10,000; Pumble and Chanty keep unlimited history for free."),
+        ("Look at free-plan history limits.", "Slack's free plan keeps 90 days of messages, Zulip Cloud's free plan searches the last 10,000 and Lark's free plan keeps 18 months for up to 20 users; Pumble and Chanty keep unlimited history for free."),
         ("Price the plan with SSO.", "SAML SSO starts on Slack Business+ ($15), Zulip Cloud Plus ($10), Pumble Enterprise ($6.99) and Chanty Business ($3)."),
         ("Count outside collaborators.", "Slack Pro supports shared channels with up to 250 organizations; Pumble Business includes 5 single-channel guests per paid seat; Google Chat lets admins allow external spaces and guests."),
         ("Trial with a real project.", "Move one active project's conversation into the trial for a week and check search, notifications and threads on phones as well as laptops."),
     ],
     "faqs": [
         ("What is the best team chat app?", "Slack scores highest in our ranking (90/100) for its messaging, integrations and shared channels with outside companies. Microsoft Teams (88/100) is the best value at $4 per user per month with 300-person meetings included."),
-        ("What is the best free team chat app?", "Pumble's free plan has unlimited users and message history, with 1:1 calls and 10 GB of storage per workspace. Chanty's free plan keeps unlimited history for up to 5 members. Slack's free plan keeps 90 days of messages and allows 10 integrations."),
+        ("What is the best free team chat app?", "Pumble's free plan has unlimited users and message history, with 1:1 calls and 10 GB of storage per workspace. Chanty's free plan keeps unlimited history for up to 5 members, and Lark's keeps 18 months of history for up to 20 users. Slack's free plan keeps 90 days of messages and allows 10 integrations."),
         ("How much does Slack cost?", "Slack Pro is $7.25 per user per month billed annually or $8.75 monthly. Business+, which adds SAML SSO, SCIM and AI search, is $15 billed annually or $18 monthly. Enterprise+ is sold through sales."),
         ("Is Microsoft Teams cheaper than Slack?", "Yes. Teams Essentials is $4 per user per month paid yearly, against $7.25 for Slack Pro billed annually. For 25 users that's $1,200 a year on Teams against $2,175 on Slack."),
     ],
@@ -168,7 +168,8 @@ alternatives_page(TC, "slack", "best-slack-alternatives",
       ["Group video meetings need Pro ($12); Starter and Basic allow 1-on-1 calls only", "Fewer third-party integrations"])],
     [("What is the best alternative to Slack?", "Microsoft Teams for value: Teams Essentials is $4 per user paid yearly and includes 300-person meetings. If your company uses Gmail, Google Chat is included in every Google Workspace plan."),
      ("Is there a free Slack alternative with unlimited history?", "Yes. Pumble's free plan keeps unlimited message history for unlimited users, and Chanty's free plan keeps unlimited history for up to 5 members."),
-     ("Which Slack alternative is cheapest?", "Pumble Pro at $2.49 per seat billed annually, followed by Chanty Business at $3 per user. Both are less than half of Slack Pro's $7.25.")],
+     ("Which Slack alternative is cheapest?", "Pumble Pro at $2.49 per seat billed annually, followed by Chanty Business at $3 per user. Both are less than half of Slack Pro's $7.25."),
+     ("Which Slack alternative includes docs and project tracking?", "Lark. Every plan includes docs, a wiki, calendar, email and Base databases next to chat, and the free plan covers up to 20 users with 18 months of message history. Group video meetings need Pro at $12 per user billed annually.")],
     [("/tools/best-team-chat-apps/", "Best team chat apps"), ("/best-tools/", "All categories")])
 
 CATEGORY_PAGES += [
