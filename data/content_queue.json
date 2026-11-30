@@ -227,7 +227,9 @@
    "type": "category",
    "slug": "best-learning-management-systems",
    "department": "HR & people",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-11-30",
+   "url": "/tools/best-learning-management-systems/"
   },
   {
    "type": "compare",

@@ -108,7 +108,7 @@ HRIS = {
         ("Is there a free HRIS?", "Yes. Zoho People is free for up to 5 users, Connecteam's Small Business plan is free for up to 10 users with every hub, and Connecteam's limited free HR plan covers up to 30 users with fewer features."),
         ("What's the difference between an HRIS and payroll software?", "An HRIS stores employee records, time off, onboarding and reviews; payroll software calculates pay and files taxes. BambooHR and Rippling sell both in one platform. See our <a href=\"/tools/best-payroll-software/\">payroll software ranking</a> if you need full-service payroll."),
     ],
-    "related": [("/tools/best-bamboohr-alternatives/", "Best BambooHR alternatives"), ("/tools/best-payroll-software/", "Best payroll software"), ("/hr-software/", "All HR software")],
+    "related": [("/tools/best-bamboohr-alternatives/", "Best BambooHR alternatives"), ("/tools/best-payroll-software/", "Best payroll software"), ("/tools/best-learning-management-systems/", "Best learning management systems"), ("/hr-software/", "All HR software")],
 }
 
 HRIS["others"] = [('Personio', 'HR platform connecting core HR, talent and payroll for growing companies.'), ('Paycor', 'HR, payroll, talent and benefits software for mid-market and larger companies.'), ('Workday HCM', 'Human capital management for midsize to Fortune 500 organizations.'), ('Deel', 'Hire, pay and manage workers across 150+ countries.')]

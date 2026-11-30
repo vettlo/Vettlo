@@ -121,7 +121,7 @@ KB = {
         ("How much does knowledge base software cost?", "Most internal wikis cost $6 to $20 per user a month. Nuclino starts from $6, Slab at $6.67 billed annually, Tettra at $8 with a 10-user minimum, and Notion Plus and Slite Basic at $10. Outline is priced per team instead: $10 a month for up to 10 members and $79 for up to 100."),
         ("Which knowledge base has the cheapest SAML SSO?", "Slab, at $12.50 per user a month billed annually on Business, which also includes SCIM. Notion includes SAML SSO on Business at $20 a seat. Outline lists SSO on every cloud plan from $10 a month; Slite has OpenID SSO on Pro ($20), and Tettra sells SSO as an add-on."),
     ],
-    "related": [("/tools/best-confluence-alternatives/", "Best Confluence alternatives"), ("/tools/best-project-management-software/", "Best project management software"), ("/tools/best-help-desk-software/", "Best help desk software"), ("/project-operations-software/", "All project & operations software")],
+    "related": [("/tools/best-confluence-alternatives/", "Best Confluence alternatives"), ("/tools/best-project-management-software/", "Best project management software"), ("/tools/best-help-desk-software/", "Best help desk software"), ("/tools/best-learning-management-systems/", "Best learning management systems"), ("/project-operations-software/", "All project & operations software")],
 }
 
 KB["others"] = [("Guru", "AI knowledge platform with verification workflows and Knowledge Agents; pricing is custom."),

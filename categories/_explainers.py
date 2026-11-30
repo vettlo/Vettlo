@@ -161,6 +161,14 @@ EXPLAIN = {
                      ("Attendee limits and session length", "Caps on live attendees and minutes per session, which decide the plan you need."),
                      ("CRM and marketing integrations", "Registrants and attendance synced to HubSpot, Salesforce, Marketo or email tools.")],
     },
+    "best-learning-management-systems": {
+        "what": "A learning management system (LMS) is software for delivering and tracking training. Admins build courses or upload existing ones (usually as SCORM or xAPI packages), group them into learning paths, assign them to employees, customers or partners, and see who completed them, how they scored and whose certifications are about to expire. Most LMS platforms now add AI tools that draft courses and quizzes from your documents.",
+        "features": [("Course building and content import", "A built-in authoring tool, AI drafting from documents, and SCORM, xAPI or video uploads."),
+                     ("Learning paths and enrollment rules", "Courses in sequence, assigned automatically by group, role or hire date."),
+                     ("Certifications and compliance", "Certificates with expiry dates and automatic re-enrollment before they lapse."),
+                     ("Reports", "Completion, score and overdue-training reports by team, location or course."),
+                     ("SSO and HR integrations", "Single sign-on and user sync from an HRIS so joiners and leavers update themselves.")],
+    },
     "best-seo-tools": {
         "what": "SEO tools collect search data a website can't see on its own: how many people search for a keyword, which pages rank for it, which sites link to a competitor and what technical problems stop pages from being indexed. All-in-one platforms combine keyword research, rank tracking, site audits and backlink data, and most now also track how often a brand is named in AI answers from ChatGPT, Gemini or Google's AI Overviews.",
         "features": [("Keyword research", "Search volume, difficulty and related questions for the terms buyers type."),

@@ -1253,6 +1253,77 @@
      "priority": null
     }
    ]
+  },
+  {
+   "pillar": "best-learning-management-systems",
+   "dept": "HR & people",
+   "why": "New pillar (Nov 30, 2026); no Search Console data yet. Adds training to the HR & people department next to HRIS, payroll and applicant tracking.",
+   "articles": [
+    {
+     "slug": "what-is-an-lms",
+     "type": "explainer",
+     "title": "What Is an LMS? How a Learning Management System Works",
+     "intent": "what is an lms",
+     "angle": "Definition; what admins and learners do in an LMS (courses, paths, enrollment rules, certifications, reports); corporate LMS vs course-selling platforms vs LXP; who needs one, from category data.",
+     "status": "todo",
+     "url": "/guides/what-is-an-lms/",
+     "target_keyword": "what is an lms",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "lms-cost",
+     "type": "pricing",
+     "title": "How Much Does an LMS Cost?",
+     "intent": "lms cost",
+     "angle": "Pricing models (per active user, per registered user, user bands, quotes) and how each counts users; yearly cost for 50, 100 and 300 learners computed from category data; add-ons and implementation fees to ask about.",
+     "status": "todo",
+     "url": "/guides/lms-cost/",
+     "target_keyword": "lms cost",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "what-is-scorm",
+     "type": "reference",
+     "title": "What Is SCORM? SCORM, xAPI and cmi5 Explained",
+     "intent": "what is scorm",
+     "angle": "Reference: what a SCORM package is, SCORM 1.2 vs 2004, what xAPI and cmi5 add, and what to check when importing courses into an LMS; facts only from official specifications (ADL Initiative) fetched the same day.",
+     "status": "todo",
+     "url": "/guides/what-is-scorm/",
+     "target_keyword": "what is scorm",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "how-to-choose-an-lms",
+     "type": "buying",
+     "title": "How to Choose an LMS: Requirements, Trials and Migration",
+     "intent": "how to choose an lms",
+     "angle": "Buying guide: audiences (employees vs customers), user counting, SSO and HRIS sync, compliance needs; a trial checklist; moving courses and completion records from an old LMS. Plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/how-to-choose-an-lms/",
+     "target_keyword": "how to choose an lms",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    }
+   ]
   }
  ]
 }

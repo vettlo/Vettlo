@@ -121,7 +121,7 @@ ATS = {
         ("Is there a free applicant tracking system?", "None of the seven ATS tools we ranked has a free plan. Zoho Recruit has a free plan with 1 active job. Workable offers a 15-day trial, and Breezy HR and Manatal 14-day trials, all with no credit card needed."),
         ("What's the difference between an ATS and an HRIS?", "An ATS manages hiring, from job posts to offers; an HRIS manages people after they're hired, with records, time off and onboarding. Workable includes a basic HRIS on every plan, and BambooHR includes applicant tracking. See our <a href=\"/tools/best-hris-software/\">HRIS software ranking</a> for the employee side."),
     ],
-    "related": [("/tools/best-greenhouse-alternatives/", "Best Greenhouse alternatives"), ("/tools/best-hris-software/", "Best HRIS software"), ("/hr-software/", "All HR software")],
+    "related": [("/tools/best-greenhouse-alternatives/", "Best Greenhouse alternatives"), ("/tools/best-hris-software/", "Best HRIS software"), ("/tools/best-learning-management-systems/", "Best learning management systems"), ("/hr-software/", "All HR software")],
 }
 
 ATS["others"] = [('Zoho Recruit', 'ATS for in-house HR teams and staffing agencies, with a free plan for 1 active job.'),

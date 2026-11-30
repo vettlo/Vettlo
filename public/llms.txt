@@ -42,6 +42,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best Freshservice Alternatives](https://vettlo.com/tools/best-freshservice-alternatives/): Five ITSM tools with free plans or cheaper change management.
 - [Best Knowledge Base Software](https://vettlo.com/tools/best-knowledge-base-software/): Seven internal wikis compared on AI search, SSO and real cost.
 - [Best Confluence Alternatives](https://vettlo.com/tools/best-confluence-alternatives/): Five wikis that are easier to use or cheaper to secure.
+- [Best Learning Management Systems](https://vettlo.com/tools/best-learning-management-systems/): Six LMS platforms compared on AI course building, compliance, SSO and how each counts users.
 - [Best Live Chat Software](https://vettlo.com/tools/best-live-chat-software/): Seven live chat tools compared on AI, routing and real price, from free.
 - [Best Intercom Alternatives](https://vettlo.com/tools/best-intercom-alternatives/): Five live chat tools with free plans or more predictable pricing.
 - [Best Marketing Automation Software](https://vettlo.com/tools/best-marketing-automation-software/): Six platforms compared on journeys, lead scoring and real cost.
@@ -211,6 +212,12 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Outline Review](https://vettlo.com/tools/outline-review/): Outline's pricing, pros, cons and score, from our knowledge base tools ranking.
 - [Nuclino Review](https://vettlo.com/tools/nuclino-review/): Nuclino's pricing, pros, cons and score, from our knowledge base tools ranking.
 - [Tettra Review](https://vettlo.com/tools/tettra-review/): Tettra's pricing, pros, cons and score, from our knowledge base tools ranking.
+- [TalentLMS Review](https://vettlo.com/tools/talentlms-review/): TalentLMS's pricing, pros, cons and score, from our learning management systems ranking.
+- [360Learning Review](https://vettlo.com/tools/360learning-review/): 360Learning's pricing, pros, cons and score, from our learning management systems ranking.
+- [Docebo Review](https://vettlo.com/tools/docebo-review/): Docebo's pricing, pros, cons and score, from our learning management systems ranking.
+- [iSpring LMS Review](https://vettlo.com/tools/ispring-lms-review/): iSpring LMS's pricing, pros, cons and score, from our learning management systems ranking.
+- [Absorb LMS Review](https://vettlo.com/tools/absorb-lms-review/): Absorb LMS's pricing, pros, cons and score, from our learning management systems ranking.
+- [LearnUpon Review](https://vettlo.com/tools/learnupon-review/): LearnUpon's pricing, pros, cons and score, from our learning management systems ranking.
 - [LiveChat Review](https://vettlo.com/tools/livechat-review/): LiveChat's pricing, pros, cons and score, from our live chat tools ranking.
 - [Freshchat Review](https://vettlo.com/tools/freshchat-review/): Freshchat's pricing, pros, cons and score, from our live chat tools ranking.
 - [Tidio Review](https://vettlo.com/tools/tidio-review/): Tidio's pricing, pros, cons and score, from our live chat tools ranking.

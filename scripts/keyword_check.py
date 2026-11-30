@@ -40,6 +40,7 @@ PILLAR_HEADS = {
     "/tools/best-payroll-software/": ["payroll software", "payroll services", "full service payroll"],
     "/tools/best-webinar-software/": ["webinar software", "webinar platform", "webinar platforms", "webinar tools"],
     "/tools/best-seo-tools/": ["seo software", "seo platform", "seo tools"],
+    "/tools/best-learning-management-systems/": ["lms", "lms software", "best lms", "learning management system", "lms platform"],
     "/tools/best-incident-management-software/": ["incident management software", "incident management tools", "incident response software", "on call software"],
 }
 STOP = {"the", "a", "an", "for", "of", "to", "and", "is", "are", "do", "does", "your", "in", "on", "with", "2026", "best", "software", "tool", "tools", "app"}
