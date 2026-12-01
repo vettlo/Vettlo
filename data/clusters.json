@@ -225,15 +225,16 @@
      "title": "Balance Sheet: How to Read One, With a Small Business Example",
      "intent": "Understand and read a small business balance sheet (assets, liabilities, equity at a date)",
      "angle": "Sections and order (current vs long-term assets and liabilities, equity and retained earnings) with a computed example that balances; current ratio and working capital computed from it; how the P&L's net income flows into retained earnings in one sentence + link to the profit and loss guide; where each ranked tool's balance sheet report lives and its basis/comparison options (vendor docs fetched that day). Link to chart of accounts and general ledger instead of re-explaining accounts or posting.",
-     "status": "todo",
+     "status": "done",
      "url": "/guides/balance-sheet/",
      "target_keyword": "balance sheet",
      "bing_3m": null,
      "bing_us_3m": null,
      "google_us_range": null,
      "google_us_est": null,
-     "kd": null,
-     "priority": null
+     "kd": 88,
+     "priority": null,
+     "date": "2026-12-01"
     },
     {
      "slug": "cash-flow-statement",
@@ -248,8 +249,40 @@
      "bing_us_3m": null,
      "google_us_range": null,
      "google_us_est": null,
-     "kd": null,
+     "kd": 86,
      "priority": null
+    },
+    {
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null,
+     "status": "todo",
+     "slug": "retained-earnings",
+     "type": "explainer",
+     "title": "Retained Earnings: What It Is and How to Calculate It",
+     "intent": "Understand retained earnings and calculate it (beginning balance + net income - distributions/dividends)",
+     "angle": "Formula with a computed multi-year example; statement of retained earnings; what negative retained earnings means; how it differs for sole proprietors/LLCs (owner's equity, draws) vs corporations (dividends); how accounting software rolls net income into retained earnings at year end (vendor docs fetched that day). One sentence + link to the balance sheet and P&L guides rather than re-explaining them.",
+     "url": "/guides/retained-earnings/",
+     "target_keyword": "retained earnings"
+    },
+    {
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null,
+     "status": "todo",
+     "slug": "adjusting-entries",
+     "type": "explainer",
+     "title": "Adjusting Entries: Types and Examples for Small Business Books",
+     "intent": "Learn what adjusting journal entries are and how to record the common types at period end",
+     "angle": "The main types (accrued revenue, accrued expenses, deferred/unearned revenue, prepaid expenses, depreciation) each with a computed debit/credit example and its effect on the P&L and balance sheet; why cash-basis books need fewer; where to post a journal entry in each ranked tool (vendor docs fetched that day). One sentence + link to the month-end close, double-entry and cash vs accrual guides rather than repeating them.",
+     "url": "/guides/adjusting-entries/",
+     "target_keyword": "adjusting entries"
     }
    ]
   },

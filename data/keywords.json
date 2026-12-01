@@ -2532,6 +2532,28 @@
    "kd": 72,
    "kd_source": "websearch estimate",
    "serp_note": "Checked 2026-11-24: university finance offices (Syracuse, Stanford, UW, UNC, Dartmouth, Brown), BlackLine, Shopify, QuickBooks, Paylocity, Tipalti, NetSuite, FloQast, Xero, Patriot. Mostly enterprise close-software vendors and university procedures; little aimed at a small business closing its own books."
+  },
+  "balance sheet": {
+   "pillar": "accounting",
+   "bing_3m": null,
+   "bing_us_3m": null,
+   "google_us_range": null,
+   "google_us_est": null,
+   "priority": null,
+   "kd_source": "websearch estimate",
+   "kd": 88,
+   "serp_note": "Checked 2026-12-01: Wikipedia, SEC, Britannica, NetSuite, AccountingTools, AccountingCoach, Shopify, Xero, Gusto, BlackLine, Money.com, University of Minnesota Extension. Mostly definitions and glossaries; few show a two-date example that ties to the P&L or compute ratios from it."
+  },
+  "cash flow statement": {
+   "pillar": "accounting",
+   "bing_3m": null,
+   "bing_us_3m": null,
+   "google_us_range": null,
+   "google_us_est": null,
+   "priority": null,
+   "kd_source": "websearch estimate",
+   "kd": 86,
+   "serp_note": "Checked 2026-12-01: Wikipedia, SEC, NetSuite, Sage, AccountingTools, AccountingCoach, CFI, Britannica, Xero, Tipalti, Lumen/Saylor course pages. Definitions and textbook chapters dominate."
   }
  }
 }

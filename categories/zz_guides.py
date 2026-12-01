@@ -2703,3 +2703,164 @@ guide_page({
         ("QuickBooks Online pricing", "https://quickbooks.intuit.com/pricing/"),
     ],
 })
+
+
+# ---------- Balance sheet (supporting article for the accounting pillar)
+# Same hypothetical candle shop as the profit and loss guide: Q3 net income comes from _pl_NI and Q3 depreciation
+# from _pl_opex, so the two examples stay consistent. Definitions from the SEC Beginners' Guide to Financial
+# Statements; Schedule L rules from the IRS Form 1120 and 1120-S instructions (2025); report steps from QuickBooks
+# ("Run a Balance Sheet report", updated Aug 5, 2026) and FreshBooks help pages, all fetched Dec 1, 2026.
+_bs_cols = ("June 30", "September 30")
+_bs_dep = [r for r in _pl_opex if r[0] == "Depreciation"][0][2]
+_bs_draws_q3 = 6000
+_bs_ni_ytd = [13050, 13050 + _pl_NI[1]]          # Jan-Jun (hypothetical), then plus the P&L guide's Q3 net income
+_bs_cur_a = [("Accounts receivable (card payouts in transit)", 1850, 2300), ("Inventory", 9400, 12600), ("Prepaid expenses", 1200, 900)]
+_bs_fix = [("Equipment, at cost", 18000, 18000), ("Less accumulated depreciation", -3600, -3600 - _bs_dep)]
+_bs_cur_l = [("Accounts payable", 3100, 5400), ("Credit card balance", 1900, 2600), ("Sales tax payable", 1050, 1250),
+             ("Equipment loan, due within 12 months", 2400, 2400)]
+_bs_lt_l = [("Equipment loan, due after 12 months", 8200, 7600)]
+_bs_eq = [("Owner's investment", 15000, 15000), ("Retained earnings (prior years)", 4600, 4600),
+          ("Owner's draws, year to date", -11000, -11000 - _bs_draws_q3), ("Net income, year to date", *_bs_ni_ytd)]
+_bs_s = lambda rows, i: sum(r[i] for r in rows)
+_bs_L = [_bs_s(_bs_cur_l, i) + _bs_s(_bs_lt_l, i) for i in (1, 2)]
+_bs_E = [_bs_s(_bs_eq, i) for i in (1, 2)]
+_bs_cash = [_bs_L[j] + _bs_E[j] - _bs_s(_bs_cur_a, j + 1) - _bs_s(_bs_fix, j + 1) for j in (0, 1)]
+_bs_CA = [_bs_cash[j] + _bs_s(_bs_cur_a, j + 1) for j in (0, 1)]
+_bs_FA = [_bs_s(_bs_fix, i) for i in (1, 2)]
+_bs_TA = [_bs_CA[j] + _bs_FA[j] for j in (0, 1)]
+_bs_CL = [_bs_s(_bs_cur_l, i) for i in (1, 2)]
+_bs_LTL = [_bs_s(_bs_lt_l, i) for i in (1, 2)]
+assert all(_bs_TA[j] == _bs_L[j] + _bs_E[j] for j in (0, 1)) and min(_bs_cash) > 0
+_bs_ar = [_bs_cur_a[0][i] for i in (1, 2)]
+_bs_inv = [_bs_cur_a[1][i] for i in (1, 2)]
+_bs_r2 = lambda a, b: f"{a / b:.2f}"
+_bs_wc = [_bs_CA[j] - _bs_CL[j] for j in (0, 1)]
+_bs_cr = [_bs_r2(_bs_CA[j], _bs_CL[j]) for j in (0, 1)]
+_bs_qr = [_bs_r2(_bs_cash[j] + _bs_ar[j], _bs_CL[j]) for j in (0, 1)]
+_bs_de = [_bs_r2(_bs_L[j], _bs_E[j]) for j in (0, 1)]
+_bs_sg = lambda x: ("&minus;" if x < 0 else "") + _fmt(abs(x))
+_bs_ch = lambda a, b: "$0" if a == b else ("+" if b > a else "&minus;") + _fmt(abs(b - a))
+
+
+def _bs_row(label, a, b, bold=False):
+    lab = f"<b>{label}</b>" if bold else f'<span style="padding-left:1.2em">{label}</span>'
+    w = (lambda s: f"<b>{s}</b>") if bold else (lambda s: s)
+    return f"<tr><td>{lab}</td><td>{w(_bs_sg(a))}</td><td>{w(_bs_sg(b))}</td><td>{_bs_ch(a, b)}</td></tr>"
+
+
+_bs_hd = lambda t: f'<tr><td colspan="4"><b>{t}</b></td></tr>'
+_bs_rows = (_bs_hd("Current assets") + _bs_row("Cash", *_bs_cash) + "".join(_bs_row(*r) for r in _bs_cur_a)
+            + _bs_row("Total current assets", *_bs_CA, bold=True)
+            + _bs_hd("Long-term (fixed) assets") + "".join(_bs_row(*r) for r in _bs_fix)
+            + _bs_row("Total fixed assets, net", *_bs_FA, bold=True)
+            + _bs_row("Total assets", *_bs_TA, bold=True)
+            + _bs_hd("Current liabilities") + "".join(_bs_row(*r) for r in _bs_cur_l)
+            + _bs_row("Total current liabilities", *_bs_CL, bold=True)
+            + _bs_hd("Long-term liabilities") + "".join(_bs_row(*r) for r in _bs_lt_l)
+            + _bs_row("Total liabilities", *_bs_L, bold=True)
+            + _bs_hd("Owner's equity") + "".join(_bs_row(*r) for r in _bs_eq)
+            + _bs_row("Total equity", *_bs_E, bold=True)
+            + _bs_row("Total liabilities and equity", _bs_L[0] + _bs_E[0], _bs_L[1] + _bs_E[1], bold=True))
+_bs_ratio_rows = "".join(f"<tr><td>{n}</td><td>{f}</td><td>{a}</td><td>{b}</td><td>{m}</td></tr>" for n, f, a, b, m in [
+    ("Working capital", "Current assets &minus; current liabilities", _fmt(_bs_wc[0]), _fmt(_bs_wc[1]), "Dollars left if every bill due within a year were paid today"),
+    ("Current ratio", "Current assets &divide; current liabilities", _bs_cr[0], _bs_cr[1], "Short-term assets per $1 of short-term debts"),
+    ("Quick ratio", "(Cash + receivables) &divide; current liabilities", _bs_qr[0], _bs_qr[1], "The same test without inventory, which takes time to sell"),
+    ("Debt-to-equity", "Total liabilities &divide; total equity", _bs_de[0], _bs_de[1], "How much of the business is financed by creditors rather than the owner")])
+_bs_inv_up = _bs_inv[1] - _bs_inv[0]
+_bs_ap_up = (_bs_cur_l[0][2] - _bs_cur_l[0][1]) + (_bs_cur_l[1][2] - _bs_cur_l[1][1])
+_bs_rv = lambda k: f'<a href="/tools/{_tslug(_ac[k]["name"])}-review/">{_ac[k]["name"]}</a>' if k in _ac else ""
+_bs_fb_what = _ac["freshbooks"]["what"] if "freshbooks" in _ac else ""
+_bs_fb_entry = _ac["freshbooks"]["price_note"].split(",")[0] if "freshbooks" in _ac else ""
+_bs_fb_plus = re.search(r"Plus \((\$\d+)\)", _bs_fb_what)
+_bs_fb_plus = f" ({_bs_fb_plus.group(1)} a month at the regular price)" if _bs_fb_plus else ""
+_bs_soft = [
+    ("quickbooks", "Balance Sheet; also Balance Sheet Summary and Balance Sheet Comparison",
+     "Reports, then Standard reports, then Balance Sheet",
+     "Report period dropdown for the as-of date; Balance Sheet Comparison with Custom dates for year-over-year columns",
+     "Equity includes net income for the fiscal year to date"),
+    ("freshbooks", "Balance Sheet (updated report, plus a legacy version)",
+     "Accounting, then Balance Sheet under Accounting Reports",
+     "Quick filters including This Year vs Last Year; Compare Report Period (Previous Period or Previous Year) or Compare Dates",
+     "Updated report is Billed (Accrual) only; View Old Report for Collected (Cash-Based). Needs the Plus, Premium or Select plan"),
+]
+_bs_soft_rows = "".join(f"<tr><td>{_bs_rv(k)}</td><td>{r}</td><td>{w}</td><td>{c}</td><td>{n}</td></tr>" for k, r, w, c, n in _bs_soft if k in _ac)
+
+guide_page({
+    "slug": "balance-sheet", "crumb": "Balance sheet", "dept": "Finance", "cats": ["best-accounting-software"],
+    "date": "2026-12-01", "kicker": "Explainer",
+    "title": "Balance Sheet: How to Read One, With a Small Business Example",
+    "seo_title": "Balance Sheet: How to Read One, With an Example | Vettlo",
+    "desc": "A balance sheet lists what a business owns and owes on one date. See each section, a worked small business example, four key ratios and how to run one.",
+    "card": "Each section of a balance sheet, a two-date example that ties to the P&L, four ratios and where the report lives in your software.",
+    "answer": ("A balance sheet is a financial statement that lists what a business owns (assets), what it owes (liabilities) and what belongs to the owners (equity) on one specific date, and the two sides always match: assets equal liabilities plus equity. "
+               "Read it top to bottom from the most liquid assets to long-term ones, then debts by due date, then equity; comparing two dates and computing working capital, the current ratio and debt-to-equity shows whether the business can pay its bills and how it is financed."),
+    "sections": [
+        ("what", "What is a balance sheet?", f"""<p>A balance sheet (also called a statement of financial position) is a snapshot: it shows a business's resources and obligations as of the close of one day, such as September 30. The SEC's beginners' guide to financial statements describes it as showing "what a company owns and what it owes at a fixed point in time."</p>
+<p>Every tool in our <a href="{_ac_cat}">best accounting software ranking</a> produces a balance sheet from the same ledger that feeds your other reports, so you rarely build one by hand. The skill is reading it: knowing what each line means, which changes matter and which numbers a lender or tax preparer will look at first.</p>
+<p>It rests on one equation, which is why it "balances":</p>
+<p><b>Assets = Liabilities + Equity</b></p>
+<p>Every transaction keeps that equation true. Buying inventory on credit raises an asset and a liability by the same amount; an owner's draw lowers cash and equity together. Our <a href="/guides/double-entry-bookkeeping/">double-entry bookkeeping guide</a> shows how each entry keeps both sides equal. Where the <a href="/guides/profit-and-loss-statement/">profit and loss statement</a> covers results over a period, the balance sheet covers position at a moment; the two connect through equity, as the example below shows.</p>"""),
+        ("sections", "What goes on a balance sheet?", f"""<p>A small business balance sheet has five blocks in a standard order: current assets, long-term assets, current liabilities, long-term liabilities and equity. Assets are listed by how quickly they turn into cash and liabilities by when they fall due.</p>
+<div class="table-wrap"><table><thead><tr><th>Block</th><th>What belongs there</th><th>Typical small business lines</th></tr></thead><tbody>
+<tr><td>Current assets</td><td>Cash and anything expected to become cash within one year</td><td>Checking and savings, accounts receivable, inventory, prepaid rent or insurance</td></tr>
+<tr><td>Long-term (fixed) assets</td><td>Things used to run the business for more than a year</td><td>Equipment, vehicles, furniture, less accumulated depreciation; long-term deposits</td></tr>
+<tr><td>Current liabilities</td><td>Obligations due within one year</td><td>Accounts payable, credit card balances, sales tax and payroll taxes owed, the next 12 months of loan principal</td></tr>
+<tr><td>Long-term liabilities</td><td>Obligations due more than a year out</td><td>The rest of a bank or equipment loan, an SBA loan, long-term notes to owners</td></tr>
+<tr><td>Equity</td><td>The owners' claim: what they put in, plus profits kept, minus what they took out</td><td>Owner's investment or common stock, retained earnings, owner's draws or distributions, current-year net income</td></tr>
+</tbody></table></div>
+<h3>How equity looks by business type</h3>
+<p>The equity block is where business structures differ. A sole proprietorship or single-member LLC usually shows owner's investment, owner's draws and retained earnings; a partnership or multi-member LLC keeps a capital account per partner; a corporation shows stock (and any paid-in capital) and retained earnings, with distributions or dividends reducing them. The accounts you set up decide these lines, so our <a href="/guides/chart-of-accounts/">chart of accounts guide</a> is the place to get them right.</p>
+<h3>Accumulated depreciation and other negative lines</h3>
+<p>Some lines carry a minus sign on purpose. Accumulated depreciation sits under fixed assets and lowers equipment from its purchase cost to its remaining book value; owner's draws lower equity. A negative cash or receivables balance, by contrast, usually signals an entry in the wrong account.</p>"""),
+        ("example", "Balance sheet example for a small business", f"""<p>Here is a comparative balance sheet for the same hypothetical online candle shop used in our profit and loss guide, at the end of two consecutive quarters. Showing two dates with the change between them is far more informative than a single column.</p>
+<div class="table-wrap"><table><thead><tr><th>Line</th><th>{_bs_cols[0]}</th><th>{_bs_cols[1]}</th><th>Change</th></tr></thead><tbody>{_bs_rows}</tbody></table></div>
+<p class="small muted">Hypothetical example for illustration; amounts are not from a real business. Net income is before income tax, as for a sole proprietorship.</p>
+<h3>How the P&amp;L flows into the balance sheet</h3>
+<p>The two statements tie together through equity. The shop earned {_fmt(_pl_NI[1])} in July&ndash;September and the owner drew {_fmt(_bs_draws_q3)}, so equity rose by the difference:</p>
+<div class="table-wrap"><table><thead><tr><th>Equity bridge</th><th>Amount</th></tr></thead><tbody>
+<tr><td>Total equity, {_bs_cols[0]}</td><td>{_fmt(_bs_E[0])}</td></tr>
+<tr><td>Plus net income for the quarter (from the P&amp;L)</td><td>+{_fmt(_pl_NI[1])}</td></tr>
+<tr><td>Minus owner's draws in the quarter</td><td>&minus;{_fmt(_bs_draws_q3)}</td></tr>
+<tr><td><b>Total equity, {_bs_cols[1]}</b></td><td><b>{_fmt(_bs_E[1])}</b></td></tr>
+</tbody></table></div>
+<p>Other links are visible too: the quarter's {_fmt(_bs_dep)} of depreciation expense on the P&amp;L is exactly the increase in accumulated depreciation here, and the equipment loan's principal falls while only its interest appears as an expense. When the fiscal year ends, accounting software moves the year-to-date net income line into retained earnings, and the new year starts again at zero.</p>"""),
+        ("read", "How do you read a balance sheet?", f"""<p>Read a balance sheet by checking three things in order: whether current assets comfortably cover current liabilities, how the biggest lines changed since the last date, and how much of the business is financed by debt rather than by the owner. Four ratios turn that into numbers:</p>
+<div class="table-wrap"><table><thead><tr><th>Measure</th><th>Formula</th><th>{_bs_cols[0]}</th><th>{_bs_cols[1]}</th><th>What it tells you</th></tr></thead><tbody>{_bs_ratio_rows}</tbody></table></div>
+<p>The SEC guide defines working capital and debt-to-equity this way; the current and quick ratios are the standard short-term liquidity tests built from the same lines. There's no universal "good" number; compare your own trend and ask your lender or accountant what they expect for your industry.</p>
+<h3>What this balance sheet says</h3>
+<ul>
+<li><b>The shop is stocking up.</b> Inventory rose by {_fmt(_bs_inv_up)}, which fits a seller preparing for holiday orders, but it's money on shelves until the candles sell.</li>
+<li><b>Suppliers and the card are funding it.</b> Accounts payable and the credit card balance together grew by {_fmt(_bs_ap_up)}, so the current ratio slipped from {_bs_cr[0]} to {_bs_cr[1]} and the quick ratio, which ignores inventory, from {_bs_qr[0]} to {_bs_qr[1]}.</li>
+<li><b>Liquidity is still healthy.</b> Working capital actually rose to {_fmt(_bs_wc[1])}, and the shop holds more than {_bs_cr[1].split('.')[0]} dollars of current assets per dollar due within a year.</li>
+<li><b>Profit mostly left as draws.</b> A quarterly profit of {_fmt(_pl_NI[1])} grew equity by only {_fmt(_bs_E[1] - _bs_E[0])}, and cash {'rose' if _bs_cash[1] >= _bs_cash[0] else 'fell'} just {_fmt(abs(_bs_cash[1] - _bs_cash[0]))}. Profit, cash and equity are three different numbers, which is what a cash flow statement explains.</li>
+</ul>
+<p>Two other lines deserve a monthly look on any small business balance sheet: receivables (are customers paying on time? see our <a href="/guides/accounts-receivable/">accounts receivable guide</a>) and payables (are bills being paid on terms? see the <a href="/guides/accounts-payable-process/">accounts payable process</a>). Checking both is part of a normal <a href="/guides/month-end-close/">month-end close</a>.</p>"""),
+        ("software", "How do you run a balance sheet in accounting software?", f"""<p>Open the Reports area, choose the Balance Sheet report, set the as-of date, and add a comparison column for the prior period or prior year. Here is how two tools in our ranking document it:</p>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Report</th><th>Where</th><th>Dates and comparisons</th><th>Notes</th></tr></thead><tbody>{_bs_soft_rows}</tbody></table></div>
+<p class="small muted">From QuickBooks ("Run a Balance Sheet report", updated Aug 5, 2026) and FreshBooks help pages checked Dec 1, 2026. Menu labels can change between versions.</p>
+<p>One plan detail is easy to miss: FreshBooks says accounting reports like the balance sheet are only available on its Plus, Premium and Select plans, so the {_bs_fb_entry} plan won't produce one; you'd need Plus{_bs_fb_plus} or higher. FreshBooks also notes that the balance sheet's net income should match net profit on the profit and loss report, apart from small differences that sales tax on bills and expenses can cause.</p>
+<h3>Why won't my balance sheet balance?</h3>
+<p>In accounting software it should always balance; Intuit's help page says assets "should always equal" liabilities plus equity. If a QuickBooks Online balance sheet is out of balance, Intuit suggests clicking into each account's transactions, then running the report from the start of the year and narrowing it month by month until you find the day it goes off, and fixing the transaction that causes it. In a spreadsheet, the usual causes are an entry recorded on only one side, or the period's net income never added to equity.</p>
+<p>For the wider differences between these tools, see <a href="/compare/quickbooks-vs-xero/">QuickBooks vs Xero</a> and <a href="/compare/freshbooks-vs-quickbooks/">FreshBooks vs QuickBooks</a>.</p>"""),
+        ("tax", "Do you need a balance sheet for your tax return?", """<p>Corporations usually report one: Form 1120 and Form 1120-S include Schedule L, "Balance Sheets per Books," and the IRS instructions say these balance sheets "should agree with the corporation's books and records." Small corporations can skip it.</p>
+<div class="table-wrap"><table><thead><tr><th>Return</th><th>Balance sheet schedule</th><th>When it can be skipped (2025 instructions)</th></tr></thead><tbody>
+<tr><td>Form 1120 (C corporation)</td><td>Schedule L</td><td>Total receipts and total assets at the end of the tax year both under $250,000, with "Yes" checked on Schedule K, question 13</td></tr>
+<tr><td>Form 1120-S (S corporation)</td><td>Schedule L</td><td>The corporation answered "Yes" to question 11 on Schedule B</td></tr>
+</tbody></table></div>
+<p>Even when the return doesn't require it, the balance sheet is the statement a lender or investor reads to judge whether the business can take on more debt, so it's worth keeping current. Books that are reconciled and closed each month make it a quick report rather than a project; our <a href="/guides/cash-vs-accrual-accounting/">cash vs accrual accounting guide</a> explains how the basis changes receivables and payables on it.</p>
+<p class="small muted">This isn't tax or legal advice. Check the current-year instructions for your return or ask your tax preparer.</p>"""),
+    ],
+    "faqs": [
+        ("What is the difference between a balance sheet and a profit and loss statement?", "A balance sheet shows assets, liabilities and equity on a single date; a profit and loss statement shows revenue, expenses and net income over a period such as a quarter. The P&L's net income, minus any owner's draws or distributions, is what changes equity from one balance sheet to the next."),
+        ("Why does a balance sheet always balance?", "Because every transaction in double-entry books changes two accounts by equal amounts, the equation assets = liabilities + equity stays true after each one. If a report from accounting software doesn't balance, a transaction or setting is wrong and should be traced date by date."),
+        ("Is retained earnings the same as cash?", "No. Retained earnings is the cumulative profit kept in the business since it started, shown in equity; it may be tied up in inventory, equipment or receivables. Cash is a separate asset line, which is why a business can show large retained earnings and still be short of cash."),
+        ("How often should a small business run a balance sheet?", "Monthly, after the bank and card accounts are reconciled, compared with the prior month and the same date last year. Lenders, investors and corporate tax returns usually need one at year end or the end of the latest quarter."),
+    ],
+    "sources": [
+        ("SEC: Beginners' Guide to Financial Statements", "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"),
+        ("IRS: Instructions for Form 1120 (2025), Schedule L", "https://www.irs.gov/instructions/i1120"),
+        ("IRS: Instructions for Form 1120-S (2025), Schedule L", "https://www.irs.gov/instructions/i1120s"),
+        ("QuickBooks: Run a Balance Sheet report", "https://quickbooks.intuit.com/learn-support/en-us/help-article/balance-sheet/balance-sheet-report/L9NRqupae_US_en_US"),
+        ("FreshBooks support: What is a Balance Sheet report?", "https://support.freshbooks.com/hc/en-us/articles/360019828072"),
+    ],
+})

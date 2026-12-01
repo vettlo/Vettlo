@@ -314,6 +314,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Profit and Loss Statement: How to Read and Prepare One](https://vettlo.com/guides/profit-and-loss-statement/): The P&L line by line, a worked two-quarter example with margins, and where the report lives in four accounting tools.
 - [How to Undo a Reconciliation in QuickBooks Online](https://vettlo.com/guides/undo-reconciliation-quickbooks-online/): Who can undo a reconciliation, the exact steps, the one-transaction fix, and what the undo deletes for good.
 - [Month-End Close: A Checklist for Small Business Books](https://vettlo.com/guides/month-end-close/): An 8-step month-end close checklist, a 5-day schedule and how three accounting tools lock a closed period.
+- [Balance Sheet: How to Read One, With a Small Business Example](https://vettlo.com/guides/balance-sheet/): Each section of a balance sheet, a two-date example that ties to the P&L, four ratios and where the report lives in your software.
 - [All guides](https://vettlo.com/guides/)
 
 ## Trust
