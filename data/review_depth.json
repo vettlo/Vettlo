@@ -2038,5 +2038,45 @@
       "AI Meeting Notes is a paid add-on ($1,699 for 1,800 notes), and extra Base automation runs cost $599 per 50,000.",
       "Lark is rated 4.5/5 on G2 from 179 reviews."
     ]
+  },
+  "FireHydrant": {
+    "checked": "2026-12-02",
+    "source": ["FireHydrant pricing", "https://firehydrant.com/pricing/"],
+    "plans": [
+      ["Free", "Free", "Up to 10 responders, 2 runbooks, Slack and Teams chatbot, 1 public status page, 3 integrations"],
+      ["Pro", "$25 per responder/mo, billed annually", "5 runbooks, unlimited public status pages, service catalog, Signals on-call scheduling with unlimited escalation policies, SSO, standard support"],
+      ["Enterprise", "Custom pricing", "Everything in Pro plus unlimited runbooks, private incidents and status pages, FireHydrant AI, incident analytics, SCIM, audit logs, SLAs and a dedicated customer success manager"]
+    ],
+    "first_plan": [
+      ["Slack and Teams chatbot", "Free"],
+      ["Signals on-call scheduling and unlimited escalation policies", "Pro"],
+      ["Unlimited public status pages", "Pro"],
+      ["Service catalog", "Pro"],
+      ["SSO", "Pro"],
+      ["Private incidents and private status pages", "Enterprise"],
+      ["FireHydrant AI (summaries, meeting transcripts, triage, retros, follow-ups)", "Enterprise"],
+      ["Incident analytics", "Enterprise"],
+      ["SCIM, audit logs and data exports", "Enterprise"],
+      ["Alert grouping and live call routing", "Enterprise"]
+    ],
+    "limits": {
+      "cols": ["Free", "Pro", "Enterprise"],
+      "rows": [
+        ["Responders", "Up to 10", "Priced per responder", "Custom; viewer licenses included"],
+        ["Runbooks", "2", "5", "Unlimited"],
+        ["Public status pages", "1", "Unlimited", "Unlimited, plus private status pages"],
+        ["Integrations", "3", "5", "Unlimited"],
+        ["Retrospective templates", "Not listed", "1", "Unlimited"],
+        ["Custom fields", "Not listed", "10", "Unlimited"],
+        ["On-call notifications", "Not listed", "Push, Slack, Microsoft Teams and email; SMS and voice available for purchase", "Adds notification policy and live call routing"]
+      ]
+    },
+    "notes": [
+      "The 14-day trial gives all Pro plan benefits with no credit card; accounts that don't upgrade move to the Free plan.",
+      "FireHydrant bills yearly only; extra responders, viewers and premium support can be added at checkout.",
+      "Signals alerting and on-call is charged by the number of alerts sent; the pricing page gives no per-alert rate, and Enterprise adds volume discounting.",
+      "SMS and voice notifications cost extra on Pro; their price isn't published.",
+      "Enterprise is sold through sales and accepts purchase orders."
+    ]
   }
 }
