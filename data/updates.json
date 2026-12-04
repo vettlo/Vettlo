@@ -328,5 +328,25 @@
     "updated": "2026-11-27",
     "checked": "2026-11-27",
     "note": "Re-verified LiveChat and Intercom pricing pages and G2: prices unchanged; LiveChat G2 821 to 828 reviews."
+  },
+  "/tools/zoom-webinars-review/": {
+    "updated": "2026-12-04",
+    "checked": "2026-12-04",
+    "note": "Added Zoom Webinars' plan-by-plan prices, features and limits from its Events and Webinars pricing page."
+  },
+  "/tools/best-contract-management-software/": {
+    "updated": "2026-12-04",
+    "checked": "2026-12-04",
+    "note": "Re-verified all seven vendors: Concord now quotes every plan by documents kept with unlimited users (was $499/mo for 5 users), so its price score fell and it moved from #5 to #7; PandaDoc's AI data extraction is now an Enterprise option; ContractSafe Finalize/Maximize starting prices added; G2 counts refreshed."
+  },
+  "/tools/best-ironclad-alternatives/": {
+    "updated": "2026-12-04",
+    "checked": "2026-12-04",
+    "note": "Re-verified with the category: Concord is now quote-only with unlimited users; ContractSafe Finalize from $660/mo; G2 counts refreshed."
+  },
+  "/compare/concord-vs-contractsafe/": {
+    "updated": "2026-12-04",
+    "checked": "2026-12-04",
+    "note": "Rewrote Concord's side for its new quote-only, documents-kept pricing with unlimited users; added ContractSafe's Finalize ($660) and Maximize ($815) starting prices."
   }
 }

@@ -2078,5 +2078,47 @@
       "SMS and voice notifications cost extra on Pro; their price isn't published.",
       "Enterprise is sold through sales and accepts purchase orders."
     ]
+  },
+  "Zoom Webinars": {
+    "checked": "2026-12-04",
+    "source": ["Zoom Events and Webinars pricing", "https://zoom.us/pricing/events"],
+    "plans": [
+      ["Webinars", "$66.67/mo billed annually or $89 monthly", "Live webinars with Q&A, polls, chat, reactions, live transcription, cloud recording, AI webinar summary, practice session, basic landing page and ticketing, 720p video"],
+      ["Webinars Plus", "$82.50/mo billed annually or $99 monthly", "Everything in Webinars plus backstage, lobby, breakout rooms, pre-recorded (Simulive) sessions, Event Management Hub, advanced emails, landing page and analytics, 1080p video"],
+      ["Events", "$124.17/mo billed annually or $149 monthly", "Everything in Webinars Plus plus multi-session and multi-day events with up to 15 simultaneous tracks, attendee networking, expo floor and sponsors"]
+    ],
+    "first_plan": [
+      ["Q&A, polls, chat and reactions", "Webinars"],
+      ["Live transcription and cloud recording", "Webinars"],
+      ["AI webinar summary", "Webinars"],
+      ["HubSpot, Marketo, Salesforce, Eloqua and Pardot integrations", "Webinars"],
+      ["Practice session", "Webinars"],
+      ["Backstage and lobby", "Webinars Plus"],
+      ["Breakout rooms", "Webinars Plus"],
+      ["Pre-recorded (Simulive) sessions", "Webinars Plus"],
+      ["Cross-event analytics, dashboards and custom reports", "Webinars Plus"],
+      ["Multi-session and multi-day events", "Events"],
+      ["Attendee networking, expo floor and sponsors", "Events"]
+    ],
+    "limits": {
+      "cols": ["Webinars", "Webinars Plus", "Events"],
+      "rows": [
+        ["Maximum attendees (by capacity purchased)", "Up to 100,000", "Up to 100,000", "Up to 100,000"],
+        ["Video panelists", "Up to 1,000", "Up to 1,000", "Up to 1,000"],
+        ["Maximum event length", "30 hours", "30 hours", "30 hours"],
+        ["Video resolution", "720p", "1080p", "1080p"],
+        ["Simultaneous tracks", "None", "None", "Up to 15"],
+        ["Event analytics", "Basic", "Advanced", "Advanced"],
+        ["Landing page and ticketing", "Basic", "Advanced", "Advanced"],
+        ["Confirmation and reminder emails", "Basic", "Advanced", "Advanced"]
+      ]
+    },
+    "notes": [
+      "Zoom says every monthly and annual subscription is priced by attendee capacity; the prices above are the ones the pricing page shows, and larger capacities cost more.",
+      "Billed annually, Webinars works out about 25% cheaper than monthly ($66.67 vs $89 a month) and Webinars Plus and Events about 17% cheaper.",
+      "Webinars can also be bought as a one-month plan; pay-per-attendee licenses for Webinars Plus and Events give a set number of attendee slots over 12 months, with an extra per-attendee charge above it (the page doesn't list the amount).",
+      "Attendees don't need a Zoom account. Unpaid events can take unlimited registrations, but only your plan's capacity can join.",
+      "Verified nonprofits get 50% off Webinars. Professional Event Services is an add-on on all three plans, with no price listed. No free trial is mentioned on the pricing page."
+    ]
   }
 }

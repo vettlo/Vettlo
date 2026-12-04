@@ -142,9 +142,9 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Juro Review](https://vettlo.com/tools/juro-review/): Juro's pricing, pros, cons and score, from our contract management tools ranking.
 - [Docusign IAM Review](https://vettlo.com/tools/docusign-iam-review/): Docusign IAM's pricing, pros, cons and score, from our contract management tools ranking.
 - [PandaDoc Review](https://vettlo.com/tools/pandadoc-review/): PandaDoc's pricing, pros, cons and score, from our e-signature tools ranking.
-- [Concord Review](https://vettlo.com/tools/concord-review/): Concord's pricing, pros, cons and score, from our contract management tools ranking.
 - [Zoho Contracts Review](https://vettlo.com/tools/zoho-contracts-review/): Zoho Contracts's pricing, pros, cons and score, from our contract management tools ranking.
 - [ContractSafe Review](https://vettlo.com/tools/contractsafe-review/): ContractSafe's pricing, pros, cons and score, from our contract management tools ranking.
+- [Concord Review](https://vettlo.com/tools/concord-review/): Concord's pricing, pros, cons and score, from our contract management tools ranking.
 - [Gong Review](https://vettlo.com/tools/gong-review/): Gong's pricing, pros, cons and score, from our conversation intelligence tools ranking.
 - [Avoma Review](https://vettlo.com/tools/avoma-review/): Avoma's pricing, pros, cons and score, from our conversation intelligence tools ranking.
 - [Sybill Review](https://vettlo.com/tools/sybill-review/): Sybill's pricing, pros, cons and score, from our conversation intelligence tools ranking.
