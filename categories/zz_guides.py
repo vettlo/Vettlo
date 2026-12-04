@@ -2864,3 +2864,110 @@ guide_page({
         ("FreshBooks support: What is a Balance Sheet report?", "https://support.freshbooks.com/hc/en-us/articles/360019828072"),
     ],
 })
+
+
+# ---------- Tool task guide: importing a bank statement into Zoho Books (accounting pillar)
+# Steps, formats and errors from Zoho Books help pages fetched Dec 4, 2026 (help/banking/add-transactions,
+# kb/banking/how-to-import-a-bank-statement, kb/banking/error-while-importing-bank-statement, kb/banking/transaction-exclude,
+# help/banking/match-categorize) and the plan comparison page. Plan names and prices come from ACC and data/review_depth.json.
+_zb_d = _ac_depth.get("Zoho Books", {})
+_zb_plans = {p[0]: p for p in _zb_d.get("plans", [])}
+_zb_first = dict(_zb_d.get("first_plan", []))
+_zb_feed_plan = _zb_first.get("Bank feeds", "Standard")
+_zb_feed_price = _zb_plans.get(_zb_feed_plan, [None, ""])[1].replace("/org/mo", " a month per organization")
+_zb_free = next((p for p in _zb_d.get("plans", []) if _money(p[1]) == 0 or p[1] in ("$0", "Free")), None)
+_zb_free_name = _zb_free[0] if _zb_free else None
+_zb_rv = _ac_rv("zohobooks") if "zohobooks" in _ac else '<a href="/tools/zoho-books-review/">Zoho Books</a>'
+_zb_alt = _ac_and([_ac_rv(k) for k in ("quickbooks", "xero", "wave") if k in _ac_ranked])
+_zb_bank = "<b>Banking</b>"
+_zb_fmt = [
+    ("CSV, TSV, XLS", "Spreadsheet-style export from online banking", "Amount Column Type, Character Encoding, File Delimiter, then Map Fields"),
+    ("OFX, QIF", "Download formats meant for personal finance and accounting software", "Same Configure, Map Fields and Preview screens"),
+    ("CAMT.053, CAMT.054, MT940", "ISO 20022 and SWIFT bank-to-business statement formats", "Same Configure, Map Fields and Preview screens"),
+    ("PDF", "The statement as the bank prints it; only for banks on Zoho's supported list", "Bank name and, if the file is locked, its password"),
+]
+_zb_fmt_rows = "".join(f"<tr><td>{a}</td><td>{b}</td><td>{c}</td></tr>" for a, b, c in _zb_fmt)
+_zb_cols = [
+    ("Double Column", "Separate deposit and withdrawal columns", "Date | Description | Withdrawals | Deposits", "Positive numbers only"),
+    ("Single Column and Amount Type", "One amount column plus a column that says debit or credit", "Date | Description | Type (debit/credit) | Amount", "Positive numbers only"),
+    ("Single Column with Negative Values", "One signed amount column", "Date | Description | Amount (-45.00 for money out)", "Positive = deposit, negative = withdrawal"),
+]
+_zb_col_rows = "".join(f"<tr><td><b>{a}</b></td><td>{b}</td><td><code>{c}</code></td><td>{d}</td></tr>" for a, b, c, d in _zb_cols)
+_zb_err = [
+    ("Unsupported file format", "Export again as CSV, OFX or QIF, or open the file in a spreadsheet and save it as CSV"),
+    ("Incorrect date format", "Zoho's troubleshooting article says dates should be DD-MM-YYYY; reformat the date column if your bank exports MM/DD/YYYY"),
+    ("Incorrect character encoding", "Pick the encoding that matches the file's language or script on the Configure step"),
+    ("Wrong Amount Column Type", "Open the file, count the amount columns and pick the matching type from the table above"),
+    ("Negative values in the amount column", "With Double Column or Single Column and Amount Type, strip minus signs, or switch to Single Column with Negative Values"),
+]
+_zb_err_rows = "".join(f"<tr><td>{a}</td><td>{b}</td></tr>" for a, b in _zb_err)
+_zb_free_txt = (f"Statement import is included on every Zoho Books plan, including the {_zb_free_name} plan, according to Zoho's plan comparison page checked December 4, 2026. "
+                if _zb_free_name else "Statement import is included on every Zoho Books plan, according to Zoho's plan comparison page checked December 4, 2026. ")
+_zb_feed_txt = (f"Automatic bank feeds through a third-party provider start on {_zb_feed_plan} ({_zb_feed_price}), so on the {_zb_free_name} plan importing statements is the main way to get bank transactions into your books without typing them."
+                if _zb_free_name else f"Automatic bank feeds through a third-party provider start on {_zb_feed_plan} ({_zb_feed_price}).")
+
+guide_page({
+    "slug": "zoho-books-import-bank-statement", "crumb": "Import a bank statement into Zoho Books", "dept": "Finance", "cats": ["best-accounting-software"],
+    "date": "2026-12-04", "kicker": "How-to",
+    "title": "How to Import a Bank Statement into Zoho Books",
+    "seo_title": "How to Import a Bank Statement into Zoho Books | Vettlo",
+    "desc": "Import a bank statement into Zoho Books step by step: supported formats, the right Amount Column Type, PDF imports, five common errors and how to undo it.",
+    "card": "Steps, file formats, which column type to pick, fixes for failed imports and how to undo one.",
+    "answer": ("To import a bank statement into Zoho Books, go to Banking, open the bank or card account, click the gear icon and select Import Statement, upload a CSV, TSV, OFX, QIF, CAMT or MT940 file, choose the Amount Column Type, encoding and delimiter, map the fields, then click Import on the Preview tab. "
+               "The lines arrive as uncategorized transactions that you match or categorize, and if you uploaded the wrong file, Undo Last Import on the same gear menu removes the latest import."),
+    "sections": [
+        ("before", "What do you need before importing a bank statement into Zoho Books?", f"""<p>You need a statement file from your bank in a supported format and a bank or credit card account set up under {_zb_bank} in Zoho Books. {_zb_free_txt}{_zb_feed_txt}</p>
+<p>Zoho Books is the best-value pick on our <a href="{_ac_cat}">accounting software shortlist</a>; plan limits and pricing are in the {_zb_rv} review. This guide covers only getting statement lines into Zoho Books. How to reconcile them afterward is in our <a href="/guides/bank-reconciliation/">bank reconciliation guide</a>.</p>
+<p>Zoho's help pages list these file formats. The knowledge base article and troubleshooting article also name XLS; the main help page adds MT940 and PDF.</p>
+<div class="table-wrap"><table><thead><tr><th>Format</th><th>What it is</th><th>What you set during import</th></tr></thead><tbody>{_zb_fmt_rows}</tbody></table></div>
+<p>Download the statement for one closed period (a full month is easiest to reconcile) and keep the original file until the import checks out.</p>"""),
+        ("steps", "How do you import a bank statement into Zoho Books, step by step?", f"""<p>Import a CSV, TSV, OFX, QIF, CAMT or MT940 statement from the account's page in {_zb_bank}: configure the file, map its columns, preview, then import. These steps follow Zoho's help page on adding bank transactions, fetched December 4, 2026.</p>
+<ol>
+<li><b>Open the account.</b> Select {_zb_bank} in the left sidebar and click the bank or credit card account.</li>
+<li><b>Start the import.</b> Click the gear icon at the top right and select <b>Import Statement</b>. (Zoho's older knowledge base article shows an <b>Import Statement</b> button at the top right instead; it's the same screen.)</li>
+<li><b>Choose the file.</b> Pick it from your computer or from Zoho's <b>Documents</b>.</li>
+<li><b>Set the Amount Column Type.</b> Choose <b>Double Column</b>, <b>Single Column and Amount Type</b> or <b>Single Column with Negative Values</b> to match how your file shows money in and out (see the next section).</li>
+<li><b>Set Character Encoding and File Delimiter</b>, then click <b>Next</b>. Zoho suggests opening the file first to confirm its encoding.</li>
+<li><b>Map Fields.</b> Zoho Books auto-selects the closest field for each column header; check the date, description and amount columns, and save the mapping if you'll import from this bank again.</li>
+<li><b>Preview.</b> Click <b>Next</b>. The Preview tab flags errors and unmapped fields; use <b>Previous</b> to go back and fix settings.</li>
+<li><b>Import.</b> Click <b>Import</b>. The lines appear in the account's <b>Uncategorized Transactions</b> tab.</li>
+</ol>
+<p>Saving the field mapping in step 6 is the main time saver: the next statement from the same bank goes straight through, as long as the bank doesn't change its export layout.</p>"""),
+        ("columns", "Which Amount Column Type should you choose?", f"""<p>Pick the Amount Column Type by counting the money columns in your file: two columns means Double Column, one column with a debit/credit flag means Single Column and Amount Type, and one signed column means Single Column with Negative Values. A wrong choice is one of the five import errors Zoho lists.</p>
+<div class="table-wrap"><table><thead><tr><th>Amount Column Type</th><th>Use it when your file has</th><th>Example header row</th><th>Amount values</th></tr></thead><tbody>{_zb_col_rows}</tbody></table></div>
+<p>The header rows are illustrations; your bank's column names will differ, which is what the Map Fields step is for. The sign rule in the last column comes from Zoho's troubleshooting article: with the first two types, a minus sign in the amount column makes the import fail.</p>"""),
+        ("pdf", "Can you import a PDF or emailed bank statement into Zoho Books?", f"""<p>Yes. Zoho Books imports PDF statements from the banks and card issuers on its supported list, and it can pick up statements your bank emails to you if you turn on auto-forwarding. Both are covered on Zoho's add-transactions help page.</p>
+<p><b>PDF statements.</b> Start the same way (gear icon &gt; <b>Import Statement</b>), choose the PDF, then select your bank's name. Zoho's list includes US banks such as Chase, Bank of America, Capital One, TD Bank and Truist. If the PDF is password protected, tick the password option and enter it. Click <b>Import</b>, check the Preview tab, and click <b>Import</b> again. There's no column mapping for PDFs, so check the preview's dates and amounts against the printed statement.</p>
+<p><b>Emailed statements.</b> With auto-forwarding set up, forwarded statements with attachments land in Zoho Books. Go to {_zb_bank}, click <b>Bank Statement</b> at the top right, find the file under the inbox section and click <b>Add to Bank</b>. For CSV, TSV, OFX, QIF and CAMT.053 files you then pick the account and finish the usual Configure, Map Fields and Preview steps. Zoho advises checking first that your bank emails statements in one of these formats.</p>"""),
+        ("errors", "Why is your Zoho Books bank statement import failing?", f"""<p>Most failed imports come down to one of five causes Zoho lists in its troubleshooting article: an unsupported format, the date format, the character encoding, the Amount Column Type, or negative amounts. Fix the file or the setting, then import again.</p>
+<div class="table-wrap"><table><thead><tr><th>Cause</th><th>Fix</th></tr></thead><tbody>{_zb_err_rows}</tbody></table></div>
+<p><b>Imported the wrong file or the same one twice?</b> Click the gear icon and select <b>Undo Last Import</b>, review the transactions that will be deleted, and click <b>Undo Import</b>. It only reverses the most recent import, so undo before you import anything else.</p>
+<p><b>Duplicates.</b> Zoho Books excludes duplicate lines automatically; you'll find them under the arrow next to <b>Uncategorized Transactions</b> &gt; <b>Automatically Excluded</b>. A duplicate it missed can be ticked and excluded by hand with <b>Exclude</b>, after entering a reason.</p>"""),
+        ("after", "What should you do after the import?", f"""<p>After the import, clear the account's <b>Uncategorized Transactions</b> tab: match each line to an invoice, bill or other record already in Zoho Books, or categorize it as a new transaction, then reconcile the account against the statement balance.</p>
+<ul>
+<li><b>Match found.</b> Lines with this tag already have a likely record in your books; check it and click <b>Match</b>.</li>
+<li><b>Recognized.</b> A transaction rule has filled in the details; check them, click <b>Categorize</b> and <b>Save</b>.</li>
+<li><b>Everything else.</b> Click the line to see <b>Possible Matches</b>, or click <b>Categorize</b> and enter the account, contact and details yourself.</li>
+</ul>
+<p>Rules are worth setting up if you import monthly, since recurring fees and transfers then arrive pre-filled. Once the tab is empty, run the reconciliation; the steps and the usual reasons balances don't agree are in <a href="/guides/bank-reconciliation/#mismatch">why a bank reconciliation doesn't balance</a>.</p>
+<p>If uploading files every month is the problem, a paid Zoho Books plan adds automatic feeds, or compare how other tools connect to banks: the {_zb_alt} reviews cover their bank feeds, <a href="/compare/xero-vs-zohobooks/">Xero vs Zoho Books</a> compares the two head to head, and QuickBooks users with a stuck connection can start with <a href="/guides/quickbooks-bank-feed-not-updating/">QuickBooks bank feed not updating</a>.</p>"""),
+    ],
+    "faqs": [
+        ("Can you import bank statements on the Zoho Books free plan?",
+         f"Yes. Zoho's plan comparison page lists importing bank and credit card statements on every plan{', including ' + _zb_free_name if _zb_free_name else ''}. Automatic bank feeds through a third-party provider start on {_zb_feed_plan}."),
+        ("What file formats does Zoho Books accept for bank statements?",
+         "Zoho's help pages list CSV, TSV, XLS, OFX, QIF, CAMT.053, CAMT.054, MT940 and PDF. PDF import works only for banks and card issuers on Zoho's supported list, such as Chase, Bank of America and Capital One."),
+        ("How do I undo a bank statement import in Zoho Books?",
+         "In the bank account, click the gear icon, select Undo Last Import, review the transactions that will be deleted and click Undo Import. It reverses only the most recent import."),
+        ("Why do imported transactions show as uncategorized in Zoho Books?",
+         "Every imported statement line starts in the Uncategorized Transactions tab. You then match it to an existing record or categorize it as a new transaction; until you do, it isn't part of your books."),
+    ],
+    "sources": [
+        ("Zoho Books Help: Add transactions (import statements, PDF, auto-forwarding, undo)", "https://www.zoho.com/books/help/banking/add-transactions.html"),
+        ("Zoho Books KB: How do I import a bank statement?", "https://www.zoho.com/books/kb/banking/how-to-import-a-bank-statement.html"),
+        ("Zoho Books KB: I get an error while importing a bank statement", "https://www.zoho.com/books/kb/banking/error-while-importing-bank-statement.html"),
+        ("Zoho Books KB: Excluding transactions", "https://www.zoho.com/books/kb/banking/transaction-exclude.html"),
+        ("Zoho Books Help: Match and categorize transactions", "https://www.zoho.com/books/help/banking/match-categorize.html"),
+        ("Zoho Books plan comparison", "https://www.zoho.com/books/pricing/pricing-comparison.html"),
+    ],
+})
