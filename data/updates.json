@@ -150,9 +150,9 @@
     "note": "Re-verified Zendesk ($19/$55/$115 annual, $25/$69/$149 monthly, 5-10 AI resolutions per agent, $1.50-$2.00 extra) and Freshdesk ($19 Growth, $55 Pro, 500 AI agent sessions, $29 Copilot add-on, 14-day Enterprise trial) on vendor pricing pages (no changes) and refreshed G2 review counts (ratings unchanged; Zendesk 7,123 to 7,129, Freshdesk 3,977 to 4,014)."
   },
   "/compare/gong-vs-avoma/": {
-    "updated": "2026-11-05",
-    "checked": "2026-11-05",
-    "note": "Re-verified Gong and Avoma pricing pages (Gong still quote-only; Avoma's Organization plan, $29/seat annually, added to the pricing row) and refreshed G2 review counts."
+    "updated": "2026-12-05",
+    "checked": "2026-12-05",
+    "note": "Re-verified Gong (still quote-only, per-user licenses plus platform fee) and Avoma pricing pages (Startup $19, Organization $29, Enterprise $39, add-ons $29: unchanged); G2 counts refreshed (Gong 6,787 to 6,798, Avoma 1,366 to 1,368)."
   },
   "/compare/quickbooks-vs-xero/": {
     "updated": "2026-11-06",
@@ -160,9 +160,9 @@
     "note": "Re-verified QuickBooks Online and Xero pricing pages (prices unchanged; bill approval workflows corrected to QuickBooks Advanced, not Plus) and refreshed G2 review counts."
   },
   "/compare/outreach-vs-salesloft/": {
-    "updated": "2026-11-06",
-    "checked": "2026-11-06",
-    "note": "Re-verified Outreach Amplify tiers and Salesloft pricing page (both still quote-only, packaging unchanged) and refreshed G2 review counts."
+    "updated": "2026-12-05",
+    "checked": "2026-12-05",
+    "note": "Re-verified both pricing pages: Outreach Amplify tiers unchanged; Salesloft now sells three per-user packages (Sales execution, Revenue predictability, Connected revenue) with no platform fee and per-seat AI agent add-ons, so its side of the comparison was rewritten. Salesloft G2 9,918 to 9,917 reviews."
   },
   "/tools/best-payroll-software/": {
     "updated": "2026-11-19",
@@ -348,5 +348,10 @@
     "updated": "2026-12-04",
     "checked": "2026-12-04",
     "note": "Rewrote Concord's side for its new quote-only, documents-kept pricing with unlimited users; added ContractSafe's Finalize ($660) and Maximize ($815) starting prices."
+  },
+  "/tools/semrush-review/": {
+    "updated": "2026-12-05",
+    "checked": "2026-12-05",
+    "note": "Added Semrush's plan-by-plan prices, features and limits (SEO, Starter, Pro+, Advanced, Enterprise) from its SEO & AI Search pricing page."
   }
 }

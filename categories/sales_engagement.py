@@ -43,10 +43,10 @@ SE = {
         "salesloft": {
             "name": "Salesloft", "short": "Salesloft", "url": "https://www.salesloft.com/",
             "bf": "Best for enterprise teams that want engagement, calls and forecasting together",
-            "price": "Pricing on request", "price_note": "No public prices", "trial": "Self-guided tour; no trial listed", "trial_short": "Demo only",
-            "g2": ("4.5", "9,918", "https://www.g2.com/products/salesloft/reviews"),
+            "price": "Pricing on request", "price_note": "Three packages priced per user, no public prices", "trial": "Self-guided tour; no trial listed", "trial_short": "Demo only",
+            "g2": ("4.5", "9,917", "https://www.g2.com/products/salesloft/reviews"),
             "scores": [5, 4, 2.5, 5, 5, 2],
-            "what": "Salesloft groups Cadence (sequences), Conversation Intelligence, Deals and Rhythm for account teams, plus Clari Forecast, Inspect and analytics for leaders. Pricing is only available from sales.",
+            "what": "Salesloft sells three packages priced per user: Sales execution (Cadence sequences, Rhythm and CRM sync), Revenue predictability (Clari Forecast, Inspect and Analytics) and Connected revenue, which combines both. Conversation Intelligence is in every package; prices are only available from sales.",
             "who": "Enterprise and mid-market sales orgs that want outreach, call recording and forecasting from one vendor.",
             "why": "Its product line covers the rep's daily workflow and the leader's forecast in one place, which reduces the number of tools RevOps has to connect.",
             "pros": ["Sequences, call intelligence and forecasting from one vendor", "Highly rated by users (4.5/5 on G2 across almost 10,000 reviews)", "Built for manager coaching and inspection"],
@@ -114,7 +114,7 @@ SE = {
     ],
     "faqs": [
         ("What is the best sales engagement platform?", "For most startups and mid-market teams, Apollo.io: it scores highest in our ranking because it pairs a large contact database with unlimited sequences on its $49 Basic plan. Enterprises that need governance and analytics across many reps usually shortlist Outreach and Salesloft."),
-        ("How much do Outreach and Salesloft cost?", "Neither publishes prices. Outreach lists four Amplify tiers with a 'Request pricing' button, and Salesloft directs buyers to talk to sales. Expect annual contracts quoted per seat."),
+        ("How much do Outreach and Salesloft cost?", "Neither publishes prices. Outreach lists four Amplify tiers with a 'Request pricing' button, and Salesloft quotes its three packages per user after a call, with no platform fee. Expect annual contracts quoted per seat."),
         ("What is the difference between sales engagement and cold email software?", "Sales engagement platforms run multichannel sequences (email, calls, LinkedIn) tied to the CRM, with analytics for managers. Cold email tools such as Instantly focus on sending volume and deliverability across many inboxes."),
         ("Is there a free sales engagement platform?", "Apollo.io has a free plan with 2 sequences and 900 credits per seat per year, and Mixmax has a free plan for 50 recipients a month. Most others offer 14-day trials."),
         ("Do I need a sales engagement platform if my CRM has sequences?", "Not always. CRMs such as HubSpot Sales Hub Professional and Pipedrive Growth include email sequences. Dedicated platforms add multichannel steps, deliverability controls and deeper analytics."),

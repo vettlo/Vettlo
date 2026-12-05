@@ -1885,7 +1885,7 @@
       ]
     },
     "notes": [
-      "Salesloft's pricing page (salesloft.com/pricing) shows no plans or prices; it books a call with sales, and the help center points customers to their account representative for pricing.",
+      "Salesloft's pricing page (salesloft.com/pricing, Dec 5, 2026) shows no prices; it lists three per-user packages (Sales execution, Revenue predictability, Connected revenue), says there is no platform fee, and starts quotes with a 15-minute call. The help center points customers to their account representative for pricing.",
       "Add-ons available with any package: Forecasting (forecast roll-up and submission with AI next-step recommendations for deals), Account Agent (buyer identification, account and person research agents), Coaching Agent (Sales Strategist Agent) and Dialer, priced in a separate Dialer Pricing Guide.",
       "Calling from the Salesloft mobile app needs the Dialer add-on.",
       "Legacy packages sold from February 2020 to August 2025 (Premier, Prospect, Sell, Engage, Enterprise, Essentials) are no longer sold; the legacy Essentials Conversations trial allowed 20 recordings per user over 6 months.",
@@ -2119,6 +2119,52 @@
       "Webinars can also be bought as a one-month plan; pay-per-attendee licenses for Webinars Plus and Events give a set number of attendee slots over 12 months, with an extra per-attendee charge above it (the page doesn't list the amount).",
       "Attendees don't need a Zoom account. Unpaid events can take unlimited registrations, but only your plan's capacity can join.",
       "Verified nonprofits get 50% off Webinars. Professional Event Services is an add-on on all three plans, with no price listed. No free trial is mentioned on the pricing page."
+    ]
+  },
+  "Semrush": {
+    "checked": "2026-12-05",
+    "source": ["Semrush SEO & AI Search plans and pricing", "https://www.semrush.com/pricing/seo-ai-search/"],
+    "plans": [
+      ["Free", "$0, no credit card required", "1 demo project, 10 reports per day across the main tools, Help Center and basic onboarding"],
+      ["SEO", "$117.33/mo billed annually or $139 monthly", "5 websites, 500 keywords tracked daily, basic keyword research and competitor analysis, Position Tracking, Site Audit, AI search performance and sentiment, AI visibility reports for any domain, custom prompt monitoring"],
+      ["Starter", "$165.17/mo billed annually or $199 monthly", "5 websites, 500 keywords daily, full keyword research and optimization tools, competitor insights tools, MCP access, 50 AI prompts tracked daily across Google Search, ChatGPT, Perplexity and Gemini, 1 domain for AI brand performance, 300 AI visibility reports a day, AI-ready Site Audit"],
+      ["Pro+", "$248.17/mo billed annually or $299 monthly", "Everything in Starter plus 15 websites, 1,500 keywords daily, historical SEO data, content optimization, keyword cannibalization analysis, multi-location and device tracking, 100 AI prompts tracked daily"],
+      ["Advanced", "$455.67/mo billed annually or $549 monthly", "Everything in Pro+ plus 40 websites, 5,000 keywords daily, SEO share of voice, API data integration, 200 AI prompts tracked daily"],
+      ["Enterprise", "Pricing on request", "Unlimited projects and custom limits, large-scale AI prompt tracking, multi-million-page crawling, custom integrations and API, SSO, dedicated account manager with enterprise SLA and 24/7 support"]
+    ],
+    "first_plan": [
+      ["Position Tracking and Site Audit", "SEO"],
+      ["AI visibility reports and AI sentiment monitoring", "SEO"],
+      ["Full keyword research and competitor insights tools", "Starter"],
+      ["MCP access", "Starter"],
+      ["Daily AI prompt tracking (50 prompts)", "Starter"],
+      ["Historical SEO data", "Pro+"],
+      ["Content optimization and keyword cannibalization analysis", "Pro+"],
+      ["Multi-location and device tracking", "Pro+"],
+      ["SEO share of voice", "Advanced"],
+      ["API data integration", "Advanced"],
+      ["SSO", "Enterprise"]
+    ],
+    "limits": {
+      "cols": ["SEO", "Starter", "Pro+", "Advanced"],
+      "rows": [
+        ["Price, billed annually", "$117.33/mo", "$165.17/mo", "$248.17/mo", "$455.67/mo"],
+        ["Price, billed monthly", "$139/mo", "$199/mo", "$299/mo", "$549/mo"],
+        ["Websites to monitor", "5", "5", "15", "40"],
+        ["Keywords tracked daily", "500", "500", "1,500", "5,000"],
+        ["AI prompts tracked daily", "Not stated", "50", "100", "200"],
+        ["AI visibility reports per day", "Not stated", "300", "Not stated", "Not stated"],
+        ["Mobile data", "Yes", "Yes", "Yes", "Yes"],
+        ["SEO share of voice", "No", "No", "No", "Yes"]
+      ]
+    },
+    "notes": [
+      "Annual billing saves up to 17% against monthly billing, per the pricing page.",
+      "The pricing page offers a 7-day free trial (\"Try Semrush free for seven days. Cancel anytime.\") and a free plan with no card required.",
+      "Add-ons: additional users from $45/mo each, Lead Generation $90/mo, Base Report $10/mo and Pro Report $20/mo.",
+      "The SEO plan includes only basic keyword research and competitor analysis; the full research tools start on Starter.",
+      "The SEO & AI Search page doesn't state how many users each plan includes, results per report or crawl limits.",
+      "Plans can be cancelled, upgraded or downgraded at any time unless you have custom terms in a signed agreement."
     ]
   }
 }
