@@ -40,9 +40,9 @@
     "note": "Re-verified all 8 CRMs on vendor pricing pages and G2 (Nov 28): Attio Plus is now priced per workspace ($40/mo with 1 user, extra users $35); Freshsales trial is 14 days (was 21); other prices unchanged; G2 counts refreshed, ratings unchanged. Zoho CRM's paid prices couldn't be read on Zoho's page and stay as verified Nov 4."
   },
   "/tools/best-crm-for-small-business/": {
-    "updated": "2026-11-04",
-    "checked": "2026-11-04",
-    "note": "Re-verified list prices, plans and trials for all 8 CRMs on vendor pricing pages (no price changes; Zoho CRM's $14 Standard price confirmed on Zoho's own site) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-12-07",
+    "checked": "2026-11-28",
+    "note": "Page restored with small-team content of its own: year-one cost at 1, 3, 5 and 10 users for every CRM, free-plan options and fit notes; prices as re-verified for the main CRM ranking on Nov 28."
   },
   "/compare/hubspot-vs-pipedrive/": {
     "updated": "2026-11-28",

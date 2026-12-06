@@ -86,7 +86,7 @@ FOOTER = f"""<footer class="site-foot"><div class="wrap">
 <p>Reviews of the software businesses run on.</p></div>
 <div><h4>Tools</h4><ul><li><a href="/reviews/">All reviews</a></li><li><a href="/best-tools/">All categories</a></li><li><a href="/guides/">Guides</a></li><li><a href="/contact/">Suggest a tool</a></li></ul></div>
 <div><h4>Trust</h4><ul><li><a href="/methodology/">How we vet</a></li><li><a href="/how-we-make-money/">How we make money</a></li></ul></div>
-<div><h4>Company</h4><ul><li><a href="/about/">About Vettlo</a></li><li><a href="/vendors/">For vendors</a></li><li><a href="/badges/">Badges for vendors</a></li><li><a href="/write-for-us/">Write for us</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://www.linkedin.com/company/vettlo/" rel="me noopener" target="_blank">LinkedIn</a></li></ul></div>
+<div><h4>Company</h4><ul><li><a href="/about/">About Vettlo</a></li><li><a href="/vendors/">For vendors</a></li><li><a href="/badges/">Badges for vendors</a></li><li><a href="/write-for-us/">Write for us</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://www.linkedin.com/company/vettlo/" rel="me noopener" target="_blank">LinkedIn</a></li><li><a href="https://www.youtube.com/@vettlocom" rel="me noopener" target="_blank">YouTube</a></li></ul></div>
 </div>
 <div class="legal"><span>© {YEAR} Vettlo. All rights reserved.</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/refunds/">Refunds</a></span></div>
 </div></footer>"""
@@ -168,7 +168,7 @@ def answer_box(lead, items):
 ORG = {"@context": "https://schema.org", "@type": "Organization", "name": "Vettlo", "url": DOMAIN,
        "logo": DOMAIN + "/assets/logo.svg", "description": "Reviews of business software, scored on published criteria.",
        "contactPoint": {"@type": "ContactPoint", "contactType": "editorial", "url": DOMAIN + "/contact/", "availableLanguage": "English"},
-       "sameAs": ["https://www.linkedin.com/company/vettlo/"]}
+       "sameAs": ["https://www.linkedin.com/company/vettlo/", "https://www.youtube.com/@vettlocom"]}
 
 DEPTS = [
     ("Sales", "Pipeline, prospecting and calling", [
@@ -778,16 +778,27 @@ SB_ORDER = sorted([t for t in SB_FIT if sb_score(t) >= THRESHOLD], key=lambda t:
 SB_FAQS = [
     ("What is the best CRM for a small business?", f"For most small sales teams, Pipedrive: it scores highest in our small-business ranking ({sb_score('pipedrive')}/100) because reps adopt it quickly and it lists sequences, automation and forecast reports on its $39 Growth plan. If you need a free start, HubSpot's free plan covers up to 2 users."),
     ("What is the best free CRM for a small business?", "HubSpot's free plan covers up to 2 users, Zoho CRM's free edition covers up to 3 users, and Attio's free plan covers up to 3 seats. Pipedrive, Freshsales, Close and folk offer free trials instead of free plans."),
-    ("How much should a small business spend on a CRM?", "Entry plans on our list run from $7 to $35 per user per month on annual billing, so a 5-person team pays roughly $420 to $2,100 in year one. Plans with sales automation usually cost $35 to $100 per user per month."),
+    ("How much should a small business spend on a CRM?", "Entry plans on our list run from $7 to $35 per user per month on annual billing, so a 5-person team pays roughly $420 to $2,160 in year one. Plans with sales automation usually cost $35 to $100 per user per month."),
     ("Does a small business need a CRM?", "Once more than one person is following up with leads or customers, a shared CRM stops deals from slipping through spreadsheets and inboxes. Many teams start on a free plan and move to paid when they need automation."),
     ("Is Salesforce good for small businesses?", "Salesforce Starter Suite is priced for small teams, and it suits companies that expect to grow quickly. Most small teams without an admin will find Pipedrive, HubSpot or Zoho faster to set up."),
 ]
+
+SB_REVIEW = {t: f"/tools/{t if t != 'zoho' else 'zoho-crm'}-review/" for t in ("pipedrive", "zoho", "close", "attio", "freshsales")}
+SB_REVIEW.update({"hubspot": "/tools/hubspot-sales-hub-review/", "salesforce": "/tools/salesforce-sales-cloud-review/"})
+SB_REVIEW_TXT = {t: f"{TOOL_BY_ID[t]['name']} review" for t in SB_REVIEW}
+
+
+def _sb_cost(t, users):
+    """Year-one list cost of the entry plan, billed annually (Attio prices per workspace with 1 user, extra users cheaper)."""
+    if t == "attio":
+        return f"${(40 + 35 * (users - 1)) * 12:,}"
+    return f"${ENTRY_PRICE[t] * users * 12:,}"
 
 
 def sb_page():
     order = SB_ORDER
     short = "".join(f'<li><span class="rank">{i}</span><span><a class="nm" href="#{t}">{TOOL_BY_ID[t]["name"]}</a><br><span class="bf">{SB_FIT[t][0]}</span></span><span class="sc">{sb_score(t)}<small>/100</small></span><a class="btn ghost small" href="#{t}">Details</a></li>' for i, t in enumerate(order, 1))
-    rows = "".join(f'<tr><td class="num">{i}</td><td><a href="#{t}"><b>{TOOL_BY_ID[t]["name"]}</b></a></td><td>{SB_FIT[t][0].replace("Best ", "").capitalize()}</td><td class="num">From {PRICING[t]["price"]}</td><td>{PRICING[t]["short"]}</td><td class="num">${ENTRY_PRICE[t]*60:,}</td><td class="num"><b>{sb_score(t)}</b>/100</td></tr>' for i, t in enumerate(order, 1))
+    rows = "".join(f'<tr><td class="num">{i}</td><td><a href="#{t}"><b>{TOOL_BY_ID[t]["name"]}</b></a></td><td>{SB_FIT[t][0].replace("Best ", "")[:1].upper() + SB_FIT[t][0].replace("Best ", "")[1:]}</td><td class="num">From {PRICING[t]["price"]}</td><td>{PRICING[t]["short"]}</td><td class="num">{_sb_cost(t, 5)}</td><td class="num"><b>{sb_score(t)}</b>/100</td></tr>' for i, t in enumerate(order, 1))
     cards = []
     for i, t in enumerate(order, 1):
         tool = TOOL_BY_ID[t]
@@ -799,9 +810,8 @@ def sb_page():
 <div class="spec"><div><span class="label">Starting price</span><b>From {PRICING[t]['price']}</b><span class="small muted">{PRICING[t]['note']}</span></div><div><span class="label">Free trial / plan</span><b>{PRICING[t]['trial']}</b></div><div><span class="label">Small-business score</span><b>{sb_score(t)}/100</b></div><div><span class="label">G2 user rating</span><b>{G2[t][0]}/5</b><a class="small" href="{G2[t][2]}" target="_blank" rel="noopener">{G2[t][1]} reviews</a></div></div>
 <div class="tool-body">
 <p><b>Why it suits small businesses:</b> {SB_FIT[t][1]}</p>
-<p>{tool['what']}</p>
-<div class="pc"><div class="pros"><h4>Strengths</h4><ul>{pros}</ul></div><div class="cons"><h4>Watch-outs</h4><ul>{cons}</ul></div></div>
-<p class="small muted"><b>Skip it if:</b> {tool['notavoid']}</p>
+<div class="table-wrap"><table><thead><tr><th>Entry plan, billed annually</th><th>Solo (1 user)</th><th>3 users</th><th>10 users</th></tr></thead><tbody><tr><td>Year-one list cost</td><td class="num">{_sb_cost(t, 1)}</td><td class="num">{_sb_cost(t, 3)}</td><td class="num">{_sb_cost(t, 10)}</td></tr></tbody></table></div>
+<p class="small muted"><b>Free option:</b> {PRICING[t]['trial']}. Full scores, strengths and watch-outs are in our <a href="{SB_REVIEW.get(t, '/tools/best-crm-software/#' + t)}">{SB_REVIEW_TXT.get(t, 'main CRM ranking')}</a>.</p>
 </div></article>""")
     wrows = "".join(f'<tr><td>{n}</td><td class="num">{w}%</td><td class="num">{sw}%</td></tr>' for (n, w), sw in zip(CRITERIA, SB_WEIGHTS))
     faq = "".join(f'<details class="faq"><summary>{q}</summary><p>{a}</p></details>' for q, a in SB_FAQS)
@@ -821,7 +831,7 @@ def sb_page():
 <section id="shortlist"><h2>The shortlist</h2><ol class="shortlist">{short}</ol></section>
 <section id="compare"><h2>Small-business CRMs compared</h2>
 <div class="table-wrap"><table><thead><tr><th>#</th><th>Tool</th><th>Best for</th><th>Starting price</th><th>Free plan / trial</th><th>5 users, year one*</th><th>Score</th></tr></thead><tbody>{rows}</tbody></table></div>
-<p class="small muted">*Entry plan list price × 5 users × 12 months, billed annually, from each vendor's pricing page on {PRICES_CHECKED}. Entry plans differ in features; check each tool below.</p></section>
+<p class="small muted">*Entry plan list price × 5 users × 12 months, billed annually (Attio: $40 workspace price with 1 user plus $35 per extra user), from each vendor's pricing page on {PRICES_CHECKED}. Entry plans differ in features; check each tool below.</p></section>
 <section class="prose" id="free"><h2>Best free CRMs for small businesses</h2>
 <ul><li><b>HubSpot:</b> free plan for up to 2 users, no credit card required.</li><li><b>Zoho CRM:</b> free edition for up to 3 users.</li><li><b>Attio:</b> free plan for up to 3 seats.</li></ul>
 <p>Pipedrive, Freshsales, Close and folk offer 14-day free trials instead. Salesforce offers a Free Suite and a free trial.</p></section>
@@ -835,7 +845,7 @@ def sb_page():
 <li><b>Test with real deals.</b> Import 20 live deals during the trial and run your normal week in the tool.</li>
 <li><b>Check the exit.</b> Make sure you can export contacts, deals and activity history before you commit.</li></ol></section>
 <section id="faq"><h2>Small business CRM FAQ</h2><div>{faq}</div></section>
-<section class="prose"><h2>Related</h2><ul><li><a href="/tools/best-crm-software/">Best CRM software for sales teams</a></li><li><a href="/tools/best-free-crm-software/">Best free CRM software</a></li><li><a href="/compare/hubspot-vs-pipedrive/">HubSpot vs Pipedrive</a></li><li><a href="/compare/salesforce-vs-hubspot/">Salesforce vs HubSpot</a></li><li><a href="/tools/best-pipedrive-alternatives/">Best Pipedrive alternatives</a></li><li><a href="/tools/best-hubspot-alternatives/">Best HubSpot alternatives</a></li></ul></section>
+<section class="prose"><h2>Related</h2><ul><li><a href="/tools/best-crm-software/">Best CRM software for sales teams</a></li><li><a href="/compare/hubspot-vs-pipedrive/">HubSpot vs Pipedrive</a></li><li><a href="/compare/salesforce-vs-hubspot/">Salesforce vs HubSpot</a></li><li><a href="/tools/best-pipedrive-alternatives/">Best Pipedrive alternatives</a></li><li><a href="/tools/best-hubspot-alternatives/">Best HubSpot alternatives</a></li></ul></section>
 <section class="author-box"><div class="avatar team-mark">{LOGO}</div><div><b>Vettlo Editorial Team</b><p class="small muted">Researched and written by the Vettlo editorial team using our <a href="/methodology/">methodology</a>.</p></div></section>
 </div>
 <nav class="toc" aria-label="On this page"><span class="label">On this page</span><a href="#shortlist">Shortlist</a><a href="#compare">Comparison table</a><a href="#free">Free CRMs</a><a href="#reviews">Reviews</a><a href="#weights">How we scored</a><a href="#faq">FAQ</a></nav>
@@ -861,7 +871,8 @@ def sb_page():
          body, cur="/best-tools/", jsonld=ld, ptype="article")
 
 
-# The small-business CRM page was merged into the main CRM shortlist (301 in data/redirects.json).
+# Small-business CRM page: restored Dec 7, 2026 with its own cost tables and fit notes (not a re-cut of the main list's cards).
+sb_page()
 
 # ---------- COMPARE: HUBSPOT VS PIPEDRIVE
 CMP_UPDATED = "2026-10-14"
@@ -1599,6 +1610,7 @@ def build():
     link_compares()
     insert_review_links()
     _crm = PAGES["/tools/best-crm-software/"]
+    CLUSTER.setdefault("best-crm-software", []).insert(0, ("/tools/best-crm-for-small-business/", "Best CRM software for small businesses", "Shortlist"))
     _rel = "".join(f'<li><a href="{u}">{t}</a></li>' for u, t, k in CLUSTER.get("best-crm-software", []))
     _i = _crm["body"].find('<section class="author-box">')
     if _rel and _i > 0 and "<h2>Related</h2>" not in _crm["body"]:

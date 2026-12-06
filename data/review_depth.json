@@ -2205,5 +2205,152 @@
       ]
     },
     "notes": ["One attendee credit is used each time one attendee joins a session room, live, on replay or on demand; watching a session live and then its replay counts once. Registrants who never join and team members use no credits.", "Pro and Enterprise are billed annually; Livestorm's help center says monthly plans aren't offered.", "When a Pro account runs out of credits, registration stays open but new attendees can't join sessions until you move to a larger yearly pack. Enterprise can exceed its quota, which may bring overage charges.", "Unused credits don't roll over at renewal, according to Livestorm's help center; remaining credits are carried forward if you upgrade mid-term.", "Add-ons listed without prices: Livestorm AI Studio, Live Translations, Multiple Workspaces, Video Hosting Region (EU or USA), SAML SSO, Restreaming, RTMP Input and 100k extra monthly API calls.", "Paid features can be tried for free with no credit card; the trial length isn't stated.", "Credit packs, euro prices and Free plan limits are from Livestorm's help center article on attendee-based pricing; per-credit costs are our arithmetic from the yearly pack prices."]
+  },
+  "Mailchimp": {
+    "checked": "2026-12-06",
+    "source": ["Mailchimp marketing plans", "https://mailchimp.com/pricing/marketing/"],
+    "plans": [
+      ["Free", "$0", "250 contacts, up to 500 emails a month (250 a day), 1 seat, 1 audience, no automation flows; email support for the first 30 days"],
+      ["Essentials", "$13/mo for the first 12 months, at 500 contacts", "Monthly sends up to 10x your contact count, 3 seats, 3 audiences, automation flows of up to 4 steps, 24/7 email and chat support"],
+      ["Standard", "$20/mo for the first 12 months, at the entry contact tier", "Monthly sends up to 12x contacts, 5 seats, 5 audiences, up to 200 flows, predictive segments, generative AI tools and custom reports"],
+      ["Premium", "$350/mo for the first 12 months, at the entry contact tier", "Monthly sends up to 15x contacts, unlimited seats and audiences, multivariate testing, phone and priority support"]
+    ],
+    "first_plan": [
+      ["More than one audience", "Essentials"],
+      ["Automation flows", "Essentials (up to 4 steps)"],
+      ["Send custom-coded templates", "Standard"],
+      ["Predictive segments", "Standard"],
+      ["Generative AI tools", "Standard"],
+      ["Custom reports", "Standard"],
+      ["Multivariate testing", "Premium"],
+      ["Phone support", "Premium"]
+    ],
+    "limits": {"cols": ["Free", "Essentials", "Standard", "Premium"], "rows": [
+      ["Monthly email sends", "500 (250 a day)", "10x contacts", "12x contacts", "15x contacts"],
+      ["User seats", "1", "3", "5", "Unlimited"],
+      ["Audiences", "1", "3", "5", "Unlimited"],
+      ["Automation flows", "None", "Up to 4 steps", "Up to 200 flows", "Up to 200 flows"]
+    ]},
+    "notes": [
+      "Essentials and Standard have a 14-day free trial for new customers; Mailchimp asks for payment details at sign-up.",
+      "Premium has a 1-month trial for qualified new customers, arranged through sales.",
+      "Lists of 10,000+ contacts get 15% off the first 12 months, and nonprofits get 15% off.",
+      "Annual billing is available only for Premium and for Standard at 10,000+ contacts, through sales."
+    ]
+  },
+  "Notion": {
+    "checked": "2026-12-06",
+    "source": ["Notion pricing", "https://www.notion.com/pricing"],
+    "plans": [
+      ["Free", "$0", "Unlimited blocks for individuals, a limited block allowance for workspaces of 2+ members, 7-day page history, 5 MB file uploads, up to 10 guests"],
+      ["Plus", "$10 per seat/mo", "File uploads up to 5 GB, 30-day page history, a trial of Notion AI"],
+      ["Business", "$20 per seat/mo", "90-day page history, Notion AI with 1,500 Standard credits per seat a month, advanced page analytics"],
+      ["Enterprise", "Custom", "Custom page history, SCIM user provisioning, audit log, Enterprise Search (beta)"]
+    ],
+    "first_plan": [
+      ["5 GB file uploads", "Plus"],
+      ["30-day page history", "Plus"],
+      ["Full Notion AI credits", "Business"],
+      ["Advanced page analytics", "Business"],
+      ["SCIM user provisioning", "Enterprise"],
+      ["Audit log", "Enterprise"]
+    ],
+    "limits": {"cols": ["Free", "Plus", "Business", "Enterprise"], "rows": [
+      ["Page history", "7 days", "30 days", "90 days", "Custom"],
+      ["Max file upload", "5 MB", "5 GB", "5 GB", "5 GB"],
+      ["Notion AI", "Not included", "Trial", "1,500 credits per seat a month", "Custom"]
+    ]},
+    "notes": [
+      "Notion says yearly billing saves up to 20% compared with monthly billing.",
+      "Prices are per seat, so guests don't count toward the bill."
+    ]
+  },
+  "Trello": {
+    "checked": "2026-12-06",
+    "source": ["Trello pricing", "https://trello.com/pricing"],
+    "plans": [
+      ["Free", "$0", "Up to 10 collaborators and 10 boards per Workspace, 10 MB per file, 250 Workspace command runs a month"],
+      ["Standard", "$5 per user/mo billed annually, $6 monthly", "Unlimited boards, advanced checklists, custom fields, 250 MB per file, 1,000 command runs a month, single-board guests, AI"],
+      ["Premium", "$10 per user/mo billed annually, $12.50 monthly", "Calendar, timeline, table, dashboard and map views, unlimited command runs, admin and security features, Workspace templates"],
+      ["Enterprise", "$17.50 per user/mo billed annually ($210 a year per user)", "Everything in Premium plus multi-board guests and organization-wide controls"]
+    ],
+    "first_plan": [
+      ["Unlimited boards", "Standard"],
+      ["Custom fields", "Standard"],
+      ["Advanced checklists", "Standard"],
+      ["Single-board guests", "Standard"],
+      ["Timeline, calendar and table views", "Premium"],
+      ["Unlimited automation command runs", "Premium"],
+      ["Workspace templates", "Premium"],
+      ["Multi-board guests", "Enterprise"]
+    ],
+    "limits": {"cols": ["Free", "Standard", "Premium"], "rows": [
+      ["Boards per Workspace", "10", "Unlimited", "Unlimited"],
+      ["Max file size", "10 MB", "250 MB", "Not stated"],
+      ["Workspace command runs a month", "250", "1,000", "Unlimited"]
+    ]},
+    "notes": [
+      "Enterprise for 100 users works out to $21,000 a year at $17.50 per user per month.",
+      "Atlassian Guard is a separate subscription that starts at $4 per user per month."
+    ]
+  },
+  "QuickBooks Payroll": {
+    "checked": "2026-12-06",
+    "source": ["QuickBooks Payroll pricing", "https://quickbooks.intuit.com/payroll/pricing/"],
+    "plans": [
+      ["Workforce Payroll", "$50/mo + $7 per employee", "Full-service payroll with auto payroll, next-day direct deposit, 1099 e-filing, workers' comp through NEXT and 401(k) through Vestwell"],
+      ["Workforce Premium", "$88/mo + $13 per employee", "Same-day direct deposit, time tracking, HR resource center and handbook creator, automated I-9, benefits administration (extra fees)"],
+      ["Workforce Elite", "$134/mo + $17 per employee", "Tax penalty protection up to $25,000 a year and a personal HR advisor"]
+    ],
+    "first_plan": [
+      ["Same-day direct deposit", "Workforce Premium"],
+      ["Time tracking", "Workforce Premium"],
+      ["HR resource center", "Workforce Premium"],
+      ["Benefits administration", "Workforce Premium"],
+      ["Tax penalty protection", "Workforce Elite"],
+      ["Personal HR advisor", "Workforce Elite"]
+    ],
+    "limits": {"cols": ["Workforce Payroll", "Workforce Premium", "Workforce Elite"], "rows": [
+      ["Monthly cost, 5 employees", "$85", "$153", "$219"],
+      ["Monthly cost, 10 employees", "$120", "$218", "$304"],
+      ["Monthly cost, 25 employees", "$225", "$413", "$559"]
+    ]},
+    "notes": [
+      "Costs above use the regular list prices; Intuit often discounts the base fee for the first months.",
+      "Auto payroll, workers' comp and 401(k) options are on every plan; benefits administration starts at Premium and has extra fees."
+    ]
+  },
+  "Zoho CRM": {
+    "checked": "2026-12-06",
+    "source": ["Zoho CRM edition comparison", "https://www.zoho.com/crm/comparison.html"],
+    "plans": [
+      ["Free", "$0 for up to 3 users", "10 custom email templates, data export up to 10 times, 5,000 API calls a day"],
+      ["Standard", "$14 per user/mo billed annually, $20 monthly", "Multiple sales pipelines, mass email, custom modules"],
+      ["Professional", "Shown in local currency on Zoho's site", "Adds AI agents, predictive intelligence, process management, inventory management and unlimited reports"],
+      ["Enterprise", "Shown in local currency on Zoho's site", "Adds a developer sandbox, extended Zia AI, approval processes and multi-team management"],
+      ["Ultimate", "Shown in local currency on Zoho's site", "Raises the feature limits of Enterprise"]
+    ],
+    "first_plan": [
+      ["Multiple sales pipelines", "Standard"],
+      ["Mass email", "Standard"],
+      ["Custom modules", "Standard"],
+      ["Inventory management", "Professional"],
+      ["Process management", "Professional"],
+      ["Developer sandbox", "Enterprise"],
+      ["Extended Zia AI", "Enterprise"],
+      ["Approval processes", "Enterprise"]
+    ],
+    "limits": {"cols": ["Standard", "Professional", "Enterprise", "Ultimate"], "rows": [
+      ["Data storage (1-200 users)", "100,000 records (200 MB)", "10 GB (about 5 million records)", "10 GB (about 5 million records)", "10 GB (about 5 million records)"],
+      ["Workflow rules per module", "30 (15 active)", "80 (40 active)", "125 (75 active)", "150 (100 active)"],
+      ["Custom modules", "10", "25", "200", "500"],
+      ["Sales pipelines", "5", "10", "20", "50"],
+      ["Mass emails a day", "250", "500", "1,000", "2,000"],
+      ["Custom fields per module", "10", "155", "300", "500"]
+    ]},
+    "notes": [
+      "Zoho says annual billing saves up to 34% compared with monthly billing.",
+      "The record cap on Standard (100,000 records) is the limit growing teams hit first."
+    ]
   }
 }
