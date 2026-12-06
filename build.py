@@ -5,6 +5,7 @@ Builds two outputs from the same page definitions:
   dist/site/     -> deploy-ready (Cloudflare Pages / Netlify), clean URLs, full <head> SEO
   dist/preview/  -> artifact preview: relative links to .../index.html, root page without skeleton
 """
+import html as _html
 import json
 import html, os, re, shutil
 from pathlib import Path
@@ -18,7 +19,7 @@ UPDATED = "2026-10-02"
 # Pre-launch: keep the whole site out of search results until placeholders are filled.
 PRELAUNCH_NOINDEX = False
 # Pages built but kept out of the index (and the sitemap) until they carry enough unique content, e.g. tool reviews without plan-level depth.
-NOINDEX = set()
+NOINDEX = {"/write-for-us/"}  # contributor page: no published guest posts yet
 NO_SITEMAP = {"/404/", "/vendors/login/", "/vendors/app/", "/vendors/admin/"}
 INDEXNOW_KEY = "c3fbbb23bcc5213c7fb866222a0f102b"
 UPDATED_H = "Oct 2, 2026"
@@ -45,7 +46,9 @@ def page_dates(url, published, checked_iso):
 def byline(url, published, checked_iso):
     updated, checked = page_dates(url, published, checked_iso)
     return (f'<div class="byline"><div class="avatar team-mark">{LOGO}</div><div class="who"><b>By <a href="/team/">Vettlo Editorial Team</a></b>'
-            f'<span>Updated <time datetime="{updated}">{hdate(updated)}</time> · Prices verified {hdate(checked)}</span></div></div>')
+            f'<span>Updated <time datetime="{updated}">{hdate(updated)}</time> · Prices verified {hdate(checked)}</span>'
+            + (f'<span class="chg">Latest change: {_html.escape(UPDATES[url]["note"], quote=False)}</span>' if UPDATES.get(url, {}).get("note") else "")
+            + '</div></div>')
 YEAR = 2026
 
 # Geist is self-hosted (see @font-face in src/site.css); preloading the Latin file lets text render in it on first paint.
@@ -575,7 +578,7 @@ def crm_page():
 
 <section id="faq"><h2>CRM software FAQ</h2><div>{faq}</div></section>
 
-<section class="author-box"><div class="avatar team-mark">{LOGO}</div><div><b>Vettlo Editorial Team</b><p class="small muted">This review was researched and written by the Vettlo editorial team using the process on our <a href="/methodology/">methodology page</a>. Hands-on testing is in progress; individual reviewer profiles will be added to each review as testers sign off.</p><p class="small"><a href="/team/">About the editorial team</a></p></div></section>
+<section class="author-box"><div class="avatar team-mark">{LOGO}</div><div><b>Vettlo Editorial Team</b><p class="small muted">This review was researched and written by the Vettlo editorial team using the process on our <a href="/methodology/">methodology page</a>.</p><p class="small"><a href="/team/">About the editorial team</a></p></div></section>
 </div>
 <nav class="toc" aria-label="On this page"><span class="label">On this page</span>{toc}</nav>
 </div></div>
@@ -991,10 +994,10 @@ page("/methodology/", "How We Score Software: Our Review Methodology | Vettlo",
 <p class="lede">Choosing business software is expensive to get wrong. Here is exactly how we build a shortlist, so you can judge it yourself.</p>
 <div class="meth-chips"><span>6 steps</span><span>Weighted criteria per category</span><span>Prices checked at the source</span><span class="mono">Last updated {UPDATED_H}</span></div></div></section>
 <div class="wrap meth">
-<ol class="msteps"><li class="mstep"><span class="mstep-n">1</span><div><h2>Build the long list</h2><p>For each category we start from every product a team could reasonably buy: vendor directories, review platforms (G2, Capterra, TrustRadius), practitioner communities and reader suggestions. A tool does not need any relationship with us to be considered.</p></div></li><li class="mstep"><span class="mstep-n">2</span><div><h2>Set criteria for the category</h2><p>We write criteria specific to the job the software does. A dialer is judged on dialing modes and CRM sync; a CRM on pipeline management and reporting; a payroll tool on tax filing and compliance. Each criterion gets a published weight, shown on the review.</p></div></li><li class="mstep"><span class="mstep-n">3</span><div><h2>Test hands-on</h2><p>We sign up for trials or free plans and run the workflows a real team would: setting up a project, importing contacts, building an automation, running a report. We also read each vendor's current pricing page, plan limits and documentation, and note exactly which plan a feature sits on and what's an add-on.</p></div></li><li class="mstep"><span class="mstep-n">4</span><div><h2>Check against real users</h2><p>We compare our findings with patterns in verified user reviews and with practitioners in our network, looking for consistent strengths and complaints across company sizes.</p></div></li><li class="mstep"><span class="mstep-n">5</span><div><h2>Score and rank</h2><p>Each tool gets a 0 to 5 rating per criterion. Weighted totals become a score out of 100. Tools below 70 are usually not included in the ranked list; we list them under <b>Also considered</b> with their score. Position follows score, adjusted only by editorial judgment we explain in the review. The exception: partner compensation may affect which products we include and where they appear, as disclosed on every review.</p></div></li><li class="mstep"><span class="mstep-n">6</span><div><h2>Re-check every 90 days</h2><p>We re-verify pricing, plans and major features at least every 90 days and show the date on each review. Corrections are logged at the bottom of the page.</p></div></li></ol>
-<section class="meth-std" id="standards"><h2>Editorial standards</h2><div class="std4"><div class="std"><h3>Independence</h3><p>Editorial decisions are made by the editorial team. People who sell advertising do not assign, edit or approve reviews.</p></div><div class="std"><h3>Accuracy</h3><p>Prices, plan limits and feature claims are checked against the vendor's current public pages or our own test account. Every review shows its last verified date.</p></div><div class="std"><h3>Corrections</h3><p>When we get something wrong, we fix it and note the change in the review's change log. Report an error through our <a href="/contact/">contact page</a>.</p></div></div>
+<ol class="msteps"><li class="mstep"><span class="mstep-n">1</span><div><h2>Build the long list</h2><p>For each category we start from every product a team could reasonably buy: vendor directories, review platforms (G2, Capterra, TrustRadius), practitioner communities and reader suggestions. A tool does not need any relationship with us to be considered.</p></div></li><li class="mstep"><span class="mstep-n">2</span><div><h2>Set criteria for the category</h2><p>We write criteria specific to the job the software does. A dialer is judged on dialing modes and CRM sync; a CRM on pipeline management and reporting; a payroll tool on tax filing and compliance. Each criterion gets a published weight, shown on the review.</p></div></li><li class="mstep"><span class="mstep-n">3</span><div><h2>Verify plans and features at the source</h2><p>We read each vendor's current pricing page, plan comparison, help center and product documentation, and record exactly which plan a feature sits on, what each plan's limits are and what costs extra. Where a vendor hides prices, we say so instead of guessing.</p></div></li><li class="mstep"><span class="mstep-n">4</span><div><h2>Check against real users</h2><p>We compare our findings with verified user reviews on G2, looking for strengths and complaints that repeat across company sizes. Each review shows the G2 rating and review count with a link to the source.</p></div></li><li class="mstep"><span class="mstep-n">5</span><div><h2>Score and rank</h2><p>Each tool gets a 0 to 5 rating per criterion. Weighted totals become a score out of 100. Tools below 70 are usually not included in the ranked list; we list them under <b>Also considered</b> with their score. Position follows score, adjusted only by editorial judgment we explain in the review. The exception: partner compensation may affect which products we include and where they appear, as disclosed on every review.</p></div></li><li class="mstep"><span class="mstep-n">6</span><div><h2>Re-check every 90 days</h2><p>We re-verify pricing, plans and major features at least every 90 days and show the date on each review. Each review shows its latest change under the byline.</p></div></li></ol>
+<section class="meth-std" id="standards"><h2>Editorial standards</h2><div class="std4"><div class="std"><h3>Independence</h3><p>Scores come from the published criteria and weights. A paid placement can change where a product appears on a page, never its score or what the review says about it.</p></div><div class="std"><h3>Accuracy</h3><p>Prices, plan limits and feature claims are checked against the vendor's own current pages, and the source is linked on the review. Every review shows its last verified date.</p></div><div class="std"><h3>Corrections</h3><p>When we get something wrong, we fix it and note the change in the review's change log. Report an error through our <a href="/contact/">contact page</a>.</p></div></div>
 <p class="std-money">What vendors can pay for, and what money never buys: see <a href="/how-we-make-money/">how we make money</a>.</p></section>
-<section class="meth-foot"><div><h2>Who reviews</h2><p>Reviews are researched, tested and written by the <a href="/team/">Vettlo Editorial Team</a>.</p></div><div><h2>Change log</h2><p class="small mono">{UPDATED_H}: First version published.</p></div></section>
+<section class="meth-foot"><div><h2>Who reviews</h2><p>Reviews are researched and written by the <a href="/team/">Vettlo Editorial Team</a> from vendor documentation, pricing pages and verified user reviews.</p></div><div><h2>Change log</h2><p class="small mono">{UPDATED_H}: First version published.</p></div></section>
 </div>""", cur="/methodology/")
 
 # ---------- MONEY
@@ -1059,7 +1062,8 @@ page("/team/", "Editorial Team: Who Researches and Writes Our Reviews | Vettlo",
 <h2>How we work</h2>
 <ul><li>Every review follows our published <a href="/methodology/">methodology</a>, with category-specific criteria and weights shown on the page.</li>
 <li>Prices, plans and ratings are re-checked at least every 90 days, and each review shows its last verified date.</li>
-<li>We test tools hands-on with trials and free plans.</li>
+<li>Facts come from each vendor's own pricing pages and documentation, linked on the review; user sentiment comes from verified G2 reviews.</li>
+<li>When we get something wrong, we fix it and record the change with its date. Report an error through our <a href="/contact/">contact page</a>.</li>
 <li>Advertising and affiliate relationships never affect scores or what we write. Partner compensation may affect which products we include and where they appear. See <a href="/how-we-make-money/">how we make money</a>.</li></ul>
 <h2>Published reviews</h2>
 <p>See <a href="/reviews/">all reviews</a>.</p>
@@ -1270,7 +1274,7 @@ def badges_page():
             fn = f"{slug}-{tid}.svg"
             BADGE_FILES[fn] = badge_svg(rank == 1, cat)
             alt = f"{name}: {'Top pick' if rank == 1 else 'Shortlisted'} in Vettlo's best {cat.lower().replace('itsm', 'ITSM')} {YEAR}"
-            BADGE_CODES.append((name, cat, rank, f'<a href="{DOMAIN}/tools/{slug}/"><img src="{DOMAIN}/badges/{fn}" alt="{alt}" width="260" height="84"></a>'))
+            BADGE_CODES.append((name, cat, rank, f'<a href="{DOMAIN}/tools/{slug}/" rel="nofollow"><img src="{DOMAIN}/badges/{fn}" alt="{alt}" width="260" height="84"></a>'))
     BADGE_FILES["sample-top-pick.svg"] = badge_svg(True, "Project management")
     BADGE_FILES["sample-shortlisted.svg"] = badge_svg(False, "Project management")
     body = """<div class="wrap"><div class="page-head"><span class="eyebrow">For vendors</span><h1>Vettlo badges</h1>
@@ -1713,7 +1717,7 @@ def build():
     (site / "robots.txt").write_text(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
     (site / "llms.txt").write_text(f"""# Vettlo
 
-> Vettlo is a publication that reviews business software for every team: sales, marketing, projects and operations, customer support, HR, finance, and IT and security. Tools are tested hands-on with trials and free plans, and prices are checked against each vendor's pricing page.
+> Vettlo is a publication that reviews business software for every team: sales, marketing, projects and operations, customer support, HR, finance, and IT and security. Plans, limits and prices are checked against each vendor's own pricing pages and documentation, and user sentiment against verified G2 reviews.
 
 Scores are editorial only and based on published, weighted criteria per category. Vendors cannot pay for a score or review wording. Partner compensation may affect which products we include and where they appear. Reviews are re-verified every 90 days.
 

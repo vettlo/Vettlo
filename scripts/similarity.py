@@ -33,6 +33,7 @@ def words(doc):
     doc = doc.split('class="newsletter"')[0]  # the newsletter box closes every page
     doc = re.sub(r'<section class="author-box".*?</section>', " ", doc, flags=re.S)
     doc = re.sub(r"<p class=\"disclose.*?</p>", " ", doc, flags=re.S)
+    doc = re.sub(r"<span class=\"chg\">.*?</span>", " ", doc, flags=re.S)  # change-log line under the byline (shared by pages refreshed together)
     doc = re.sub(r"<h2>(?:Related|More on this topic|Guides|More [^<]*)</h2>\s*<ul>.*?</ul>", " ", doc, flags=re.S)
     return html.unescape(re.sub(r"<[^>]+>", " ", doc)).lower().split()
 
