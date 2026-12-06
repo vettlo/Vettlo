@@ -2166,5 +2166,44 @@
       "The SEO & AI Search page doesn't state how many users each plan includes, results per report or crawl limits.",
       "Plans can be cancelled, upgraded or downgraded at any time unless you have custom terms in a signed agreement."
     ]
+  },
+  "Livestorm": {
+    "checked": "2026-12-06",
+    "source": ["Livestorm pricing", "https://livestorm.co/pricing"],
+    "plans": [
+      ["Free", "$0", "30 attendee credits a year, events up to 30 minutes, 10 events per organization, pre-recorded events only, no credit card required"],
+      ["Pro, 400 credits", "$1,200 a year (€1,000), billed annually", "About $3.00 per attendee credit; unlimited events, recording and team members, up to 3,000 live attendees per event, 4-hour sessions, 25 speakers at once"],
+      ["Pro, 1,000 credits", "$2,900 a year (€2,400)", "About $2.90 per credit; same Pro features"],
+      ["Pro, 1,500 credits", "$4,125 a year (€3,450)", "About $2.75 per credit; same Pro features"],
+      ["Pro, 2,500 credits", "$6,500 a year (€5,375)", "About $2.60 per credit; same Pro features"],
+      ["Pro, 4,000 credits", "$9,600 a year (€8,000)", "About $2.40 per credit; same Pro features"],
+      ["Enterprise", "Custom (contact sales)", "Custom credit packages, 12-hour sessions, Salesforce, Marketo, Pardot and Microsoft Dynamics integrations, custom analytics, dedicated Customer Success contact, VIP support and SLA"]
+    ],
+    "first_plan": [
+      ["Live (not only pre-recorded) events", "Pro"],
+      ["Unlimited events and recording", "Pro"],
+      ["HubSpot and Zapier integrations", "Pro"],
+      ["Livestorm MCP and AI assistant integrations (Claude, ChatGPT)", "Pro"],
+      ["SAML SSO", "Pro, as an add-on (price not listed)"],
+      ["Salesforce, Marketo, Pardot and Microsoft Dynamics integrations", "Enterprise"],
+      ["Custom analytics", "Enterprise"],
+      ["Dedicated Customer Success Manager", "Enterprise"],
+      ["VIP support and SLA", "Enterprise"],
+      ["Going over the credit quota (billed as overage)", "Enterprise"]
+    ],
+    "limits": {
+      "cols": ["Free", "Pro", "Enterprise"],
+      "rows": [
+        ["Attendee credits per year", "30", "400 to 4,000 (yearly packs)", "Custom"],
+        ["Max session duration", "30 minutes", "4 hours", "12 hours"],
+        ["Max live attendees per event", "Pre-recorded events only", "3,000", "3,000"],
+        ["Events", "10 per organization", "Unlimited", "Unlimited"],
+        ["Sessions per event", "20", "Not listed", "Not listed"],
+        ["Automated actions per event", "10", "Not listed", "Not listed"],
+        ["Team members", "Not listed", "Unlimited", "Unlimited"],
+        ["Simultaneous speakers", "Not listed", "25", "25"]
+      ]
+    },
+    "notes": ["One attendee credit is used each time one attendee joins a session room, live, on replay or on demand; watching a session live and then its replay counts once. Registrants who never join and team members use no credits.", "Pro and Enterprise are billed annually; Livestorm's help center says monthly plans aren't offered.", "When a Pro account runs out of credits, registration stays open but new attendees can't join sessions until you move to a larger yearly pack. Enterprise can exceed its quota, which may bring overage charges.", "Unused credits don't roll over at renewal, according to Livestorm's help center; remaining credits are carried forward if you upgrade mid-term.", "Add-ons listed without prices: Livestorm AI Studio, Live Translations, Multiple Workspaces, Video Hosting Region (EU or USA), SAML SSO, Restreaming, RTMP Input and 100k extra monthly API calls.", "Paid features can be tried for free with no credit card; the trial length isn't stated.", "Credit packs, euro prices and Free plan limits are from Livestorm's help center article on attendee-based pricing; per-credit costs are our arithmetic from the yearly pack prices."]
   }
 }

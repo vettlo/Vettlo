@@ -353,5 +353,25 @@
     "updated": "2026-12-05",
     "checked": "2026-12-05",
     "note": "Added Semrush's plan-by-plan prices, features and limits (SEO, Starter, Pro+, Advanced, Enterprise) from its SEO & AI Search pricing page."
+  },
+  "/tools/best-expense-management-software/": {
+    "updated": "2026-12-06",
+    "checked": "2026-12-06",
+    "note": "Re-verified all 7 tools on vendor pricing pages (no price changes; BILL's pricing page now lists free business travel booking, and Brex Essentials allows up to two entities) and refreshed G2 review counts (ratings unchanged; Brex 1,657 to 1,675, Ramp 2,572 to 2,591, Zoho Expense 1,598 to 1,621, BILL 2,243 to 2,271, Navan 9,676 to 9,707, SAP Concur 7,244 to 7,324; Expensify's total couldn't be confirmed and stays at 5,690)."
+  },
+  "/tools/best-expensify-alternatives/": {
+    "updated": "2026-12-06",
+    "checked": "2026-12-06",
+    "note": "Re-verified all 7 tools on vendor pricing pages (no price changes; BILL's pricing page now lists free business travel booking, and Brex Essentials allows up to two entities) and refreshed G2 review counts (ratings unchanged; Brex 1,657 to 1,675, Ramp 2,572 to 2,591, Zoho Expense 1,598 to 1,621, BILL 2,243 to 2,271, Navan 9,676 to 9,707, SAP Concur 7,244 to 7,324; Expensify's total couldn't be confirmed and stays at 5,690)."
+  },
+  "/compare/ramp-vs-brex/": {
+    "updated": "2026-12-06",
+    "checked": "2026-12-06",
+    "note": "Re-verified Ramp (Free $0, Plus $15/user plus a platform fee, 30-day trial) and Brex (Essentials $0, Premium $12/user) on vendor pricing pages: no price changes; Brex Essentials now shows up to two entities. G2 counts refreshed (Ramp 2,591, Brex 1,675)."
+  },
+  "/tools/livestorm-review/": {
+    "updated": "2026-12-06",
+    "checked": "2026-12-06",
+    "note": "Added Livestorm's plan-by-plan prices, credit packs, features and limits from its pricing page and help center."
   }
 }
