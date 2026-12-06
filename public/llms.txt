@@ -316,6 +316,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Month-End Close: A Checklist for Small Business Books](https://vettlo.com/guides/month-end-close/): An 8-step month-end close checklist, a 5-day schedule and how three accounting tools lock a closed period.
 - [Balance Sheet: How to Read One, With a Small Business Example](https://vettlo.com/guides/balance-sheet/): Each section of a balance sheet, a two-date example that ties to the P&L, four ratios and where the report lives in your software.
 - [How to Import a Bank Statement into Zoho Books](https://vettlo.com/guides/zoho-books-import-bank-statement/): Steps, file formats, which column type to pick, fixes for failed imports and how to undo one.
+- [Cash Flow Statement: How to Read and Prepare One](https://vettlo.com/guides/cash-flow-statement/): Operating, investing and financing cash flows, a worked example that ties profit to the bank balance, and the report in four accounting tools.
 - [All guides](https://vettlo.com/guides/)
 
 ## Trust

@@ -2971,3 +2971,165 @@ guide_page({
         ("Zoho Books plan comparison", "https://www.zoho.com/books/pricing/pricing-comparison.html"),
     ],
 })
+
+
+# ---------- Cash flow statement (supporting article for the accounting pillar)
+# Same hypothetical candle shop as the profit and loss and balance sheet guides: the July-September statement is
+# derived entirely from _pl_* (Q3 P&L) and _bs_* (June 30 and September 30 balance sheets), so all three examples tie.
+# Definitions from the SEC Beginners' Guide to Financial Statements; report locations and limits from QuickBooks
+# ("How to run a Statement of Cash Flows", updated Aug 5, 2026), Zoho Books (Business Overview reports and KB),
+# FreshBooks ("What is the Cash Flow report?") and Wave ("View and understand your cash flow statement"), fetched Dec 6, 2026.
+_cf_ni = _pl_NI[1]
+_cf_dep = _bs_dep
+_cf_ca = {r[0]: (r[1], r[2]) for r in _bs_cur_a}
+_cf_cl = {r[0]: (r[1], r[2]) for r in _bs_cur_l}
+_cf_ar, _cf_inv, _cf_pre = (_cf_ca[k] for k in ("Accounts receivable (card payouts in transit)", "Inventory", "Prepaid expenses"))
+_cf_ap, _cf_cc, _cf_st = (_cf_cl[k] for k in ("Accounts payable", "Credit card balance", "Sales tax payable"))
+_cf_loan = [_cf_cl["Equipment loan, due within 12 months"][j] + _bs_lt_l[0][j + 1] for j in (0, 1)]
+_cf_capex = _bs_fix[0][2] - _bs_fix[0][1]                      # change in equipment at cost (0 this quarter)
+_cf_wc = [("Increase in accounts receivable" if _cf_ar[1] > _cf_ar[0] else "Decrease in accounts receivable", -(_cf_ar[1] - _cf_ar[0])),
+          ("Increase in inventory" if _cf_inv[1] > _cf_inv[0] else "Decrease in inventory", -(_cf_inv[1] - _cf_inv[0])),
+          ("Decrease in prepaid expenses" if _cf_pre[1] < _cf_pre[0] else "Increase in prepaid expenses", -(_cf_pre[1] - _cf_pre[0])),
+          ("Increase in accounts payable" if _cf_ap[1] > _cf_ap[0] else "Decrease in accounts payable", _cf_ap[1] - _cf_ap[0]),
+          ("Increase in credit card balance" if _cf_cc[1] > _cf_cc[0] else "Decrease in credit card balance", _cf_cc[1] - _cf_cc[0]),
+          ("Increase in sales tax payable" if _cf_st[1] > _cf_st[0] else "Decrease in sales tax payable", _cf_st[1] - _cf_st[0])]
+_cf_op = _cf_ni + _cf_dep + sum(v for _n, v in _cf_wc)
+_cf_inv_act = -_cf_capex
+_cf_fin = [("Equipment loan principal repaid", _cf_loan[1] - _cf_loan[0]), ("Owner's draws", -_bs_draws_q3)]
+_cf_fn = sum(v for _n, v in _cf_fin)
+_cf_net = _cf_op + _cf_inv_act + _cf_fn
+assert _cf_net == _bs_cash[1] - _bs_cash[0], (_cf_net, _bs_cash)
+assert _cf_op > 0 and _cf_net < _cf_ni
+# Direct method for the same quarter: the same operating total, built from cash receipts and payments instead
+_cf_rev = _pl_R[1]
+_cf_receipts = _cf_rev - (_cf_ar[1] - _cf_ar[0])
+_cf_st_net = _cf_st[1] - _cf_st[0]
+_cf_cash_costs = _pl_C[1] + _pl_O[1] - _cf_dep          # COGS and operating expenses, excluding non-cash depreciation
+_cf_paid = (_cf_cash_costs + (_cf_inv[1] - _cf_inv[0]) + (_cf_pre[1] - _cf_pre[0])
+            - (_cf_ap[1] - _cf_ap[0]) - (_cf_cc[1] - _cf_cc[0]))
+_cf_int = _pl_X[1]
+_cf_direct = _cf_receipts + _cf_st_net - _cf_paid - _cf_int
+assert _cf_direct == _cf_op, (_cf_direct, _cf_op)
+_cf_sg = lambda x: ("&minus;" if x < 0 else "+" if x > 0 else "") + _fmt(abs(x))
+
+
+def _cf_row(label, v, bold=False):
+    lab = f"<b>{label}</b>" if bold else f'<span style="padding-left:1.2em">{label}</span>'
+    s = _cf_sg(v)
+    return f"<tr><td>{lab}</td><td>{'<b>' + s + '</b>' if bold else s}</td></tr>"
+
+
+_cf_hd = lambda t: f'<tr><td colspan="2"><b>{t}</b></td></tr>'
+_cf_rows = (_cf_hd("Cash flows from operating activities") + _cf_row("Net income (from the P&amp;L)", _cf_ni)
+            + _cf_row("Add back depreciation (non-cash expense)", _cf_dep)
+            + "".join(_cf_row(n, v) for n, v in _cf_wc)
+            + _cf_row("Net cash from operating activities", _cf_op, bold=True)
+            + _cf_hd("Cash flows from investing activities") + _cf_row("Purchases of equipment", _cf_inv_act)
+            + _cf_row("Net cash from investing activities", _cf_inv_act, bold=True)
+            + _cf_hd("Cash flows from financing activities") + "".join(_cf_row(n, v) for n, v in _cf_fin)
+            + _cf_row("Net cash from financing activities", _cf_fn, bold=True)
+            + _cf_row("Net change in cash", _cf_net, bold=True)
+            + f"<tr><td>Cash at June 30 (balance sheet)</td><td>{_fmt(_bs_cash[0])}</td></tr>"
+            + f"<tr><td><b>Cash at September 30 (balance sheet)</b></td><td><b>{_fmt(_bs_cash[1])}</b></td></tr>")
+_cf_dir_rows = "".join(f"<tr><td>{a}</td><td>{_cf_sg(b)}</td><td>{c}</td></tr>" for a, b, c in [
+    ("Cash received from customers", _cf_receipts, f"Net revenue of {_fmt(_cf_rev)}, less the {_fmt(_cf_ar[1] - _cf_ar[0])} still in transit at quarter end"),
+    ("Sales tax collected, net of amounts paid to the state", _cf_st_net, "Collected for the state, not yet remitted"),
+    ("Cash paid to suppliers and for expenses", -_cf_paid, "Cost of goods sold and operating expenses without depreciation, adjusted for inventory bought, prepaid rent used and bills or card charges not yet paid"),
+    ("Interest paid", -_cf_int, "Interest on the equipment loan"),
+    ("<b>Net cash from operating activities</b>", _cf_direct, "Same total as the indirect method")])
+_cf_rv = lambda k: f'<a href="/tools/{_tslug(_ac[k]["name"])}-review/">{_ac[k]["name"]}</a>' if k in _ac else ""
+_cf_qb_price = _ac["quickbooks"]["price"].replace("/mo", " a month") if "quickbooks" in _ac else ""
+_cf_soft = [
+    ("quickbooks", "Statement of Cash Flows", "Reports &gt; Standard reports, then search for Statement of Cash Flows; Customize for the period",
+     f"Accrual basis only, per Intuit. Listed for Simple Start ({_cf_qb_price} regular price) through Advanced"),
+    ("zohobooks", "Cash Flow Statement", "Reports &gt; Business Overview &gt; Cash Flow Statement; Customize for the date range and columns",
+     "Operating section lists Net Income, Accounts Receivable and Inventory Asset (an indirect layout); compare with a prior period, reporting tags or projects; no cash/accrual basis filter"),
+    ("freshbooks", "Cash Flow", "Reports &gt; Accounting Reports &gt; Cash Flow; date range and currency under Settings",
+     f"Shows gross inflow and outflow grouped into operating, investing and financing; Plus, Premium and Select plans only, so not the {_bs_fb_entry} plan"),
+    ("wave", "Cash Flow Statement", "Reports &gt; Cash Flow Statement, web version only",
+     "Cash basis only; Summary and Details tabs; credit card purchases are left out, except bank payments toward the card balance"),
+]
+_cf_soft_rows = "".join(f"<tr><td>{_cf_rv(k)}</td><td>{r}</td><td>{w}</td><td>{n}</td></tr>" for k, r, w, n in _cf_soft if k in _ac)
+_cf_soft_n = sum(1 for k, *_r in _cf_soft if k in _ac)
+
+guide_page({
+    "slug": "cash-flow-statement", "crumb": "Cash flow statement", "dept": "Finance", "cats": ["best-accounting-software"],
+    "date": "2026-12-06", "kicker": "Explainer",
+    "title": "Cash Flow Statement: How to Read and Prepare One",
+    "seo_title": "Cash Flow Statement: How to Read and Prepare One | Vettlo",
+    "desc": "A cash flow statement shows where a business's cash came from and went. See the three sections, a worked indirect-method example and how to run one.",
+    "card": "Operating, investing and financing cash flows, a worked example that ties profit to the bank balance, and the report in four accounting tools.",
+    "answer": ("A cash flow statement reports the cash that came into and left a business over a period, grouped into operating, investing and financing activities, and ends with the net change in cash, which matches the difference between the opening and closing cash on the balance sheet. "
+               "The usual way to prepare one is the indirect method: start from net income on the profit and loss statement, add back non-cash expenses such as depreciation, adjust for changes in receivables, inventory and payables, then add investing and financing flows such as equipment purchases, loan repayments and owner's draws."),
+    "sections": [
+        ("what", "What is a cash flow statement?", f"""<p>A cash flow statement (formally the statement of cash flows) explains why the money in your bank accounts went up or down over a month, quarter or year. The SEC's beginners' guide to financial statements puts the difference from the income statement plainly: the income statement can tell you "whether a company made a profit," while a cash flow statement "can tell you whether the company generated cash."</p>
+<p>That gap is the reason the report exists. Profit counts sales when they're earned and costs when they're incurred; cash moves on its own schedule, and some cash movements, such as paying down a loan or an owner taking money out, never appear in profit at all. The accounting tools in our <a href="{_ac_cat}">best accounting software ranking</a> generate the statement from the same ledger as your other reports, but each one lays it out a little differently, which the last section covers.</p>
+<p>It's the third of the core financial statements. A <a href="/guides/profit-and-loss-statement/">profit and loss statement</a> measures results over a period and a <a href="/guides/balance-sheet/">balance sheet</a> shows position on a date; the cash flow statement links them, starting from the period's net income and ending at the change in the cash line between two balance sheets.</p>"""),
+        ("sections", "What are the three sections of a cash flow statement?", """<p>Every cash flow statement sorts cash movements into operating, investing and financing activities; the three subtotals add up to the net change in cash for the period.</p>
+<div class="table-wrap"><table><thead><tr><th>Section</th><th>What it captures</th><th>Small business examples</th><th>Healthy pattern</th></tr></thead><tbody>
+<tr><td>Operating activities</td><td>Cash from running the business day to day</td><td>Customer payments, supplier bills, wages, rent, sales tax, interest; changes in receivables, inventory and payables</td><td>Positive most periods: the business funds itself</td></tr>
+<tr><td>Investing activities</td><td>Buying or selling long-term assets</td><td>Equipment, vehicles, furniture, software you capitalize; proceeds from selling old equipment</td><td>Often negative in a growing business, because it's buying assets</td></tr>
+<tr><td>Financing activities</td><td>Money from or back to lenders and owners</td><td>Loan proceeds, principal repayments, owner contributions, owner's draws or dividends</td><td>Depends on the stage: positive when borrowing or raising money, negative when repaying or paying owners</td></tr>
+</tbody></table></div>
+<p>Two placement rules trip people up. Loan interest is operating, but loan principal is financing, so a single loan payment is split across two sections. And depreciation is not a cash flow anywhere: the cash left when the equipment was bought (investing), so the indirect method adds the expense back in the operating section.</p>
+<p>The SEC guide gives the same picture: investing activities "generally include purchases or sales of long-term assets, such as property, plant and equipment," and financing covers cash raised by selling stock or "borrowing from banks," with loan repayments showing as a use of cash.</p>"""),
+        ("example", "Cash flow statement example: from net income to the bank balance", f"""<p>Here is the July&ndash;September cash flow statement for the hypothetical online candle shop used in our profit and loss and balance sheet guides. Every line comes from those two reports: net income and depreciation from the P&amp;L, and the rest from the change in each balance sheet line between June 30 and September 30.</p>
+<div class="table-wrap"><table><thead><tr><th>July 1&ndash;Sept. 30, indirect method</th><th>Amount</th></tr></thead><tbody>{_cf_rows}</tbody></table></div>
+<p class="small muted">Hypothetical example for illustration; amounts are not from a real business.</p>
+<h3>What this cash flow statement says</h3>
+<ul>
+<li><b>Profit of {_fmt(_cf_ni)}, but only {_fmt(_cf_net)} more cash.</b> The business made money, yet almost all of it went to the owner and the lender.</li>
+<li><b>Operations still generated cash:</b> {_fmt(_cf_op)}, slightly more than net income, because the shop paid for {_fmt(_cf_inv[1] - _cf_inv[0])} of extra holiday inventory largely with supplier credit and the credit card ({_fmt(_cf_ap[1] - _cf_ap[0] + _cf_cc[1] - _cf_cc[0])} more owed). That's a timing benefit, not extra profit: those bills come due next quarter.</li>
+<li><b>Nothing was invested.</b> No equipment was bought, so investing cash flow is zero and free cash flow (operating cash flow minus capital spending) equals {_fmt(_cf_op + _cf_inv_act)}.</li>
+<li><b>Financing took {_fmt(-_cf_fn)}:</b> {_fmt(_bs_draws_q3)} in owner's draws and {_fmt(-_cf_fin[0][1])} of loan principal. Neither touches the P&amp;L, which is why profit alone overstates what's left in the bank.</li>
+</ul>
+<p>The check at the bottom is the point of the exercise: the net change in cash matches the cash line on the two balance sheets to the dollar. If your own statement doesn't reconcile, a balance sheet account has been left out or put in the wrong section.</p>"""),
+        ("methods", "Direct vs indirect method: what's the difference?", f"""<p>The direct and indirect methods differ only in the operating section: the direct method lists actual cash receipts and payments, while the indirect method starts from net income and adjusts it. Investing and financing sections are identical, and so is the operating total.</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>Indirect method</th><th>Direct method</th></tr></thead><tbody>
+<tr><td>Operating section starts with</td><td>Net income</td><td>Cash received from customers</td></tr>
+<tr><td>Shows</td><td>Why profit and operating cash differ (non-cash items, working capital changes)</td><td>Where operating cash actually came from and went</td></tr>
+<tr><td>Data needed</td><td>The P&amp;L and two balance sheets</td><td>Cash receipts and payments by type, usually from the bank records</td></tr>
+<tr><td>Best for</td><td>Explaining the gap between profit and cash</td><td>Seeing receipts and payments by type</td></tr>
+</tbody></table></div>
+<p>The same candle shop quarter, rebuilt with the direct method, lands on exactly the same number:</p>
+<div class="table-wrap"><table><thead><tr><th>Operating activities, direct method</th><th>Amount</th><th>Where it comes from</th></tr></thead><tbody>{_cf_dir_rows}</tbody></table></div>
+<p>If you only need one, the indirect method is the practical choice for a small business: it falls out of reports your software already produces and it explains the profit-versus-cash gap, which is the question owners usually ask.</p>"""),
+        ("prepare", "How do you prepare a cash flow statement?", f"""<p>To prepare a cash flow statement with the indirect method, you need the period's P&amp;L and the balance sheets at the start and end of the period; everything else is arithmetic on the changes between them.</p>
+<ol>
+<li><b>Close the period first.</b> Reconcile bank and card accounts and post the period's adjustments, as in a normal <a href="/guides/month-end-close/">month-end close</a>; the statement is only as accurate as the balance sheets under it.</li>
+<li><b>Start with net income</b> from the P&amp;L for the same dates.</li>
+<li><b>Add back non-cash expenses:</b> depreciation and amortization, and subtract any non-cash gains.</li>
+<li><b>Adjust for working capital changes</b> using the rule in the table below.</li>
+<li><b>List investing flows:</b> what you paid for long-term assets and what you received from selling any.</li>
+<li><b>List financing flows:</b> loan proceeds and principal repaid, owner contributions, draws or dividends.</li>
+<li><b>Add the three subtotals</b> and check the result against the change in cash between the two balance sheets.</li>
+</ol>
+<div class="table-wrap"><table><thead><tr><th>Balance sheet change</th><th>Effect on operating cash</th><th>Why</th></tr></thead><tbody>
+<tr><td>Receivables, inventory or prepaid expenses go up</td><td>Subtract the increase</td><td>Cash went into them (or sales were booked before customers paid)</td></tr>
+<tr><td>Receivables, inventory or prepaid expenses go down</td><td>Add the decrease</td><td>They turned back into cash or were used up without new spending</td></tr>
+<tr><td>Payables, card balances, accrued or tax liabilities go up</td><td>Add the increase</td><td>Costs were recorded but not yet paid</td></tr>
+<tr><td>Payables, card balances, accrued or tax liabilities go down</td><td>Subtract the decrease</td><td>Cash went out to pay earlier costs</td></tr>
+</tbody></table></div>
+<p>On <a href="/guides/cash-vs-accrual-accounting/">cash-basis books</a> there are few receivables or payables to adjust, so the operating section sits close to net income. On accrual books, slow-paying customers show up directly as a drag on operating cash; our <a href="/guides/accounts-receivable/">accounts receivable guide</a> covers how to speed collections.</p>"""),
+        ("software", "Which accounting software produces a cash flow statement?", f"""<p>Most small business accounting tools include a cash flow statement under Reports, but they differ in basis, layout and which plans get it. Here is how {_cf_soft_n} of the tools in our ranking document theirs:</p>
+<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Report</th><th>Where</th><th>Basis, layout and plan notes</th></tr></thead><tbody>{_cf_soft_rows}</tbody></table></div>
+<p class="small muted">From vendor help pages checked Dec 6, 2026 (QuickBooks article updated Aug 5, 2026). Menu labels can change between versions. Xero isn't in the table because we couldn't confirm how its cash flow report works from Xero's own help pages.</p>
+<p>Two differences matter in practice. First, basis: QuickBooks runs the statement on accrual only and Wave on cash only, so the same books can produce different operating figures in each. Second, credit cards: Wave says card transactions aren't included apart from bank payments to the card, so in Wave a month of card-funded spending shows up when you pay the card, not when you spend. If your statement doesn't tie to the bank, check those two points before hunting for bad entries.</p>
+<p>For how these tools compare beyond reporting, see <a href="/compare/quickbooks-vs-xero/">QuickBooks vs Xero</a> and <a href="/compare/freshbooks-vs-quickbooks/">FreshBooks vs QuickBooks</a>.</p>
+<p class="small muted">General accounting guidance, not tax, legal or investment advice.</p>"""),
+    ],
+    "faqs": [
+        ("Why is my net income different from my cash flow?", "Net income counts revenue when earned and expenses when incurred, including non-cash costs like depreciation. Cash flow also reflects customers who haven't paid yet, inventory bought but not sold, bills not yet paid, loan principal and owner's draws, none of which change net income. The operating section of the cash flow statement reconciles the two."),
+        ("Can a profitable business have negative cash flow?", "Yes. A business can show a profit while its cash falls if receivables or inventory grow faster than payables, if it buys equipment, or if loan repayments and owner's draws exceed profit. That's common in fast growth or before a busy season, and it's what the cash flow statement is designed to reveal."),
+        ("What is free cash flow?", "Free cash flow is net cash from operating activities minus capital expenditures (cash spent on long-term assets such as equipment). It's the cash left for repaying debt, paying owners or saving after keeping the business running and equipped."),
+        ("Is a cash flow statement the same as a cash flow forecast?", "No. A cash flow statement reports what already happened in a past period, from your books. A cash flow forecast projects future receipts and payments to warn you about shortfalls; the two use similar categories, and actual results from the statement are a good starting point for the forecast."),
+    ],
+    "sources": [
+        ("SEC: Beginners' Guide to Financial Statements", "https://www.sec.gov/about/reports-publications/beginners-guide-financial-statements"),
+        ("QuickBooks: How to run a Statement of Cash Flows", "https://quickbooks.intuit.com/learn-support/en-us/help-article/financial-reports/run-statement-cash-flows/L7f72hT6Q_US_en_US"),
+        ("Zoho Books Help: Business Overview reports (Cash Flow Statement)", "https://www.zoho.com/en-ng/books/help/reports/business-overview.html"),
+        ("Zoho Books KB: Cash flow report", "https://www.zoho.com/books/kb/year-end-accounting/cash-flow-report.html"),
+        ("FreshBooks support: What is the Cash Flow report?", "https://support.freshbooks.com/hc/en-us/articles/360053477331"),
+        ("Wave: View and understand your cash flow statement", "https://support.waveapps.com/hc/en-us/articles/360041235832"),
+    ],
+})

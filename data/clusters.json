@@ -242,7 +242,7 @@
      "title": "Cash Flow Statement: How to Read and Prepare One",
      "intent": "Understand and prepare a cash flow statement (operating, investing, financing) and why cash differs from profit",
      "angle": "Three sections with a computed indirect-method example that starts from net income and reconciles to the change in cash; direct vs indirect method in a short table; which ranked tools produce a cash flow statement and its limits (vendor docs fetched that day). One sentence + link for the P&L and balance sheet rather than repeating them; not a cash flow forecasting guide.",
-     "status": "todo",
+     "status": "done",
      "url": "/guides/cash-flow-statement/",
      "target_keyword": "cash flow statement",
      "bing_3m": null,
@@ -250,7 +250,8 @@
      "google_us_range": null,
      "google_us_est": null,
      "kd": 86,
-     "priority": null
+     "priority": null,
+     "date": "2026-12-06"
     },
     {
      "bing_3m": null,
@@ -273,7 +274,7 @@
      "bing_us_3m": null,
      "google_us_range": null,
      "google_us_est": null,
-     "kd": null,
+     "kd": 78,
      "priority": null,
      "status": "todo",
      "slug": "adjusting-entries",

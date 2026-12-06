@@ -2554,6 +2554,17 @@
    "kd_source": "websearch estimate",
    "kd": 86,
    "serp_note": "Checked 2026-12-01: Wikipedia, SEC, NetSuite, Sage, AccountingTools, AccountingCoach, CFI, Britannica, Xero, Tipalti, Lumen/Saylor course pages. Definitions and textbook chapters dominate."
+  },
+  "adjusting entries": {
+   "pillar": "accounting",
+   "bing_3m": null,
+   "bing_us_3m": null,
+   "google_us_range": null,
+   "google_us_est": null,
+   "priority": null,
+   "kd_source": "websearch estimate",
+   "kd": 78,
+   "serp_note": "Checked 2026-12-06: Wikipedia, AccountingCoach, AccountingTools, OpenStax and Lumen/Pressbooks course pages, NetSuite, NerdWallet, FreshBooks, Bench, Patriot Software. Textbook definitions plus well-known SaaS blogs."
   }
  }
 }
