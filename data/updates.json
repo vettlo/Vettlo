@@ -373,5 +373,30 @@
     "updated": "2026-12-06",
     "checked": "2026-12-06",
     "note": "Added Livestorm's plan-by-plan prices, credit packs, features and limits from its pricing page and help center."
+  },
+  "/tools/best-itsm-software/": {
+    "updated": "2026-12-07",
+    "checked": "2026-12-07",
+    "note": "Re-verified all six vendor pricing pages: no list-price changes. SysAid now offers a sandbox as a paid add-on on Professional, InvGate states a 30-day free trial with no credit card, and G2 review counts were refreshed."
+  },
+  "/tools/best-freshservice-alternatives/": {
+    "updated": "2026-12-07",
+    "checked": "2026-12-07",
+    "note": "Re-verified all six vendor pricing pages: no list-price changes. SysAid now offers a sandbox as a paid add-on on Professional, InvGate states a 30-day free trial with no credit card, and G2 review counts were refreshed."
+  },
+  "/compare/freshservice-vs-jira-service-management/": {
+    "updated": "2026-12-07",
+    "checked": "2026-12-07",
+    "note": "Re-verified Freshservice and Jira Service Management pricing pages: no price changes (Freshservice Starter $19, Jira Service Management Standard $21.50 per agent). Jira Service Management's G2 count is now 1,031 reviews."
+  },
+  "/tools/tableau-review/": {
+    "updated": "2026-12-07",
+    "checked": "2026-12-07",
+    "note": "Added Tableau's role-by-role prices for Standard, Enterprise and Cloud+, site limits and computed yearly costs from its Cloud pricing page."
+  },
+  "/tools/smartsheet-review/": {
+    "updated": "2026-12-07",
+    "checked": "2026-12-07",
+    "note": "Added Smartsheet's plan-by-plan prices, member ranges, automation and storage limits and computed yearly costs from its pricing page; the free trial is 30 days."
   }
 }

@@ -2352,5 +2352,81 @@
       "Zoho says annual billing saves up to 34% compared with monthly billing.",
       "The record cap on Standard (100,000 records) is the limit growing teams hit first."
     ]
+  },
+  "Tableau": {
+    "checked": "2026-12-07",
+    "source": ["Tableau Cloud pricing", "https://www.tableau.com/pricing/cloud"],
+    "plans": [
+      ["Tableau Standard: Creator", "$75/user/mo, billed annually", "Builds workbooks in Tableau Desktop and Studio; creates data sources, flows (Prep Builder), Data Apps and Knowledge graphs; exports data; manages Tableau Pulse metrics"],
+      ["Tableau Standard: Explorer", "$42/user/mo, billed annually", "Edits existing workbooks in Web Authoring, downloads full data, schedules flows; can manage users and content with the Site Admin role"],
+      ["Tableau Standard: Viewer", "$15/user/mo, billed annually", "Views and interacts with dashboards, downloads summary data, gets subscriptions and data-driven alerts, sees Pulse metrics and digests"],
+      ["Tableau Enterprise", "Creator $115, Explorer $70, Viewer $35 per user/mo, billed annually", "Adds Advanced Management, Data Management, up to 10 sites and eLearning"],
+      ["Tableau Cloud+", "Contact sales", "Adds Tableau Studio, Tableau Agent and Tableau Knowledge, Premier Success, Release Preview and up to 200 sites"],
+      ["Tableau Next", "$40/user/mo, billed annually", "Tableau Agent, Tableau Semantics and native Slack integration; sold with Cloud+ as the Tableau+ Bundle"],
+      ["Tableau Desktop Free Edition", "$0", "Full authoring on local files; can't publish online or connect to saved data sources on Tableau Cloud or Server"]
+    ],
+    "first_plan": [
+      ["Tableau Desktop and Prep Builder", "Standard (Creator)"],
+      ["Tableau Pulse metrics", "Standard (created by Creators, read by every role)"],
+      ["Web editing of existing workbooks", "Standard (Explorer)"],
+      ["Subscriptions and data-driven alerts", "Standard (Viewer)"],
+      ["Advanced Management", "Enterprise"],
+      ["Data Management", "Enterprise"],
+      ["Tableau Agent and Tableau Knowledge", "Cloud+"],
+      ["Tableau Studio", "Cloud+"],
+      ["Premier Success", "Cloud+"]
+    ],
+    "limits": {"cols": ["Standard", "Enterprise", "Cloud+"], "rows": [
+      ["Creator, per user/mo", "$75", "$115", "Contact sales"],
+      ["Explorer, per user/mo", "$42", "$70", "Contact sales"],
+      ["Viewer, per user/mo", "$15", "$35", "Contact sales"],
+      ["Sites", "Up to 3", "Up to 10", "Up to 200 (depends on tenant capacity)"],
+      ["Yearly cost: 2 Creators, 5 Explorers, 20 Viewers", "$7,920", "$15,360", "On request"],
+      ["Yearly cost: 1 Creator, 10 Viewers", "$2,700", "$5,580", "On request"]
+    ]},
+    "notes": [
+      "Every deployment needs at least one Creator license, and all Tableau products require an annual contract billed annually; there are no monthly plans.",
+      "Capacity-based licensing is offered instead of per-user roles, priced through sales; the two models can't be mixed in one deployment.",
+      "Tableau Server (self-hosted) lists the same starting prices as Cloud ($15 on Standard, $35 on Enterprise), with Tableau Agent in place of Pulse; compute-based licensing in 8-core units is also available.",
+      "The pricing page links to a free trial but doesn't state its length. Yearly costs above are computed from the per-user list prices and exclude taxes and add-ons."
+    ]
+  },
+  "Smartsheet": {
+    "checked": "2026-12-07",
+    "source": ["Smartsheet pricing", "https://www.smartsheet.com/pricing"],
+    "plans": [
+      ["Pro", "$9/member/mo billed yearly, $12 monthly", "1 to 10 members; unlimited free Contributors, sheets, forms and reports; Gantt, table, board and calendar views; 250 automations a month; 20 GB storage; AI features"],
+      ["Business", "$19/member/mo billed yearly, $24 monthly", "3 or more members; adds unlimited Guests, timeline view, workload tracking, admin controls, unlimited automations, 1 TB storage and Power BI and Tableau integrations"],
+      ["Enterprise", "Custom pricing", "10 or more members; adds Portfolios, Scenario Planning, SAML-based SSO, Enterprise Plan Manager, directory integrations and unlimited storage"],
+      ["Advanced Work Management", "Custom pricing", "Adds Advanced Portfolios, Dynamic View, Data Shuttle, Connectors, DataMesh, Calendar App, Pivot App and Premium Support (first response within 2 hours)"]
+    ],
+    "first_plan": [
+      ["Gantt, board and calendar views", "Pro"],
+      ["AI features (Smart Assist, Smart Columns, AI dashboard builder)", "Pro"],
+      ["Unlimited free Contributors", "Pro"],
+      ["Timeline view and workload tracking", "Business"],
+      ["Unlimited automations", "Business"],
+      ["Power BI and Tableau integrations", "Business"],
+      ["Guests", "Business"],
+      ["Portfolios and Scenario Planning", "Enterprise"],
+      ["SAML-based SSO", "Enterprise"],
+      ["Dynamic View and Data Shuttle (included)", "Advanced Work Management"]
+    ],
+    "limits": {"cols": ["Pro", "Business", "Enterprise"], "rows": [
+      ["Members", "1 to 10", "3 or more", "10 or more"],
+      ["Automations a month", "250", "Unlimited", "Unlimited"],
+      ["Storage", "20 GB", "1 TB", "Unlimited"],
+      ["Dashboard widgets", "10 per dashboard", "Unlimited", "Unlimited"],
+      ["Guests", "Not included", "Unlimited", "Unlimited"],
+      ["SSO", "Basic SSO", "Basic SSO", "SAML-based SSO"],
+      ["Yearly cost, 5 members (billed yearly)", "$540", "$1,140", "Custom"],
+      ["Yearly cost, 10 members (billed yearly / monthly)", "$1,080 / $1,440", "$2,280 / $2,880", "Custom"]
+    ]},
+    "notes": [
+      "30-day free trial with no credit card required.",
+      "Contributors are free on every plan; only Members, who create and own work, are billed.",
+      "Dynamic View is an add-on from $125 a month and Data Shuttle from $100 a month on Business and Enterprise; both are included in Advanced Work Management. Resource Management, Brandfolder and Bridge are priced through sales.",
+      "Yearly costs above are computed from the per-member list prices and exclude taxes and add-ons."
+    ]
   }
 }

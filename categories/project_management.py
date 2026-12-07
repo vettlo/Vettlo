@@ -58,7 +58,7 @@ PM = {
         "smartsheet": {
             "name": "Smartsheet", "short": "Smartsheet", "url": "https://www.smartsheet.com/",
             "bf": "Best for spreadsheet-minded teams and PMOs",
-            "price": "$9/member/mo", "price_note": "Pro, billed yearly ($12 monthly), up to 10 members", "trial": "Free trial", "trial_short": "Free trial",
+            "price": "$9/member/mo", "price_note": "Pro, billed yearly ($12 monthly), up to 10 members", "trial": "30-day free trial, no credit card needed", "trial_short": "30-day trial",
             "g2": ("4.4", "23,146", "https://www.g2.com/products/smartsheet/reviews"),
             "scores": [4.5, 4, 4.5, 3.5, 4, 3.5],
             "what": "Smartsheet runs projects in a spreadsheet-style grid with Gantt, board and calendar views. Business ($19 yearly) adds timeline view, workload tracking, unlimited automations and Power BI and Tableau integrations; portfolios and scenario planning are on Enterprise.",
