@@ -1358,6 +1358,77 @@
      "priority": null
     }
    ]
+  },
+  {
+   "pillar": "best-subscription-billing-software",
+   "dept": "Finance",
+   "why": "New pillar (Dec 7, 2026); no Search Console data yet. Adds recurring billing to the Finance department next to accounting and expense management.",
+   "articles": [
+    {
+     "slug": "what-is-subscription-billing",
+     "type": "explainer",
+     "title": "What Is Subscription Billing? How Recurring Billing Works",
+     "intent": "what is subscription billing",
+     "angle": "Definition; billing cycles, proration, metered usage, invoices and payment retries; billing tool vs payment gateway vs merchant of record; who needs dedicated software, from category data.",
+     "status": "todo",
+     "url": "/guides/what-is-subscription-billing/",
+     "target_keyword": "what is subscription billing",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "subscription-billing-software-cost",
+     "type": "pricing",
+     "title": "How Much Does Subscription Billing Software Cost?",
+     "intent": "subscription billing software cost",
+     "angle": "Pricing models (percentage of billing volume, flat monthly fee, fee plus percentage, merchant-of-record fee) and monthly cost at $10,000, $50,000 and $100,000 in billings computed from category data; processing, tax and revenue recognition add-ons.",
+     "status": "todo",
+     "url": "/guides/subscription-billing-software-cost/",
+     "target_keyword": "subscription billing software cost",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "what-is-dunning",
+     "type": "reference",
+     "title": "What Is Dunning? Failed Payment Recovery Explained",
+     "intent": "what is dunning",
+     "angle": "Reference: why card payments fail (expired cards, insufficient funds, issuer declines), retry schedules, reminder emails, card updater services and how billing tools differ in dunning; facts only from vendor documentation and card network sources fetched the same day.",
+     "status": "todo",
+     "url": "/guides/what-is-dunning/",
+     "target_keyword": "what is dunning",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "how-to-migrate-subscription-billing",
+     "type": "buying",
+     "title": "How to Migrate Subscription Billing to a New Platform",
+     "intent": "how to migrate subscription billing",
+     "angle": "Buying and migration guide: moving customers, plans and saved payment tokens between gateways, cutover timing around renewal dates, testing proration and dunning, and what to ask vendors about migration fees. Plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/how-to-migrate-subscription-billing/",
+     "target_keyword": "how to migrate subscription billing",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    }
+   ]
   }
  ]
 }

@@ -59,6 +59,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best Sales Engagement Platforms](https://vettlo.com/tools/best-sales-engagement-software/): Outreach tools scored on sequencing, deliverability, data and price.
 - [Best Apollo.io Alternatives](https://vettlo.com/tools/best-apollo-alternatives/): Five tools for teams outgrowing Apollo's credits or sending limits.
 - [Best SEO Tools](https://vettlo.com/tools/best-seo-tools/): Five SEO platforms compared on keyword data, rank tracking limits and yearly cost.
+- [Best Subscription Billing Software](https://vettlo.com/tools/best-subscription-billing-software/): Six billing platforms compared on dunning, revenue recognition and real fees at your volume.
 - [Best Team Chat Apps](https://vettlo.com/tools/best-team-chat-apps/): Eight chat apps compared on free-plan history, calls, SSO and per-user price.
 - [Best Slack Alternatives](https://vettlo.com/tools/best-slack-alternatives/): Six chat apps with unlimited free history, cheaper SSO or chat bundled with your suite.
 - [Best Time Tracking Software](https://vettlo.com/tools/best-time-tracking-software/): Seven time trackers compared on free plans, approvals and per-user price.
@@ -263,6 +264,12 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Ahrefs Review](https://vettlo.com/tools/ahrefs-review/): Ahrefs's pricing, pros, cons and score, from our SEO tools ranking.
 - [Serpstat Review](https://vettlo.com/tools/serpstat-review/): Serpstat's pricing, pros, cons and score, from our SEO tools ranking.
 - [Ubersuggest Review](https://vettlo.com/tools/ubersuggest-review/): Ubersuggest's pricing, pros, cons and score, from our SEO tools ranking.
+- [Chargebee Review](https://vettlo.com/tools/chargebee-review/): Chargebee's pricing, pros, cons and score, from our subscription billing tools ranking.
+- [Stripe Billing Review](https://vettlo.com/tools/stripe-billing-review/): Stripe Billing's pricing, pros, cons and score, from our subscription billing tools ranking.
+- [Recurly Review](https://vettlo.com/tools/recurly-review/): Recurly's pricing, pros, cons and score, from our subscription billing tools ranking.
+- [Maxio Review](https://vettlo.com/tools/maxio-review/): Maxio's pricing, pros, cons and score, from our subscription billing tools ranking.
+- [Zoho Billing Review](https://vettlo.com/tools/zoho-billing-review/): Zoho Billing's pricing, pros, cons and score, from our subscription billing tools ranking.
+- [Paddle Review](https://vettlo.com/tools/paddle-review/): Paddle's pricing, pros, cons and score, from our subscription billing tools ranking.
 - [Slack Review](https://vettlo.com/tools/slack-review/): Slack's pricing, pros, cons and score, from our team chat apps ranking.
 - [Microsoft Teams Review](https://vettlo.com/tools/microsoft-teams-review/): Microsoft Teams's pricing, pros, cons and score, from our video conferencing tools ranking.
 - [Google Chat Review](https://vettlo.com/tools/google-chat-review/): Google Chat's pricing, pros, cons and score, from our team chat apps ranking.

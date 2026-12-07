@@ -122,7 +122,7 @@ EXP = {
         ("How much does Expensify cost?", "Collect is $5 per member a month with no annual commitment. Control is $18 per member a month on an annual subscription ($36 pay-per-use), and can drop to as low as $9 when most spend runs on the Expensify Card."),
         ("How much does SAP Concur cost for a small business?", "SAP Concur lists Base from $7 per expense report and Plus from $11 per report, with unlimited users. Premium, which adds Concur Travel, is custom-priced."),
     ],
-    "related": [("/tools/best-expensify-alternatives/", "Best Expensify alternatives"), ("/tools/best-accounting-software/", "Best accounting software"),
+    "related": [("/tools/best-expensify-alternatives/", "Best Expensify alternatives"), ("/tools/best-accounting-software/", "Best accounting software"), ("/tools/best-subscription-billing-software/", "Best subscription billing software"),
                 ("/finance-software/", "All finance and accounting software")],
 }
 

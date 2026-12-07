@@ -398,5 +398,10 @@
     "updated": "2026-12-07",
     "checked": "2026-12-07",
     "note": "Added Smartsheet's plan-by-plan prices, member ranges, automation and storage limits and computed yearly costs from its pricing page; the free trial is 30 days."
+  },
+  "/tools/best-subscription-billing-software/": {
+    "updated": "2026-12-07",
+    "checked": "2026-12-07",
+    "note": "First published: six subscription billing tools compared, with prices and plan limits taken from each vendor's pricing page and G2 ratings checked on Dec 7, 2026."
   }
 }

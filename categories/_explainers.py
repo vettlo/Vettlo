@@ -169,6 +169,14 @@ EXPLAIN = {
                      ("Reports", "Completion, score and overdue-training reports by team, location or course."),
                      ("SSO and HR integrations", "Single sign-on and user sync from an HRIS so joiners and leavers update themselves.")],
     },
+    "best-subscription-billing-software": {
+        "what": "Subscription billing software charges customers automatically on a recurring schedule and handles everything around it: plans and price changes, proration when a customer upgrades mid-cycle, metered usage charges, invoices, retries of failed card payments (dunning) and the revenue reports finance needs. Most tools charge a percentage of the volume you bill or a monthly fee, and connect to a payment gateway such as Stripe, PayPal or Braintree that processes the cards.",
+        "features": [("Plans, pricing and proration", "Flat, per-seat, tiered and usage prices, with automatic proration on upgrades and downgrades."),
+                     ("Usage metering", "Usage events collected from your product and turned into charges on the next invoice."),
+                     ("Dunning and payment retries", "Automatic retries and reminder emails that recover failed card payments."),
+                     ("Revenue recognition and SaaS metrics", "Deferred revenue schedules under ASC 606 and reports on MRR, churn and retention."),
+                     ("Customer portal and gateways", "A self-service portal for cards and invoices, and connections to one or more payment gateways.")],
+    },
     "best-seo-tools": {
         "what": "SEO tools collect search data a website can't see on its own: how many people search for a keyword, which pages rank for it, which sites link to a competitor and what technical problems stop pages from being indexed. All-in-one platforms combine keyword research, rank tracking, site audits and backlink data, and most now also track how often a brand is named in AI answers from ChatGPT, Gemini or Google's AI Overviews.",
         "features": [("Keyword research", "Search volume, difficulty and related questions for the terms buyers type."),
