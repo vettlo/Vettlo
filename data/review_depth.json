@@ -2428,5 +2428,79 @@
       "Dynamic View is an add-on from $125 a month and Data Shuttle from $100 a month on Business and Enterprise; both are included in Advanced Work Management. Resource Management, Brandfolder and Bridge are priced through sales.",
       "Yearly costs above are computed from the per-member list prices and exclude taxes and add-ons."
     ]
+  },
+  "Microsoft Teams": {
+    "checked": "2026-12-08",
+    "source": ["Microsoft Teams business plans and pricing", "https://www.microsoft.com/en-us/microsoft-teams/compare-microsoft-teams-business-options"],
+    "plans": [
+      ["Free Microsoft Teams", "$0", "Group calls and meetings up to 60 minutes with up to 100 participants, 1:1 calls up to 30 hours, 5 GB of cloud storage per user"],
+      ["Microsoft Teams Essentials", "$4.00/user/mo, paid yearly", "Standalone Teams: meetings up to 30 hours with 300 participants, 10 GB of cloud storage per user, recordings with English transcripts, English live captions, ad-free Outlook email and calendar on web and mobile"],
+      ["Microsoft 365 Business Basic", "$7.00/user/mo, paid yearly", "Teams plus custom business email (100 GB mailbox), 1 TB of cloud storage per user, web and mobile Word, Excel and PowerPoint, live captions in 30+ languages"],
+      ["Microsoft 365 Business Standard with Copilot", "$23.50/user/mo, paid yearly", "Everything in Business Basic plus desktop Office apps on up to 5 PCs or Macs, webinar hosting with registration and reporting, and Copilot built in"]
+    ],
+    "first_plan": [
+      ["Meetings up to 30 hours with 300 participants", "Microsoft Teams Essentials"],
+      ["Meeting recordings with transcripts", "Microsoft Teams Essentials"],
+      ["Custom business email (Exchange)", "Microsoft 365 Business Basic"],
+      ["1 TB of cloud storage per user", "Microsoft 365 Business Basic"],
+      ["Live captions in 30+ languages", "Microsoft 365 Business Basic"],
+      ["Desktop Word, Excel and PowerPoint", "Microsoft 365 Business Standard with Copilot"],
+      ["Webinars with attendee registration and reporting", "Microsoft 365 Business Standard with Copilot"],
+      ["Copilot included", "Microsoft 365 Business Standard with Copilot"]
+    ],
+    "limits": {"cols": ["Free", "Teams Essentials", "Business Basic", "Business Standard with Copilot"], "rows": [
+      ["Group meeting length", "60 minutes", "30 hours", "30 hours", "30 hours"],
+      ["Meeting participants", "100", "300", "300", "300"],
+      ["Cloud storage per user", "5 GB", "10 GB", "1 TB", "1 TB"],
+      ["Business email mailbox", "None", "None (Outlook web and mobile only)", "100 GB + 50 GB archive", "100 GB + 50 GB archive"],
+      ["Users per subscription", "Not stated", "1 to 300", "1 to 300", "1 to 300"],
+      ["Yearly cost, 10 users", "$0", "$480", "$840", "$2,820"],
+      ["Yearly cost, 25 users", "$0", "$1,200", "$2,100", "$7,050"]
+    ]},
+    "notes": [
+      "Paid plans are annual subscriptions that auto-renew; the pricing page lists no monthly billing option, and cancelling within 7 days gives a prorated refund.",
+      "Each paid plan has a one-month free trial that needs a credit card and converts to paid unless cancelled.",
+      "Versions without Teams are cheaper: Business Basic is $5.40 and Business Standard with Copilot $20.30 per user a month, paid yearly.",
+      "Add-ons per user a month, paid yearly: Teams Premium $10 (needs an eligible Teams license), Teams Phone Standard $10, Teams Phone with Calling Plan (US) $17. Microsoft 365 Copilot Business is listed at $21, shown at $18 under a first-year offer running to December 31, 2026.",
+      "Yearly costs above are computed from the per-user list prices and exclude taxes and add-ons."
+    ]
+  },
+  "Wrike": {
+    "checked": "2026-12-08",
+    "source": ["Wrike plans and pricing", "https://www.wrike.com/price/"],
+    "plans": [
+      ["Free", "$0", "Web, desktop and mobile apps, task and project management, board, table and list views; 200 active tasks and 2 GB of storage per account"],
+      ["Team", "$10/user/mo, billed annually", "2 to 15 users; adds AI Essentials, interactive Gantt charts, one shared dashboard, custom statuses and workflows, and 50 automation actions per seat a month"],
+      ["Business", "$25/user/mo, billed annually", "5 to 200 users; adds request forms, custom item types, blueprints, approvals, file proofing, time tracking, real-time reports, an AI Elite starter pack and Salesforce, Adobe CC and NetSuite integrations"],
+      ["Pinnacle", "Contact sales", "Adds advanced resource and capacity planning, budgeting, advanced reporting and BI, SAML 2.0 SSO, two-step verification and 3x the AI Elite actions of Business"],
+      ["Apex", "Contact sales", "Adds Wrike Integrate, Wrike Sync and unlimited whiteboards, 10x the AI Elite actions of Business and 50 GB of storage per user"]
+    ],
+    "first_plan": [
+      ["Interactive Gantt charts", "Team"],
+      ["Automation actions", "Team"],
+      ["Request forms and custom item types", "Business"],
+      ["Approvals and file proofing", "Business"],
+      ["Time tracking", "Business"],
+      ["Copilot and AI agents", "Business"],
+      ["Resource and capacity planning, budgeting", "Pinnacle"],
+      ["SAML 2.0 SSO and two-step verification", "Pinnacle"],
+      ["Wrike Integrate and Wrike Sync included", "Apex"]
+    ],
+    "limits": {"cols": ["Free", "Team", "Business", "Pinnacle", "Apex"], "rows": [
+      ["Users", "Unlimited", "2 to 15", "5 to 200", "Unlimited", "Unlimited"],
+      ["Storage", "2 GB per account", "2 GB per user", "5 GB per user", "15 GB per user", "50 GB per user"],
+      ["Active tasks", "200 per account", "Unlimited", "Unlimited", "Unlimited", "Unlimited"],
+      ["Automation actions a month", "None", "50 per seat", "200 per seat", "1,500 per seat", "3,000 per seat"],
+      ["Single sign-on", "Google SSO", "Google SSO", "Google SSO", "SAML 2.0", "SAML 2.0"],
+      ["Yearly cost, 10 users", "$0", "$1,200", "$3,000", "Quote", "Quote"],
+      ["Yearly cost, 15 users", "$0", "$1,800", "$4,500", "Quote", "Quote"]
+    ]},
+    "notes": [
+      "14-day trial with no credit card required; when it ends the account is blocked with data kept, and you can move to Free or talk to sales.",
+      "Seats are sold in groups of 5 up to 30 seats, groups of 10 from 30 to 100, and groups of 25 above 100. Business and higher plans are annual-only.",
+      "Team and Business can be bought self-serve for up to 15 users with no add-ons; larger teams go through sales.",
+      "Add-ons: Wrike Whiteboard $15 per user a month; Wrike Integrate, Two-Way Sync, Datahub, Wrike Lock and extra AI Elite action packs are priced on request.",
+      "Plan limits come from Wrike's pricing page, plan comparison table and its Types of Plans help article. Yearly costs are computed from the per-user list prices and exclude taxes and add-ons."
+    ]
   }
 }

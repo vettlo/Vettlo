@@ -155,9 +155,9 @@
     "note": "Re-verified Gong (still quote-only, per-user licenses plus platform fee) and Avoma pricing pages (Startup $19, Organization $29, Enterprise $39, add-ons $29: unchanged); G2 counts refreshed (Gong 6,787 to 6,798, Avoma 1,366 to 1,368)."
   },
   "/compare/quickbooks-vs-xero/": {
-    "updated": "2026-11-06",
-    "checked": "2026-11-06",
-    "note": "Re-verified QuickBooks Online and Xero pricing pages (prices unchanged; bill approval workflows corrected to QuickBooks Advanced, not Plus) and refreshed G2 review counts."
+    "updated": "2026-12-08",
+    "checked": "2026-12-08",
+    "note": "Re-checked QuickBooks Online and Xero pricing pages on Dec 8, 2026: regular prices, user limits and Xero Early's invoice and bill caps are unchanged. G2 review counts refreshed (QuickBooks Online 3,925, Xero 1,867; ratings unchanged)."
   },
   "/compare/outreach-vs-salesloft/": {
     "updated": "2026-12-05",
@@ -165,19 +165,19 @@
     "note": "Re-verified both pricing pages: Outreach Amplify tiers unchanged; Salesloft now sells three per-user packages (Sales execution, Revenue predictability, Connected revenue) with no platform fee and per-seat AI agent add-ons, so its side of the comparison was rewritten. Salesloft G2 9,918 to 9,917 reviews."
   },
   "/tools/best-payroll-software/": {
-    "updated": "2026-11-19",
-    "checked": "2026-11-07",
-    "note": "Re-verified payroll prices and plans for all 7 services on vendor pages (no list-price changes; Rippling now shows a $40 monthly base fee alongside its $8 per-user start, ADP is advertising up to 6 months free) and refreshed G2 review counts (ratings unchanged). Nov 14: Rippling's pricing page no longer shows the $40 base-fee figure (it says only \"with a monthly base fee\"), so Rippling's text no longer cites $40. Nov 19: Gusto's own pricing page re-confirmed Simple ($49 + $6), Plus ($80 + $12) and Premium ($180 + $22); it no longer lists a $35 contractor-only plan (U.S. contractors are billed at the plan's per-person fee only in months they're paid), so Gusto's text no longer cites it."
+    "updated": "2026-12-08",
+    "checked": "2026-12-08",
+    "note": "Re-checked prices, plans and trial terms for all 7 payroll services on vendor pages on Dec 8, 2026: no list-price changes. QuickBooks Payroll now advertises 70% off the base price for 3 months instead of a 30-day trial or 50% off, and ADP is offering up to 6 months free to businesses that switch by December 24. G2 review counts refreshed (ratings unchanged), e.g. Gusto 13,942 to 14,707. Gusto's pricing page couldn't be read today; its Simple price was re-confirmed on Gusto's own comparison page."
   },
   "/tools/best-gusto-alternatives/": {
-    "updated": "2026-11-19",
-    "checked": "2026-11-07",
-    "note": "Re-verified payroll prices and plans for all 7 services on vendor pages (no list-price changes; Rippling now shows a $40 monthly base fee alongside its $8 per-user start, ADP is advertising up to 6 months free) and refreshed G2 review counts (ratings unchanged). Nov 14: Rippling's pricing page no longer shows the $40 base-fee figure (it says only \"with a monthly base fee\"), so Rippling's text no longer cites $40. Nov 19: Gusto's own pricing page re-confirmed Simple ($49 + $6), Plus ($80 + $12) and Premium ($180 + $22); it no longer lists a $35 contractor-only plan (U.S. contractors are billed at the plan's per-person fee only in months they're paid), so Gusto's text no longer cites it."
+    "updated": "2026-12-08",
+    "checked": "2026-12-08",
+    "note": "Re-checked prices, plans and trial terms for all 7 payroll services on vendor pages on Dec 8, 2026: no list-price changes. QuickBooks Payroll now advertises 70% off the base price for 3 months instead of a 30-day trial or 50% off, and ADP is offering up to 6 months free to businesses that switch by December 24. G2 review counts refreshed (ratings unchanged), e.g. Gusto 13,942 to 14,707. Gusto's pricing page couldn't be read today; its Simple price was re-confirmed on Gusto's own comparison page."
   },
   "/compare/gusto-vs-quickbooks-payroll/": {
-    "updated": "2026-11-19",
-    "checked": "2026-11-07",
-    "note": "Re-verified Gusto Simple and Plus and all three QuickBooks Workforce plan prices, direct deposit speeds and HR tiers on vendor pages (no changes) and refreshed G2 review counts. Nov 19: Gusto's own pricing page re-confirmed Simple ($49 + $6), Plus ($80 + $12) and Premium ($180 + $22); it no longer lists a $35 contractor-only plan (U.S. contractors are billed at the plan's per-person fee only in months they're paid), so Gusto's text no longer cites it. Gusto's next-day pay add-on price ($15/mo + $3 per person) is now cited."
+    "updated": "2026-12-08",
+    "checked": "2026-12-08",
+    "note": "Re-checked all three QuickBooks Workforce plans (unchanged at $50 + $7, $88 + $13 and $134 + $17) and Gusto Simple ($49 + $6) on Dec 8, 2026. QuickBooks' intro offer is now 70% off the base price for 3 months, replacing the 30-day trial or 50% off; G2 review counts refreshed."
   },
   "/compare/mailchimp-vs-brevo/": {
     "updated": "2026-11-07",
@@ -403,5 +403,15 @@
     "updated": "2026-12-07",
     "checked": "2026-12-07",
     "note": "First published: six subscription billing tools compared, with prices and plan limits taken from each vendor's pricing page and G2 ratings checked on Dec 7, 2026."
+  },
+  "/tools/microsoft-teams-review/": {
+    "updated": "2026-12-08",
+    "checked": "2026-12-08",
+    "note": "Added Microsoft Teams plan-by-plan prices, meeting, participant and storage limits and computed yearly costs from Microsoft's own Teams pricing pages."
+  },
+  "/tools/wrike-review/": {
+    "updated": "2026-12-08",
+    "checked": "2026-12-08",
+    "note": "Added Wrike's plan-by-plan prices, user ranges, storage, task and automation limits and computed yearly costs from Wrike's pricing page and plan comparison."
   }
 }
