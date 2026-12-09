@@ -2577,5 +2577,55 @@
       "Self-managed GitLab has the same Free, Premium ($29 per user a month, billed annually) and Ultimate tiers, with your own storage and runners. The pricing page offers a free trial but doesn't state its length.",
       "Yearly costs are computed from the per-user list price and exclude taxes and add-ons."
     ]
+  },
+  "Listar": {
+    "checked": "2026-12-09",
+    "source": ["Listar pricing", "https://listar.fr/en/pricing"],
+    "plans": [
+      ["Pay as you go", "1 credit = €1 excl. VAT; buy any amount", "Charged only for data found: work email €0.10, phone number €0.50; no result, no charge"],
+      ["Loyalty tiers", "Automatic, by cumulative spend", "-5% from €500, -10% from €1,000, -20% from €10,000, -30% from €50,000, -40% from €100,000, -60% from €250,000"]
+    ],
+    "limits": {"cols": ["Starter", "Silver (€1,000+)", "Gold (€10,000+)", "Elite (€250,000+)"], "rows": [
+      ["Work email found", "€0.10", "€0.09", "€0.08", "€0.04"],
+      ["Phone number found", "€0.50", "€0.45", "€0.40", "€0.20"]
+    ]},
+    "notes": [
+      "There are no subscriptions or seat plans; you buy credits and they never expire.",
+      "New organisations get 5 free credits on sign-up, depending on the country, with no card required.",
+      "All prices exclude VAT; 20% VAT is added at payment.",
+      "Listar checks mobile numbers on WhatsApp to confirm the line is active, and verifies work emails over SMTP.",
+      "Integrations listed on Listar's site: HubSpot, Salesforce, Pipedrive and Attio, plus Zapier, Make, n8n, an API and MCP for AI assistants.",
+      "Listar has a single G2 review so far (5.0/5), too few to confirm its quality."
+    ]
+  },
+  "Airscale": {
+    "checked": "2026-12-09",
+    "source": ["Airscale pricing", "https://www.airscale.io/pricing"],
+    "plans": [
+      ["Starter", "$49/month", "4,000 credits a month, waterfall enrichment, API and MCP access, unlimited users"],
+      ["Pro", "$99/month", "12,000 credits a month"],
+      ["Growth", "From $189/month", "25,000 credits a month, with tiers up to 210,000; use your own provider API keys and custom HTTP API requests"],
+      ["Scale", "Custom", "Quoted through sales; Airscale says a verified email costs at most $0.008 and a mobile at most $0.15"]
+    ],
+    "first_plan": [
+      ["Waterfall email and mobile enrichment", "Starter"],
+      ["API and MCP access", "Starter"],
+      ["Unlimited users", "Starter"],
+      ["Your own provider API keys", "Growth"],
+      ["Custom HTTP API requests", "Growth"]
+    ],
+    "limits": {"cols": ["Starter", "Pro", "Growth (25k)"], "rows": [
+      ["Credits a month", "4,000", "12,000", "25,000"],
+      ["Cost per credit", "$0.01225", "$0.00825", "$0.00756"],
+      ["Verified work email found (2 credits)", "$0.025", "$0.017", "$0.015"],
+      ["Mobile number found (40 credits)", "$0.49", "$0.33", "$0.30"]
+    ]},
+    "notes": [
+      "Credits are charged only when a valid result is found, and they roll over and never expire.",
+      "Other lookups: personal email 7 credits, reverse email 2, reverse phone 10, DNC check 0.01.",
+      "Airscale doesn't hold its own database; it queries third-party providers such as Icypeas, LeadMagic and Prospeo, and verifies mobiles with Clearout and emails with BounceBan.",
+      "Its site says it is GDPR (RGPD) compliant; it doesn't publish further compliance documentation.",
+      "Airscale has no G2 reviews yet."
+    ]
   }
 }
