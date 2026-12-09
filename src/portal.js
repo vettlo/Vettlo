@@ -1303,10 +1303,20 @@ async function runOneoffOrders(request, env) {
   await env.DB.prepare("UPDATE oneoffs SET result = ? WHERE key = ?").bind(results.join(" | "), ONEOFF_ORDERS.key).run();
   await clearPlacements();
 }
+// One-off landing URL change the vendor asked for by email (Airscale UTM link, Dec 9, 2026).
+const ONEOFF_LANDING = { key: "landing-2026-12-09-airscale", email: "mathis@airscale.io", product: "Airscale", url: "https://airscale.io/?utm_source=vettlo&utm_medium=referral&utm_campaign=listicle" };
+async function runOneoffLanding(env) {
+  const claim = await env.DB.prepare("INSERT OR IGNORE INTO oneoffs (key, created_at) VALUES (?, ?)").bind(ONEOFF_LANDING.key, now()).run();
+  if (!claim.meta || !claim.meta.changes) return;
+  const r = await env.DB.prepare("UPDATE listings SET landing_url = ?, updated_at = ? WHERE lower(product_name) = lower(?) AND vendor_id = (SELECT id FROM vendors WHERE email = ?)")
+    .bind(ONEOFF_LANDING.url, now(), ONEOFF_LANDING.product, ONEOFF_LANDING.email).run();
+  await env.DB.prepare("UPDATE oneoffs SET result = ? WHERE key = ?").bind("updated " + ((r.meta && r.meta.changes) || 0), ONEOFF_LANDING.key).run();
+  await clearPlacements();
+}
 
 export async function placeOnShortlist(request, env, response, ctx) {
   const url = new URL(request.url);
-  if (url.pathname === ONEOFF_ORDERS.page && env.DB) { try { await runOneoffOrders(request, env); } catch {} }
+  if (url.pathname === ONEOFF_ORDERS.page && env.DB) { try { await runOneoffOrders(request, env); await runOneoffLanding(env); } catch {} }
   if (/^\/tools\/[a-z0-9-]+-review\/$/.test(url.pathname) && env.DB && response.status === 200) {
     try { return await placeOnReview(env, response); } catch { return response; }
   }

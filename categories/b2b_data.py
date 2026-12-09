@@ -95,7 +95,7 @@ DATA = {
             "skip": "You need a large searchable database with intent data for account-based selling.",
         },
         "airscale": {
-            "name": "Airscale", "short": "Airscale", "url": "https://www.airscale.io/",
+            "name": "Airscale", "short": "Airscale", "url": "https://airscale.io/?utm_source=vettlo&utm_medium=referral&utm_campaign=listicle",
             "bf": "Best for waterfall enrichment across many data providers",
             "price": "$49/mo", "price_note": "Starter, 4,000 credits a month; a verified work email costs 2 credits, a mobile 40", "trial": "14-day free trial", "trial_short": "14-day trial",
             "g2": None,
