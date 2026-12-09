@@ -91,7 +91,7 @@ DATA = {
             "who": "Sales teams and agencies prospecting in France and Europe that want to pay only for contacts found, without a subscription.",
             "why": "You're charged only when data is found (1 credit = €1: €0.10 per email, €0.50 per phone), credits never expire, and mobiles are checked on WhatsApp to confirm the line is active.",
             "pros": ["Pay only for results: €0.10 per email and €0.50 per phone found", "Mobile lines checked on WhatsApp, not just format-validated", "Credits don't expire; volume discounts up to 60% based on cumulative spend"],
-            "cons": ["Only one G2 review so far", "No intent data or large searchable database for account-based prospecting"],
+            "cons": ["Prices are in euros and exclude 20% VAT", "No intent data or large searchable database for account-based prospecting"],
             "skip": "You need a large searchable database with intent data for account-based selling.",
         },
         "airscale": {
@@ -104,7 +104,7 @@ DATA = {
             "who": "Outbound teams and agencies that build their own lists and want higher match rates than a single database gives, without paying for every seat.",
             "why": "One credit pool covers many providers: a verified work email costs 2 credits and a mobile 40, nothing is charged when no result is found, and every plan includes unlimited users, API and MCP access.",
             "pros": ["Waterfall across many providers raises match rates for emails and mobiles", "No result, no charge; credits roll over and never expire", "Unlimited users on every plan, with API and MCP access"],
-            "cons": ["No G2 reviews yet", "Relies on third-party providers, so data sourcing varies by result; its only compliance statement is a GDPR claim", "No native Salesforce or Pipedrive sync listed"],
+            "cons": ["Relies on third-party providers, so data sourcing varies by result; its only compliance statement is a GDPR claim", "No native Salesforce or Pipedrive sync listed"],
             "skip": "You want one vendor's own database with intent data and enterprise compliance documentation.",
         },
         "uplead": {

@@ -2594,8 +2594,7 @@
       "New organisations get 5 free credits on sign-up, depending on the country, with no card required.",
       "All prices exclude VAT; 20% VAT is added at payment.",
       "Listar checks mobile numbers on WhatsApp to confirm the line is active, and verifies work emails over SMTP.",
-      "Integrations listed on Listar's site: HubSpot, Salesforce, Pipedrive and Attio, plus Zapier, Make, n8n, an API and MCP for AI assistants.",
-      "Listar has a single G2 review so far (5.0/5), too few to confirm its quality."
+      "Integrations listed on Listar's site: HubSpot, Salesforce, Pipedrive and Attio, plus Zapier, Make, n8n, an API and MCP for AI assistants."
     ]
   },
   "Airscale": {
@@ -2624,8 +2623,7 @@
       "Credits are charged only when a valid result is found, and they roll over and never expire.",
       "Other lookups: personal email 7 credits, reverse email 2, reverse phone 10, DNC check 0.01.",
       "Airscale doesn't hold its own database; it queries third-party providers such as Icypeas, LeadMagic and Prospeo, and verifies mobiles with Clearout and emails with BounceBan.",
-      "Its site says it is GDPR (RGPD) compliant; it doesn't publish further compliance documentation.",
-      "Airscale has no G2 reviews yet."
+      "Its site says it is GDPR (RGPD) compliant; it doesn't publish further compliance documentation."
     ]
   }
 }
