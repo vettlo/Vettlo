@@ -7,14 +7,14 @@ INCIDENT = {
     "choose_title": "incident management software",
     "titles": ["{n} Best Incident Management Software ({year}) | Vettlo"],
     "date": "2026-11-19", "date_h": "Nov 19, 2026", "checked": "Nov 19, 2026",
-    "desc": "Six incident management tools compared on on-call, Slack response, postmortems and status pages: free plans for 5 to 10 users, paid from $15 a user.",
+    "desc": "Seven incident management tools compared on on-call, Slack response, postmortems and status pages: free plans for 5 to 10 users, paid from $12 a user.",
     "intro": [
         "Incident management software pages the right engineer when monitoring detects a problem, opens a channel in Slack or Microsoft Teams to coordinate the fix, keeps customers updated on a status page and runs the postmortem afterwards. Most tools price per user or responder a month, and the catch is that on-call and incident response are often separate line items: incident.io and Rootly sell on-call as an add-on, while PagerDuty sells status pages and AI as add-ons to its Professional plan.",
-        "We scored six incident management tools on six weighted criteria, using plan details from each vendor's pricing page on Nov 19, 2026. Four have a free plan: PagerDuty for 5 users, ilert for 5 users, FireHydrant for 10 responders without on-call, and incident.io Basic with single-team on-call. For on-call plus incident response, paid prices run from $21 per user on PagerDuty Professional (billed annually) to $40 per user for Rootly's Incident Response and On-Call products together. Atlassian stopped selling Opsgenie on June 4, 2025, and will shut it off on April 5, 2027.",
+        "We scored seven incident management tools on six weighted criteria, using plan details from each vendor's pricing page (Nov 19, 2026; ITOC360 added Dec 9, 2026). Five have a free plan: PagerDuty, ilert and ITOC360 for 5 users, FireHydrant for 10 responders without on-call, and incident.io Basic with single-team on-call. For on-call plus incident response, paid prices run from $21 per user on PagerDuty Professional (billed annually) to $40 per user for Rootly's Incident Response and On-Call products together. Atlassian stopped selling Opsgenie on June 4, 2025, and will shut it off on April 5, 2027.",
     ],
     "criteria": [("On-call & alerting", 25), ("Incident response workflow", 20), ("Postmortems & status pages", 15),
                  ("AI & automation", 10), ("Ease of setup", 10), ("Price & value", 20)],
-    "price_footnote": "Starting prices are the cheapest paid plan with on-call or incident response on each vendor's pricing page on Nov 19, 2026. incident.io Team is $15 a user billed annually ($19 monthly) plus $10 a user for on-call. PagerDuty Professional is $21 a user billed annually ($25 monthly). Rootly lists Incident Response and On-Call at $20 a user each. FireHydrant Pro is billed annually. Better Stack's responder license is $29 billed annually ($34 monthly). ilert's page doesn't say which billing cycle its $19 Pro price uses; it says yearly plans cost 20% less than monthly.",
+    "price_footnote": "Starting prices are the cheapest paid plan with on-call or incident response on each vendor's pricing page on Nov 19, 2026. incident.io Team is $15 a user billed annually ($19 monthly) plus $10 a user for on-call. PagerDuty Professional is $21 a user billed annually ($25 monthly). Rootly lists Incident Response and On-Call at $20 a user each. FireHydrant Pro is billed annually. Better Stack's responder license is $29 billed annually ($34 monthly). ilert's page doesn't say which billing cycle its $19 Pro price uses; it says yearly plans cost 20% less than monthly. ITOC360 Foundation is $12 a user billed monthly (checked Dec 9, 2026); its page says yearly billing saves 17%.",
     "tools": {
         "incident_io": {
             "name": "incident.io", "short": "incident.io", "url": "https://incident.io/",
@@ -95,6 +95,19 @@ INCIDENT = {
             "cons": ["Only 10 reviews on G2, so its 4.2 rating rests on a small sample", "Incidents and postmortems need Scale at $39", "AI features are in closed beta"],
             "skip": "You want incident coordination and postmortems on the entry plan; they start on Scale at $39 per user.",
         },
+        "itoc360": {
+            "name": "ITOC360", "short": "ITOC360", "url": "https://www.itoc360.com/",
+            "bf": "Best for low-cost on-call with a 5-user free plan",
+            "price": "$12/user/mo", "price_note": "Foundation, billed monthly; Advanced $18 adds unlimited SMS and voice", "trial": "Free plan (up to 5 users); 14-day trial on Foundation", "trial_short": "Free plan + 14-day trial",
+            "g2": ("5.0", "40", "https://www.g2.com/products/itoc360/reviews"),
+            "scores": [4, 3.5, 2.5, 3.5, 4.5, 5],
+            "what": "ITOC360 is an on-call, escalation and incident response platform for IT operations and SRE teams. It collects alerts from monitoring tools through 50+ integrations, groups duplicate alerts into one incident with machine learning, pages people by voice, SMS, push, Slack, Teams or email, and records every step on one incident timeline. It can import schedules and escalation policies from Opsgenie or PagerDuty.",
+            "who": "Small and mid-size IT and SRE teams, including Opsgenie users moving off, that want on-call and escalation at a low per-user price.",
+            "why": "It has the lowest paid entry price on this list ($12 per user on Foundation), a free plan for 5 users that includes 100 SMS and 20 voice calls a month plus a status page, and unlimited SMS and voice from $18 on Advanced.",
+            "pros": ["Free plan for 5 users with SMS, voice and a status page", "Unlimited SMS and voice from $18 per user on Advanced", "Imports schedules and escalation policies from Opsgenie or PagerDuty"],
+            "cons": ["Monitoring sources are capped at 1, 3 and 6 on the Free, Foundation and Advanced plans", "Jira and ServiceNow sync needs Advanced, and custom webhook integrations need Premium", "The pricing page doesn't describe postmortems or status page features"],
+            "skip": "You need structured postmortems and a full-featured status page; incident.io, Rootly and FireHydrant document both.",
+        },
     },
     "choose": [
         ("Add on-call and response together.", "Some tools sell them separately. A 10-person on-call team pays about $3,000 a year on incident.io Team with on-call (annual), $3,000 on FireHydrant Pro, $3,480 on Better Stack and $4,800 on Rootly with both products, before alert or SMS charges."),
@@ -105,7 +118,7 @@ INCIDENT = {
     ],
     "faqs": [
         ("What is the best incident management software?", "incident.io scores highest in our ranking (90/100): its free Basic plan includes single-team on-call, and Team with multi-team on-call costs $25 per user a month on annual billing. Rootly (85) is second, with AI Scribe and AI Retrospectives on its $20 Incident Response product."),
-        ("Is there free incident management software?", "Yes. PagerDuty Free covers 5 users with one schedule and 100 SMS or phone notifications a month, ilert Free covers 5 users, incident.io Basic includes single-team on-call, and FireHydrant's free plan covers 10 responders but without on-call."),
+        ("Is there free incident management software?", "Yes. PagerDuty Free covers 5 users with one schedule and 100 SMS or phone notifications a month, ilert Free and ITOC360 Free each cover 5 users, incident.io Basic includes single-team on-call, and FireHydrant's free plan covers 10 responders but without on-call."),
         ("How much does incident management software cost for a 10-person team?", "For on-call plus incident response, about $2,520 a year on PagerDuty Professional (annual, before add-ons), $3,000 on incident.io Team with on-call or FireHydrant Pro, $3,480 on Better Stack and $4,800 on Rootly with both products, at Nov 19, 2026 list prices."),
         ("What replaces Opsgenie?", "Atlassian stopped selling Opsgenie on June 4, 2025, and will shut it off on April 5, 2027, deleting data that hasn't been moved. Atlassian's path is Jira Service Management, whose free plan covers 3 agents with alerts and on-call; teams that want a standalone tool often move to PagerDuty or incident.io."),
     ],
@@ -120,5 +133,5 @@ INCIDENT["others"] = [
 category_page(INCIDENT)
 
 CATEGORY_PAGES += [
-    ("/tools/best-incident-management-software/", "Best Incident Management Software", "Six on-call and incident response tools compared on paging, postmortems, status pages and per-user price.", "Shortlist"),
+    ("/tools/best-incident-management-software/", "Best Incident Management Software", "Seven on-call and incident response tools compared on paging, postmortems, status pages and per-user price.", "Shortlist"),
 ]

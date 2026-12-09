@@ -2625,5 +2625,36 @@
       "Airscale doesn't hold its own database; it queries third-party providers such as Icypeas, LeadMagic and Prospeo, and verifies mobiles with Clearout and emails with BounceBan.",
       "Its site says it is GDPR (RGPD) compliant; it doesn't publish further compliance documentation."
     ]
+  },
+  "ITOC360": {
+    "checked": "2026-12-09",
+    "source": ["ITOC360 pricing", "https://www.itoc360.com/pricing"],
+    "plans": [
+      ["Free", "$0", "Up to 5 users, one on-call rotation with overrides, unlimited escalation policies, 100 SMS and 20 voice calls a month, push alerts, 1 monitoring source, a status page"],
+      ["Foundation", "$12 per user/mo, billed monthly", "500 SMS and 100 voice calls a month, 3 monitoring sources; 14-day free trial"],
+      ["Advanced", "$18 per user/mo", "Unlimited SMS and voice calls, 6 monitoring sources, Jira and ServiceNow sync"],
+      ["Premium", "$28 per user/mo, through sales", "Unlimited monitoring sources, custom webhooks and integrations"]
+    ],
+    "first_plan": [
+      ["On-call scheduling and escalation policies", "Free"],
+      ["SSO with Microsoft 365, Google or Slack", "Free"],
+      ["Status page", "Free"],
+      ["Unlimited SMS and voice calls", "Advanced"],
+      ["Jira and ServiceNow sync", "Advanced"],
+      ["Custom webhooks and integrations", "Premium"]
+    ],
+    "limits": {"cols": ["Free", "Foundation", "Advanced", "Premium"], "rows": [
+      ["SMS a month", "100", "500", "Unlimited", "Unlimited"],
+      ["Voice calls a month", "20", "100", "Unlimited", "Unlimited"],
+      ["Monitoring sources", "1", "3", "6", "Unlimited"],
+      ["Monthly cost, 5 users", "$0", "$60", "$90", "$140"],
+      ["Monthly cost, 10 users", "Not available", "$120", "$180", "$280"]
+    ]},
+    "notes": [
+      "ITOC360's page says yearly billing saves 17% but doesn't list yearly per-user prices.",
+      "The page lists the examples $36 for 3 users on Foundation, $90 for 5 users on Advanced and $560 for 20 users on Premium.",
+      "ITOC360 says it holds ISO/IEC 27001 certification and offers a named engineer for migrations from Opsgenie or PagerDuty.",
+      "The pricing page doesn't describe postmortem features or what the status page includes."
+    ]
   }
 }
