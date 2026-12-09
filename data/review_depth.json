@@ -2502,5 +2502,80 @@
       "Add-ons: Wrike Whiteboard $15 per user a month; Wrike Integrate, Two-Way Sync, Datahub, Wrike Lock and extra AI Elite action packs are priced on request.",
       "Plan limits come from Wrike's pricing page, plan comparison table and its Types of Plans help article. Yearly costs are computed from the per-user list prices and exclude taxes and add-ons."
     ]
+  },
+  "Confluence": {
+    "checked": "2026-12-09",
+    "source": ["Confluence pricing", "https://www.atlassian.com/en/software/confluence/pricing"],
+    "plans": [
+      ["Free", "$0 for up to 10 users", "Pages, spaces, databases, templates and apps; up to 3 active whiteboards per user, 2 GB of storage, 50 automation steps a month per subscription and community support"],
+      ["Standard", "$5.78 per user/mo, monthly billing", "Adds Rovo AI search, chat and agents, advanced permissions, public view-only links, guest access, 250 GB of storage, 100 automation steps per user a month and business-hours support"],
+      ["Premium", "$11.16 per user/mo, monthly billing", "Adds admin controls and insights, a company hub intranet, unlimited pages, spaces, whiteboards and storage, 250 automation steps per user a month, 24/7 critical support and a 99.9% uptime SLA"],
+      ["Enterprise", "Contact sales, billed annually only", "Adds up to 150 sites, Atlassian Guard Standard with SCIM and SSO enforcement, advanced encryption, data governance and lineage, 500 automation steps per user a month and a 99.95% uptime SLA"]
+    ],
+    "first_plan": [
+      ["Rovo AI search, chat and agents", "Standard"],
+      ["Advanced permissions", "Standard"],
+      ["Public view-only links", "Standard"],
+      ["Guest access (5 free guests per paid user)", "Standard"],
+      ["Admin controls and insights", "Premium"],
+      ["Company hub intranet", "Premium"],
+      ["99.9% uptime SLA", "Premium"],
+      ["SCIM, multiple identity providers and SSO enforcement", "Enterprise"],
+      ["Data governance and lineage", "Enterprise"]
+    ],
+    "limits": {"cols": ["Free", "Standard", "Premium", "Enterprise"], "rows": [
+      ["Users", "Up to 10", "Up to 250,000 per site", "Includes everything in Standard", "Up to 150 sites"],
+      ["Storage", "2 GB", "250 GB", "Unlimited", "Not listed"],
+      ["Automation steps a month", "50 per subscription", "100 per user", "250 per user", "500 per user"],
+      ["Rovo credits a month", "None", "25 per user", "70 per user", "150 per user"],
+      ["Support", "Community", "Business hours (9/5 regional)", "24/7 for critical issues, 1-hour response", "24/7 for all issues, 30-minute critical response"],
+      ["Uptime SLA", "None", "None", "99.9%", "99.95%"]
+    ]},
+    "notes": [
+      "The Standard and Premium prices are what Atlassian's pricing page showed with monthly billing selected; the per-user rate depends on the team size you enter, and annual billing saves up to 17%.",
+      "Standard and Premium have a 7-day free trial with no payment details required. A Free site that goes over 10 users moves automatically to a 7-day Standard trial.",
+      "Atlassian's page says usage-based billing started on December 3, 2026; automation steps above the plan allowance are counted against it, and you review usage in Atlassian Administration.",
+      "Rovo credits are pooled across the site and reset monthly; Rovo Search doesn't use credits, while Chat and Agents do.",
+      "Refunds: monthly subscriptions within the first paid month after the trial, annual subscriptions within 30 days of payment. Annual plans can be paid by card, bank transfer or check."
+    ]
+  },
+  "GitLab": {
+    "checked": "2026-12-09",
+    "source": ["GitLab pricing", "https://about.gitlab.com/pricing/"],
+    "plans": [
+      ["Free", "$0", "Up to 5 users per top-level group, 400 compute minutes a month and 10 GiB of storage per project; source code management, CI/CD and static application security testing"],
+      ["Premium", "$29/user/mo, billed annually", "Unlimited licensed users, 10,000 compute minutes a month, 500 GiB per project and $8 of GitLab Credits per user a month; adds advanced CI/CD, team project management, SLA management and priority support"],
+      ["Ultimate", "Contact sales", "50,000 compute minutes a month, unlimited guest users and $16 of GitLab Credits per user a month; adds application security testing, software supply chain security, vulnerability management, portfolio and value stream management, compliance and governance"],
+      ["GitLab Dedicated", "Book a demo", "Everything in Ultimate as fully managed single-tenant hosting, with data residency in a region you choose, data and source code isolation and bring-your-own-key encryption"],
+      ["GitLab Dedicated for Government", "Contact sales", "Ultimate and Dedicated on AWS GovCloud at the FedRAMP Moderate baseline, with 50,000 compute minutes a month"]
+    ],
+    "first_plan": [
+      ["Built-in CI/CD", "Free"],
+      ["Static application security testing", "Free"],
+      ["Advanced CI/CD", "Premium"],
+      ["Team project management", "Premium"],
+      ["Priority support", "Premium"],
+      ["Included GitLab Credits for AI features", "Premium"],
+      ["Unlimited guest users", "Ultimate"],
+      ["Vulnerability management", "Ultimate"],
+      ["Custom compliance frameworks (limited on Premium)", "Ultimate"],
+      ["Data residency in a region you choose", "GitLab Dedicated"]
+    ],
+    "limits": {"cols": ["Free", "Premium", "Ultimate"], "rows": [
+      ["Users", "Up to 5 per top-level group", "Unlimited licensed users", "Unlimited, plus unlimited guests"],
+      ["Compute minutes a month (per top-level group)", "400", "10,000", "50,000"],
+      ["Storage per project", "10 GiB", "500 GiB", "500 GiB"],
+      ["Included GitLab Credits a month", "None (add-on)", "$8 per user", "$16 per user"],
+      ["Yearly cost, 10 users", "Not available (5-user limit)", "$3,480", "Quote"],
+      ["Yearly cost, 25 users", "Not available (5-user limit)", "$8,700", "Quote"]
+    ]},
+    "notes": [
+      "Extra compute minutes cost $10 per 1,000 as a one-time purchase on any plan. Extra storage on Premium and Ultimate is $5 a month per 10 GiB, billed annually, and doesn't raise the 500 GiB per-project cap.",
+      "Included GitLab Credits are a limited-time promotion. Subscriptions that took effect before November 19, 2026 get 12 (Premium) or 24 (Ultimate) credits per user a month through December 31, 2026, then 8 or 16 from January 1, 2027. Extra credits cost $1 each on demand.",
+      "Every user in a namespace or instance must be on the same plan, and users are counted per top-level group, including machine users. Seats can be added at any time, prorated, with quarterly reconciliation by default.",
+      "Enterprise Agile Planning is a $15 per user a month add-on for Ultimate. Paid plans get 24/7 support for Severity 1 issues and 24/5 for other levels.",
+      "Self-managed GitLab has the same Free, Premium ($29 per user a month, billed annually) and Ultimate tiers, with your own storage and runners. The pricing page offers a free trial but doesn't state its length.",
+      "Yearly costs are computed from the per-user list price and exclude taxes and add-ons."
+    ]
   }
 }

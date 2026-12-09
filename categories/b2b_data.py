@@ -1,10 +1,10 @@
-# B2B contact data providers. Prices and G2 ratings checked Oct 14, 2026.
+# B2B contact data providers. Prices and G2 ratings checked Oct 14, 2026; re-verified Nov 8 and Dec 9, 2026.
 DATA = {
     "slug": "best-b2b-data-providers",
     "plural": "B2B Contact Data Providers",
     "crumb": "B2B data providers",
     "choose_title": "a B2B data provider",
-    "date": "2026-10-14", "date_h": "Oct 14, 2026", "checked": "Oct 14, 2026",
+    "date": "2026-10-14", "date_h": "Oct 14, 2026", "checked": "Dec 9, 2026",
     "desc": "The best B2B contact data providers for sales teams, compared on coverage, phone data, enrichment, price and how credits work. Includes which vendors hide pricing.",
     "intro": [
         "Contact data is what your outbound team runs on: verified emails, direct dials and mobile numbers, plus company data to build lists and enrich the CRM. The hard part of comparing providers is pricing. Most sell credits, a phone number often costs several times more than an email, and the biggest vendors don't publish prices at all.",
@@ -12,13 +12,13 @@ DATA = {
     ],
     "criteria": [("Coverage & accuracy", 30), ("Phone & mobile data", 15), ("Enrichment & integrations", 20),
                  ("Compliance & data sourcing", 10), ("Ease of use", 10), ("Price & value", 15)],
-    "price_footnote": "Starting prices are the lowest paid plan listed on each vendor's pricing page on Nov 8, 2026, billed annually where shown. ZoomInfo and Cognism list no public prices. Credit allowances differ by vendor; see each tool below.",
+    "price_footnote": "Starting prices are the lowest paid plan listed on each vendor's pricing page on Dec 9, 2026, billed annually where shown. ZoomInfo and Cognism list no public prices. Credit allowances differ by vendor; see each tool below.",
     "tools": {
         "apollo": {
             "name": "Apollo.io", "short": "Apollo.io", "url": "https://www.apollo.io/",
             "bf": "Best for data plus outreach on a budget",
             "price": "$49/seat/mo", "price_note": "Basic, billed annually", "trial": "Free plan; 14-day trial", "trial_short": "Free plan + 14-day trial",
-            "g2": ("4.7", "9,863", "https://www.g2.com/products/apollo-io/reviews"),
+            "g2": ("4.7", "9,867", "https://www.g2.com/products/apollo-io/reviews"),
             "scores": [4.5, 3.5, 4.5, 3, 4.5, 5],
             "what": "Apollo.io pairs a contact database its pricing page sizes at 240 million contacts and 30 million companies with email sequencing and core CRM integrations.",
             "who": "Startups and mid-market teams that want prospect data and outreach in one subscription.",
@@ -32,7 +32,7 @@ DATA = {
             "name": "ZoomInfo", "short": "ZoomInfo", "url": "https://www.zoominfo.com/",
             "bf": "Best for enterprise go-to-market teams",
             "price": "Pricing on request", "price_note": "Based on features, licenses and credits", "trial": "Free trial of sales plans", "trial_short": "Free trial",
-            "g2": ("4.5", "9,240", "https://www.g2.com/products/zoominfo-sales/reviews"),
+            "g2": ("4.4", "9,320", "https://www.g2.com/products/zoominfo-sales/reviews"),
             "scores": [5, 4.5, 5, 4, 3.5, 1.5],
             "what": "ZoomInfo sells sales, marketing and talent data products. Its sales editions are ZoomInfo Professional, Copilot Advanced and Copilot Enterprise, priced by features, number of licenses and credit usage.",
             "who": "Mid-market and enterprise sales and marketing teams running account-based programs across large territories.",
@@ -46,7 +46,7 @@ DATA = {
             "name": "Lusha", "short": "Lusha", "url": "https://www.lusha.com/",
             "bf": "Best for simple self-serve contact lookups",
             "price": "$37.45/mo", "price_note": "Starter, billed yearly, 4,800 credits per year, 1 seat", "trial": "Free plan (40 credits a month)", "trial_short": "Free plan",
-            "g2": ("4.3", "1,673", "https://www.g2.com/products/lusha/reviews"),
+            "g2": ("4.3", "1,723", "https://www.g2.com/products/lusha/reviews"),
             "scores": [4, 4, 4, 3.5, 5, 4],
             "what": "Lusha is a self-serve contact data tool with a Chrome extension and CRM integrations. A verified email costs 1 credit and a phone number costs 5 credits.",
             "who": "SMB and mid-market reps who want to look up contacts quickly without a sales-led contract.",
@@ -59,7 +59,7 @@ DATA = {
             "name": "Cognism", "short": "Cognism", "url": "https://www.cognism.com/",
             "bf": "Best for verified mobile numbers",
             "price": "Pricing on request", "price_note": "Standard and Pro plans include 5 seats", "trial": "Free data sample; demo", "trial_short": "Data sample",
-            "g2": ("4.5", "1,383", "https://www.g2.com/products/cognism/reviews"),
+            "g2": ("4.5", "1,385", "https://www.g2.com/products/cognism/reviews"),
             "scores": [4, 5, 4, 4, 4, 2],
             "what": "Cognism sells prospecting data on Standard and Pro plans, both with 5 seats included, plus CRM enrichment as an add-on or standalone product. Pricing is tailored by quote.",
             "who": "Outbound teams that live on the phone and need mobile numbers that connect.",

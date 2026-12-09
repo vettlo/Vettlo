@@ -50,14 +50,14 @@
     "note": "Re-verified HubSpot Sales Hub (Starter $7/$20, Professional $90 + $1,500 onboarding, Enterprise $150 + $3,500) and Pipedrive (Lite $14 to Ultimate $79, 14-day trial) on vendor pricing pages: no changes. G2 counts refreshed (HubSpot 14,414, Pipedrive 5,133)."
   },
   "/tools/best-b2b-data-providers/": {
-    "updated": "2026-11-08",
-    "checked": "2026-11-08",
-    "note": "Re-verified prices, plans, credit terms and trials for all 6 providers on vendor pages (no changes; Lusha's and Apollo.io's plan prices aren't shown in their pricing page text, so Lusha is unchanged and unconfirmed and Apollo's $49 Basic price is confirmed only by Apollo's own pricing explainer) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-12-09",
+    "checked": "2026-12-09",
+    "note": "Re-verified prices, plans, credits and trials for all 6 providers on vendor pages: no price changes (Apollo.io's $49 Basic price is still confirmed only by Apollo's own pricing explainer, and ZoomInfo and Cognism still sell by quote). ZoomInfo's G2 rating moved from 4.5 to 4.4 (9,320 reviews); other G2 counts refreshed with ratings unchanged."
   },
   "/tools/best-zoominfo-alternatives/": {
-    "updated": "2026-11-08",
-    "checked": "2026-11-08",
-    "note": "Re-verified prices, plans, credit terms and trials for all 6 providers on vendor pages (no changes; Lusha's and Apollo.io's plan prices aren't shown in their pricing page text, so Lusha is unchanged and unconfirmed and Apollo's $49 Basic price is confirmed only by Apollo's own pricing explainer) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-12-09",
+    "checked": "2026-12-09",
+    "note": "Re-verified prices, plans, credits and trials for all 6 providers on vendor pages: no price changes (Apollo.io's $49 Basic price is still confirmed only by Apollo's own pricing explainer, and ZoomInfo and Cognism still sell by quote). ZoomInfo's G2 rating moved from 4.5 to 4.4 (9,320 reviews); other G2 counts refreshed with ratings unchanged."
   },
   "/tools/best-conversation-intelligence-software/": {
     "updated": "2026-11-08",
@@ -180,9 +180,9 @@
     "note": "Re-checked all three QuickBooks Workforce plans (unchanged at $50 + $7, $88 + $13 and $134 + $17) and Gusto Simple ($49 + $6) on Dec 8, 2026. QuickBooks' intro offer is now 70% off the base price for 3 months, replacing the 30-day trial or 50% off; G2 review counts refreshed."
   },
   "/compare/mailchimp-vs-brevo/": {
-    "updated": "2026-11-07",
-    "checked": "2026-11-07",
-    "note": "Re-verified Mailchimp and Brevo entry prices, free plans, seats, send limits and automation limits on vendor pages; Brevo's extra Standard seat corrected to $9 a month, and G2 review counts refreshed."
+    "updated": "2026-12-09",
+    "checked": "2026-12-09",
+    "note": "Re-verified Mailchimp's and Brevo's plan prices, free plans, seats, send limits and trials on vendor pages: no price changes (Mailchimp still $13 and $20 for 12 months on Essentials and Standard; Brevo $9 Starter and $18 Standard). Refreshed G2 review counts (Mailchimp 13,004, Brevo 2,783; ratings unchanged)."
   },
   "/tools/best-password-managers-for-business/": {
     "updated": "2026-11-10",
@@ -260,14 +260,14 @@
     "note": "Re-verified Zoom Workplace Pro and Business prices, participants, meeting length, storage and AI features on zoom.us/pricing and Microsoft's Teams business plan prices on its comparison page (unchanged; Teams' free plan isn't listed there, so its limits are as last verified Nov 13), and refreshed G2 review counts (ratings unchanged)."
   },
   "/tools/best-issue-tracking-software/": {
-    "updated": "2026-11-16",
+    "updated": "2026-12-09",
     "checked": "2026-11-16",
-    "note": "Re-verified prices, plans, free-plan limits and trials for all 7 issue trackers on vendor pages: no price changes (Jira's pricing page now shows prices only via a calculator, so Jira stays as last verified Nov 2; YouTrack confirmed via JetBrains' price announcement). Shortcut's metrics dashboard is on Team, not Business, so its text is corrected. Refreshed G2 review counts (ratings unchanged; Jira 8,044 to 8,077)."
+    "note": "Dec 9: GitLab's included AI allowance corrected to $8 of GitLab Credits per user a month on Premium, a limited-time promotion on GitLab's pricing page. Earlier (Nov 16): Re-verified prices, plans, free-plan limits and trials for all 7 issue trackers on vendor pages: no price changes (Jira's pricing page now shows prices only via a calculator, so Jira stays as last verified Nov 2; YouTrack confirmed via JetBrains' price announcement). Shortcut's metrics dashboard is on Team, not Business, so its text is corrected. Refreshed G2 review counts (ratings unchanged; Jira 8,044 to 8,077)."
   },
   "/tools/best-jira-alternatives/": {
-    "updated": "2026-11-16",
+    "updated": "2026-12-09",
     "checked": "2026-11-16",
-    "note": "Re-verified prices, plans, free-plan limits and trials for all 7 issue trackers on vendor pages: no price changes (Jira's pricing page now shows prices only via a calculator, so Jira stays as last verified Nov 2; YouTrack confirmed via JetBrains' price announcement). Shortcut's metrics dashboard is on Team, not Business, so its text is corrected. Refreshed G2 review counts (ratings unchanged; Jira 8,044 to 8,077)."
+    "note": "Dec 9: GitLab's included AI allowance corrected to $8 of GitLab Credits per user a month on Premium, a limited-time promotion on GitLab's pricing page. Earlier (Nov 16): Re-verified prices, plans, free-plan limits and trials for all 7 issue trackers on vendor pages: no price changes (Jira's pricing page now shows prices only via a calculator, so Jira stays as last verified Nov 2; YouTrack confirmed via JetBrains' price announcement). Shortcut's metrics dashboard is on Team, not Business, so its text is corrected. Refreshed G2 review counts (ratings unchanged; Jira 8,044 to 8,077)."
   },
   "/compare/jira-vs-linear/": {
     "updated": "2026-11-16",
@@ -413,5 +413,25 @@
     "updated": "2026-12-08",
     "checked": "2026-12-08",
     "note": "Added Wrike's plan-by-plan prices, user ranges, storage, task and automation limits and computed yearly costs from Wrike's pricing page and plan comparison."
+  },
+  "/tools/best-knowledge-base-software/": {
+    "updated": "2026-12-09",
+    "checked": "2026-11-09",
+    "note": "Added Confluence's Standard ($5.78) and Premium ($11.16) per-user monthly prices and its 7-day trial terms, as shown on Atlassian's pricing page on Dec 9, 2026."
+  },
+  "/tools/best-confluence-alternatives/": {
+    "updated": "2026-12-09",
+    "checked": "2026-11-09",
+    "note": "Added Confluence's Standard ($5.78) and Premium ($11.16) per-user monthly prices and its 7-day trial terms, as shown on Atlassian's pricing page on Dec 9, 2026."
+  },
+  "/tools/confluence-review/": {
+    "updated": "2026-12-09",
+    "checked": "2026-12-09",
+    "note": "Added Confluence's plan-by-plan prices, automation and Rovo allowances, storage, support levels and trial terms from Atlassian's pricing page."
+  },
+  "/tools/gitlab-review/": {
+    "updated": "2026-12-09",
+    "checked": "2026-12-09",
+    "note": "Added GitLab's plan-by-plan prices, compute minutes, storage, included AI credits, add-on prices and seat rules from its pricing page."
   }
 }

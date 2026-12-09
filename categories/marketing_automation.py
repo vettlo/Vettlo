@@ -46,7 +46,7 @@ MA = {
             "name": "Brevo", "short": "Brevo", "url": "https://www.brevo.com/",
             "bf": "Best for budget automation priced by emails sent",
             "price": "$9/mo", "price_note": "Starter, 5,000 emails a month, billed monthly; Standard $18 with automation", "trial": "Free plan (300 emails a day)", "trial_short": "Free plan",
-            "g2": ("4.5", "2,778", "https://www.g2.com/products/brevo-marketing-platform/reviews"),
+            "g2": ("4.5", "2,783", "https://www.g2.com/products/brevo-marketing-platform/reviews"),
             "scores": [4, 3, 4.5, 3.5, 4.5, 5],
             "what": "Brevo (formerly Sendinblue) combines email, SMS and WhatsApp marketing and prices by emails sent rather than contacts. Standard (from $18 a month for 5,000 emails) adds unlimited multi-step workflows, A/B testing, AI send-time optimization and a landing page, with up to 3 users. Professional (from $499 a month for 150,000 emails) adds contact scoring and 10 users. Yearly billing saves 10%.",
             "who": "Small teams with large lists that want automation and A/B testing for under $20 a month.",

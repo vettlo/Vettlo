@@ -99,7 +99,7 @@ IT = {
             "price": "$29/user/mo", "price_note": "Premium, billed annually; Ultimate by quote", "trial": "Free plan (5 users per group); free trial of paid plans", "trial_short": "Free plan + trial",
             "g2": ("4.5", "904", "https://www.g2.com/products/gitlab/reviews"),
             "scores": [4, 4, 5, 4, 3.5, 3],
-            "what": "GitLab is a DevOps platform with source control, CI/CD and issue tracking in one app. Free covers 5 users per top-level group, 400 compute minutes and 10 GiB of storage; Premium ($29 per user billed annually) adds epics, 10,000 compute minutes and 500 GiB, plus 12 GitLab Duo AI credits per user a month for a limited time.",
+            "what": "GitLab is a DevOps platform with source control, CI/CD and issue tracking in one app. Free covers 5 users per top-level group, 400 compute minutes and 10 GiB of storage; Premium ($29 per user billed annually) adds epics, 10,000 compute minutes and 500 GiB, plus $8 of GitLab Credits per user a month for AI features as a limited-time promotion.",
             "who": "Teams that want code, pipelines, security scanning and issues in a single platform.",
             "why": "Issues, merge requests and pipelines share one data model, so planning links directly to builds and deploys.",
             "pros": ["Issues, CI/CD and code in one platform", "10,000 compute minutes on Premium", "Rated 4.5/5 on G2 across 904 reviews"],

@@ -44,7 +44,7 @@ KB = {
         "confluence": {
             "name": "Confluence", "short": "Confluence", "url": "https://www.atlassian.com/software/confluence",
             "bf": "Best for large teams and companies that use Jira",
-            "price": "Free up to 10 users", "price_note": "Standard and Premium are priced per user with volume tiers; Atlassian's pricing page didn't display rates when we checked. Teamwork Collection (Jira, Confluence, Loom) Standard is $14.02/user/mo", "trial": "Free plan (up to 10 users, 2 GB storage); free Standard and Premium trials", "trial_short": "Free plan + trial",
+            "price": "Free up to 10 users", "price_note": "Standard $5.78 and Premium $11.16 per user/mo on monthly billing, as Atlassian's pricing page showed them on Dec 9, 2026; per-user rates vary with team size and annual billing saves up to 17%", "trial": "Free plan (up to 10 users, 2 GB storage); 7-day Standard and Premium trials, no payment details needed", "trial_short": "Free plan + trial",
             "g2": ("4.1", "4,373", "https://www.g2.com/products/confluence/reviews"),
             "scores": [4.5, 4, 4.5, 4.5, 3, 3.5],
             "what": "Confluence is Atlassian's team wiki, organized into spaces and pages and linked closely with Jira. Free covers up to 10 users with 2 GB of storage, but permissions can't be customized. Standard adds global, space and page permissions, Rovo AI, audit logs, archiving and 250 GB of storage; Premium adds analytics, automation, permission inspection, unlimited storage and a 99.9% uptime SLA. SSO and SCIM come with Enterprise or the Atlassian Guard add-on.",
