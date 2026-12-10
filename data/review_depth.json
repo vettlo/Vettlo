@@ -2656,5 +2656,289 @@
       "ITOC360 says it holds ISO/IEC 27001 certification and offers a named engineer for migrations from Opsgenie or PagerDuty.",
       "The pricing page doesn't describe postmortem features or what the status page includes."
     ]
+  },
+  "FreshBooks": {
+    "checked": "2026-12-10",
+    "source": [
+      "FreshBooks pricing (US)",
+      "https://www.freshbooks.com/pricing"
+    ],
+    "plans": [
+      [
+        "Lite",
+        "$23/mo regular price, billed monthly",
+        "Up to 5 billable clients; unlimited invoices and estimates, recurring invoices, late-payment reminders, time tracking and expenses, bank import, mileage tracking, tax-time reports"
+      ],
+      [
+        "Plus",
+        "$43/mo regular price, billed monthly",
+        "Up to 50 billable clients; adds proposals, client retainers, e-signatures, double-entry accounting reports, bank reconciliation, accountant access and receipt scanning"
+      ],
+      [
+        "Premium",
+        "$70/mo regular price, billed monthly",
+        "Unlimited billable clients; adds project profitability, accounts payable, bill receipt data capture, custom email templates and automated client emails"
+      ],
+      [
+        "Select",
+        "Custom (talk to a consultant)",
+        "Unlimited billable clients; 2 team accounts included, Advanced Payments included, lower card and ACH fees, dedicated phone support and customized onboarding"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Unlimited invoices and estimates",
+        "Lite"
+      ],
+      [
+        "Bill Pay and online card, ACH, Affirm, Afterpay and Klarna payments",
+        "Lite"
+      ],
+      [
+        "Mobile mileage tracking",
+        "Lite"
+      ],
+      [
+        "Proposals, client retainers and e-signatures",
+        "Plus"
+      ],
+      [
+        "Double-entry accounting reports and bank reconciliation",
+        "Plus"
+      ],
+      [
+        "Accountant access",
+        "Plus"
+      ],
+      [
+        "Expense receipt scanning",
+        "Plus"
+      ],
+      [
+        "Project profitability",
+        "Premium"
+      ],
+      [
+        "Accounts payable",
+        "Premium"
+      ],
+      [
+        "Remove FreshBooks branding from client emails",
+        "Select"
+      ],
+      [
+        "Lower card and ACH processing fees",
+        "Select"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Lite",
+        "Plus",
+        "Premium"
+      ],
+      "rows": [
+        [
+          "Billable clients",
+          "5",
+          "50",
+          "Unlimited"
+        ],
+        [
+          "Monthly cost, 1 person",
+          "$23",
+          "$43",
+          "$70"
+        ],
+        [
+          "Monthly cost, 3 people (owner + 2 team members)",
+          "$45",
+          "$65",
+          "$92"
+        ],
+        [
+          "Monthly cost, 5 people (owner + 4 team members)",
+          "$67",
+          "$87",
+          "$114"
+        ],
+        [
+          "Promo price, first 3 months (1 person)",
+          "$4.60",
+          "$8.60",
+          "$14.00"
+        ]
+      ]
+    },
+    "notes": [
+      "Team members cost $11 a month each on every plan; Select includes 2 at no charge. The team-size costs above are our sums of the listed prices.",
+      "The billable-client limit counts active and archived clients.",
+      "On Dec 10, 2026 the page offered 80% off monthly plans for 3 months; its yearly toggle showed an extra 10% off but no yearly prices.",
+      "Add-ons: Advanced Payments $20 a month (included on Select); FreshBooks Payroll $40 a month plus $6 per person.",
+      "Card payments cost 2.9% + $0.30 per transaction and ACH bank transfers 1%, through FreshBooks Payments or Stripe.",
+      "30-day free trial with no credit card or contract, and a full refund if requested within 30 days of purchase."
+    ]
+  },
+  "Help Scout": {
+    "checked": "2026-12-10",
+    "source": [
+      "Help Scout pricing",
+      "https://www.helpscout.com/pricing/"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0, up to 5 users",
+        "1 inbox, 1 Docs site, 25 contacts a month, 10 saved replies, tags and articles, 1 Beacon"
+      ],
+      [
+        "Standard",
+        "$25/user/mo billed annually or $30 monthly, up to 25 users",
+        "2 inboxes, 2 Docs sites, unlimited contacts, live chat and SMS, WhatsApp, Instagram and Messenger, AI Assist, 150 basic workflows"
+      ],
+      [
+        "Plus",
+        "$45/user/mo billed annually or $54 monthly, up to 50 users",
+        "5 inboxes, 3 Docs sites, AI Drafts and AI Summarize, 500 advanced workflows, round-robin routing, internal teams, Salesforce, Jira and HubSpot integrations"
+      ],
+      [
+        "Pro",
+        "$75/user/mo billed annually or $90 monthly, minimum 10 users",
+        "10 inboxes, 5 Docs sites, unlimited workflows and SLA policies, SSO/SAML and HIPAA compliance on the plan card; sold through sales"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Shared inbox and Docs knowledge base",
+        "Free"
+      ],
+      [
+        "Live chat and SMS",
+        "Standard"
+      ],
+      [
+        "WhatsApp, Instagram and Messenger",
+        "Standard"
+      ],
+      [
+        "AI Assist (unlimited)",
+        "Standard"
+      ],
+      [
+        "Envoy AI agent ($0.75 per resolution)",
+        "Standard"
+      ],
+      [
+        "AI Drafts and AI Summarize",
+        "Plus"
+      ],
+      [
+        "Round-robin routing and internal teams",
+        "Plus"
+      ],
+      [
+        "Salesforce, Jira and HubSpot integrations",
+        "Plus"
+      ],
+      [
+        "SSO/SAML and HIPAA compliance included",
+        "Pro (add-on on Standard and Plus)"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Standard",
+        "Plus",
+        "Pro"
+      ],
+      "rows": [
+        [
+          "Users",
+          "Up to 5",
+          "Up to 25",
+          "Up to 50",
+          "Unlimited, minimum 10"
+        ],
+        [
+          "Inboxes included (maximum)",
+          "1 (1)",
+          "2 (20)",
+          "5 (50)",
+          "10 (unlimited)"
+        ],
+        [
+          "Docs sites included",
+          "1",
+          "2",
+          "3",
+          "5"
+        ],
+        [
+          "Contacts a month",
+          "25",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Beacon embeddable hubs",
+          "1",
+          "5",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Workflows",
+          "None listed",
+          "150 basic",
+          "500 advanced",
+          "Unlimited"
+        ],
+        [
+          "SLA policies",
+          "None listed",
+          "1 basic",
+          "2 advanced",
+          "Unlimited"
+        ],
+        [
+          "Pre-built report history",
+          "30 days",
+          "2 years",
+          "All-time",
+          "All-time"
+        ],
+        [
+          "API calls a minute",
+          "None listed",
+          "200",
+          "400",
+          "800"
+        ],
+        [
+          "Monthly cost, 5 users (annual billing)",
+          "$0",
+          "$125",
+          "$225",
+          "Not available (10-user minimum)"
+        ],
+        [
+          "Monthly cost, 10 users (annual billing)",
+          "Not available",
+          "$250",
+          "$450",
+          "$750"
+        ]
+      ]
+    },
+    "notes": [
+      "Standard and Plus have a 15-day free trial with no credit card; Pro is set up through sales.",
+      "Envoy, the AI agent, costs $0.75 per resolution billed monthly, with an optional monthly spending cap; new accounts get 3 months of unlimited resolutions. Help Scout states a 73% average resolution rate.",
+      "Extra inboxes cost $10 a month billed annually ($12 monthly); extra Docs sites $20 a month ($24 monthly).",
+      "Plus includes 5 light users (up to 25) and Pro 15 (up to 50).",
+      "The annual toggle shows 16% off. Discounts are offered to qualifying non-profits and B Corps, and a startup plan is available.",
+      "The team-size costs above are our sums of the listed per-user prices."
+    ]
   }
 }

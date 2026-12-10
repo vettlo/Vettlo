@@ -12,7 +12,7 @@ HD = {
     ],
     "criteria": [("Ticketing & workflows", 25), ("Channels & self-service", 20), ("AI & automation", 15),
                  ("Reporting", 10), ("Ease of use", 15), ("Price & value", 15)],
-    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page on Nov 12, 2026, billed annually where shown. Zoho Desk's euro prices were last confirmed Oct 26, 2026; on Nov 12 its page still showed rupee prices only. Help Scout's listed price is monthly, with 16% off annual billing. AI resolutions are billed on top of seats for most vendors.",
+    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page on Nov 12, 2026, billed annually where shown. Zoho Desk's euro prices were last confirmed Oct 26, 2026; on Nov 12 its page still showed rupee prices only. Help Scout's Standard plan is $25 billed annually or $30 billed monthly (Dec 10, 2026). AI resolutions are billed on top of seats for most vendors.",
     "tools": {
         "zendesk": {
             "name": "Zendesk", "short": "Zendesk", "url": "https://www.zendesk.com/",
@@ -96,7 +96,7 @@ HD = {
         "helpscout": {
             "name": "Help Scout", "short": "Help Scout", "url": "https://www.helpscout.com/",
             "bf": "Best for small teams that want simple, friendly support",
-            "price": "$25/user/mo", "price_note": "Standard, billed monthly; 16% off annually", "trial": "Free plan (5 users); 15-day trial", "trial_short": "Free plan + 15-day trial",
+            "price": "$25/user/mo", "price_note": "Standard, billed annually; $30 billed monthly", "trial": "Free plan (5 users); 15-day trial", "trial_short": "Free plan + 15-day trial",
             "g2": ("4.4", "434", "https://www.g2.com/products/help-scout/reviews"),
             "scores": [3.5, 3.5, 3.5, 3, 5, 4],
             "what": "Help Scout is a shared inbox with a knowledge base, live chat and an AI agent (Envoy) billed at $0.75 per resolution. The free plan covers 5 users, 1 inbox and 1 Docs site.",

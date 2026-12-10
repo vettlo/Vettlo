@@ -12,7 +12,7 @@ CI = {
     ],
     "criteria": [("Recording & transcription", 15), ("Coaching & call scoring", 20), ("Deal & pipeline insights", 20),
                  ("CRM integration & automation", 20), ("Ease of use", 10), ("Price & value", 15)],
-    "price_footnote": "Prices are from each vendor's pricing page on Nov 8, 2026, billed annually where shown. Gong lists no public prices. For Avoma and Fireflies.ai we show the price that includes conversation intelligence features, since their cheapest plans don't.",
+    "price_footnote": "Prices are from each vendor's pricing page on Dec 10, 2026, billed annually where shown. Gong lists no public prices. For Avoma and Fireflies.ai we show the price that includes conversation intelligence features, since their cheapest plans don't.",
     "tools": {
         "gong": {
             "name": "Gong", "short": "Gong", "url": "https://www.gong.io/",
@@ -58,7 +58,7 @@ CI = {
             "name": "Fireflies.ai", "short": "Fireflies.ai", "url": "https://fireflies.ai/",
             "bf": "Best budget option for small teams",
             "price": "$19/seat/mo", "price_note": "Business (includes conversation intelligence), billed annually; Pro from $10", "trial": "Free plan", "trial_short": "Free plan",
-            "g2": ("4.7", "756", "https://www.g2.com/products/fireflies-ai/reviews"),
+            "g2": ("4.7", "757", "https://www.g2.com/products/fireflies-ai/reviews"),
             "scores": [4.5, 3, 3, 3.5, 5, 5],
             "what": "Fireflies.ai is an AI notetaker for Zoom, Google Meet and Teams. Its Business plan adds conversation intelligence, team analytics for admins and unlimited storage.",
             "who": "Small teams that want every call recorded, transcribed and searchable for little money.",
@@ -70,7 +70,7 @@ CI = {
         "otter": {
             "name": "Otter.ai", "short": "Otter.ai", "url": "https://otter.ai/",
             "bf": "", "price": "$19.99/user/mo", "price_note": "Business, billed annually", "trial": "Free plan", "trial_short": "Free plan",
-            "g2": ("4.4", "535", "https://www.g2.com/products/otter-ai/reviews"),
+            "g2": ("4.4", "565", "https://www.g2.com/products/otter-ai/reviews"),
             "scores": [4, 2, 2, 3, 5, 4.5],
             "what": "Otter.ai is an AI meeting notetaker. Its Business plan syncs notes to Salesforce or HubSpot for up to 5 users; the Sales Notetaker and live coaching are on Enterprise.",
             "who": "", "why": "", "pros": [], "cons": [], "skip": "",

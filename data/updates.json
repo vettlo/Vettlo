@@ -65,14 +65,14 @@
     "note": "Re-verified prices, plans, credits and trials for all 6 providers on vendor pages: no price changes (Apollo.io's $49 Basic price is still confirmed only by Apollo's own pricing explainer, and ZoomInfo and Cognism still sell by quote). ZoomInfo's G2 rating moved from 4.5 to 4.4 (9,320 reviews); other G2 counts refreshed with ratings unchanged."
   },
   "/tools/best-conversation-intelligence-software/": {
-    "updated": "2026-11-08",
-    "checked": "2026-11-08",
-    "note": "Re-verified prices, plans, add-ons and trials for all 5 tools on vendor pricing pages (no changes) and refreshed G2 review counts (ratings unchanged; Otter.ai 511 to 535 reviews)."
+    "updated": "2026-12-10",
+    "checked": "2026-12-10",
+    "note": "Re-verified prices, plans, add-ons and trials for all 5 tools on vendor pricing pages: no price changes, and Gong still sells by quote. Refreshed G2 review counts with ratings unchanged (Otter.ai 535 to 565 reviews, Fireflies.ai 756 to 757)."
   },
   "/tools/best-gong-alternatives/": {
-    "updated": "2026-11-08",
-    "checked": "2026-11-08",
-    "note": "Re-verified prices, plans, add-ons and trials for all 5 tools on vendor pricing pages (no changes) and refreshed G2 review counts (ratings unchanged; Otter.ai 511 to 535 reviews)."
+    "updated": "2026-12-10",
+    "checked": "2026-12-10",
+    "note": "Re-verified prices, plans, add-ons and trials for all 5 tools on vendor pricing pages: no price changes, and Gong still sells by quote. Refreshed G2 review counts with ratings unchanged (Otter.ai 535 to 565 reviews, Fireflies.ai 756 to 757)."
   },
   "/tools/best-sales-dialers/": {
     "updated": "2026-11-09",
@@ -115,14 +115,14 @@
     "note": "Re-verified regular prices, intro offers, user limits, invoice/bill caps and trials for all 6 tools on vendor pricing pages (no changes; Sage Intacct still publishes no prices) and refreshed G2 review counts (ratings unchanged; e.g. QuickBooks Online 3,904 to 3,909, Sage Intacct 4,524 to 4,544)."
   },
   "/tools/best-help-desk-software/": {
-    "updated": "2026-11-12",
+    "updated": "2026-12-10",
     "checked": "2026-11-12",
-    "note": "Re-verified prices, plans, AI resolution pricing and trials for all 7 help desks on vendor pricing pages (no price changes; Zoho Desk's page still shows rupee prices only, so its euro prices are unchanged and last confirmed Oct 26) and refreshed G2 review counts (ratings unchanged; e.g. Freshdesk 3,921 to 3,977)."
+    "note": "Corrected Help Scout's price basis from its pricing page on Dec 10, 2026: Standard is $25 per user a month billed annually, or $30 billed monthly (we had listed $25 as the monthly price). Other tools were last verified Nov 12, 2026."
   },
   "/tools/best-zendesk-alternatives/": {
-    "updated": "2026-11-12",
+    "updated": "2026-12-10",
     "checked": "2026-11-12",
-    "note": "Re-verified prices, plans, AI resolution pricing and trials for all 7 help desks on vendor pricing pages (no price changes; Zoho Desk's page still shows rupee prices only, so its euro prices are unchanged and last confirmed Oct 26) and refreshed G2 review counts (ratings unchanged; e.g. Freshdesk 3,921 to 3,977)."
+    "note": "Corrected Help Scout's price basis from its pricing page on Dec 10, 2026: Standard is $25 per user a month billed annually, or $30 billed monthly (we had listed $25 as the monthly price). Other tools were last verified Nov 12, 2026."
   },
   "/tools/best-email-marketing-software/": {
     "updated": "2026-11-24",
@@ -438,5 +438,20 @@
     "updated": "2026-12-09",
     "checked": "2026-12-09",
     "note": "Added GitLab's plan-by-plan prices, compute minutes, storage, included AI credits, add-on prices and seat rules from its pricing page."
+  },
+  "/tools/freshbooks-review/": {
+    "updated": "2026-12-10",
+    "checked": "2026-12-10",
+    "note": "Added FreshBooks' plan-by-plan prices, billable-client limits, team-member costs at 1, 3 and 5 people, add-on prices and trial terms from its US pricing page."
+  },
+  "/tools/help-scout-review/": {
+    "updated": "2026-12-10",
+    "checked": "2026-12-10",
+    "note": "Added Help Scout's annual and monthly prices for all four plans, user limits, inboxes, workflows, AI agent pricing and team-size costs from its pricing page."
+  },
+  "/compare/freshbooks-vs-quickbooks/": {
+    "updated": "2026-12-10",
+    "checked": "2026-11-16",
+    "note": "FreshBooks' new-customer offer is now 80% off for 3 months (was 4), so the first year on Lite comes to $220.80 by our calculation. Regular prices were last verified on both pricing pages Nov 16, 2026."
   }
 }
