@@ -1429,6 +1429,77 @@
      "priority": null
     }
    ]
+  },
+  {
+   "pillar": "best-social-media-management-tools",
+   "dept": "Marketing",
+   "why": "New pillar (Dec 10, 2026); no Search Console data yet. Adds social media management to the Marketing department next to email marketing, marketing automation, SEO and webinar software.",
+   "articles": [
+    {
+     "slug": "what-is-social-media-management",
+     "type": "explainer",
+     "title": "What Is Social Media Management? Tasks, Tools and Roles",
+     "intent": "what is social media management",
+     "angle": "Definition; the core jobs (planning, publishing, community management, reporting, listening); in-house vs agency; when a team outgrows native scheduling and needs a dedicated tool, with plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/what-is-social-media-management/",
+     "target_keyword": "what is social media management",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "social-media-management-software-cost",
+     "type": "pricing",
+     "title": "How Much Does Social Media Management Software Cost?",
+     "intent": "social media management software cost",
+     "angle": "Pricing models (per user, per channel, per brand or account bundle) and monthly cost for 1, 3 and 10 users computed from category data; where the inbox, approvals and listening start; add-ons and monthly vs yearly billing.",
+     "status": "todo",
+     "url": "/guides/social-media-management-software-cost/",
+     "target_keyword": "social media management software cost",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "how-to-create-a-social-media-content-calendar",
+     "type": "how-to",
+     "title": "How to Create a Social Media Content Calendar",
+     "intent": "how to create a social media content calendar",
+     "angle": "Step-by-step: audit channels, set posting frequency, content pillars, a calendar template with columns, approvals and scheduling, reviewing results monthly. Facts on network limits only from official platform help pages fetched the same day.",
+     "status": "todo",
+     "url": "/guides/how-to-create-a-social-media-content-calendar/",
+     "target_keyword": "how to create a social media content calendar",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "how-to-switch-social-media-management-tools",
+     "type": "buying",
+     "title": "How to Switch Social Media Management Tools Without Losing Data",
+     "intent": "how to switch social media management tools",
+     "angle": "Migration guide: exporting scheduled posts, media libraries and reports, reconnecting accounts and permissions, keeping analytics history, overlap period and cancellation timing; questions to ask vendors. Plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/how-to-switch-social-media-management-tools/",
+     "target_keyword": "how to switch social media management tools",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    }
+   ]
   }
  ]
 }

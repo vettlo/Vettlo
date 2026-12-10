@@ -177,6 +177,14 @@ EXPLAIN = {
                      ("Revenue recognition and SaaS metrics", "Deferred revenue schedules under ASC 606 and reports on MRR, churn and retention."),
                      ("Customer portal and gateways", "A self-service portal for cards and invoices, and connections to one or more payment gateways.")],
     },
+    "best-social-media-management-tools": {
+        "what": "A social media management tool connects a company's accounts on networks such as Facebook, Instagram, LinkedIn, TikTok and YouTube so a team can plan and schedule posts from one calendar, answer comments and messages from one shared inbox, and report on reach and engagement across all of them. Pricing is set either per user or per connected account, channel or brand, which changes the cost a lot once several people share the work.",
+        "features": [("Publishing calendar", "Plan, schedule and queue posts for several networks, with drafts, media and best-time suggestions."),
+                     ("Shared inbox", "Comments, mentions and direct messages from every connected account in one place, with assignment and saved replies on higher plans."),
+                     ("Approval workflows", "Posts wait for a manager's or client's sign-off before they go out."),
+                     ("Analytics and reports", "Reach, engagement and follower growth per post and profile, with competitor benchmarks and scheduled PDF reports."),
+                     ("Listening", "Tracks keywords, brand mentions and sentiment beyond your own accounts; often a paid add-on.")],
+    },
     "best-seo-tools": {
         "what": "SEO tools collect search data a website can't see on its own: how many people search for a keyword, which pages rank for it, which sites link to a competitor and what technical problems stop pages from being indexed. All-in-one platforms combine keyword research, rank tracking, site audits and backlink data, and most now also track how often a brand is named in AI answers from ChatGPT, Gemini or Google's AI Overviews.",
         "features": [("Keyword research", "Search volume, difficulty and related questions for the terms buyers type."),

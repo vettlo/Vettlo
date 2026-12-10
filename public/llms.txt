@@ -59,6 +59,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best Sales Engagement Platforms](https://vettlo.com/tools/best-sales-engagement-software/): Outreach tools scored on sequencing, deliverability, data and price.
 - [Best Apollo.io Alternatives](https://vettlo.com/tools/best-apollo-alternatives/): Five tools for teams outgrowing Apollo's credits or sending limits.
 - [Best SEO Tools](https://vettlo.com/tools/best-seo-tools/): Five SEO platforms compared on keyword data, rank tracking limits and yearly cost.
+- [Best Social Media Management Tools](https://vettlo.com/tools/best-social-media-management-tools/): Seven tools compared on scheduling, inbox, analytics and real team costs.
 - [Best Subscription Billing Software](https://vettlo.com/tools/best-subscription-billing-software/): Six billing platforms compared on dunning, revenue recognition and real fees at your volume.
 - [Best Team Chat Apps](https://vettlo.com/tools/best-team-chat-apps/): Eight chat apps compared on free-plan history, calls, SSO and per-user price.
 - [Best Slack Alternatives](https://vettlo.com/tools/best-slack-alternatives/): Six chat apps with unlimited free history, cheaper SSO or chat bundled with your suite.
@@ -267,6 +268,13 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Ahrefs Review](https://vettlo.com/tools/ahrefs-review/): Ahrefs's pricing, pros, cons and score, from our SEO tools ranking.
 - [Serpstat Review](https://vettlo.com/tools/serpstat-review/): Serpstat's pricing, pros, cons and score, from our SEO tools ranking.
 - [Ubersuggest Review](https://vettlo.com/tools/ubersuggest-review/): Ubersuggest's pricing, pros, cons and score, from our SEO tools ranking.
+- [Agorapulse Review](https://vettlo.com/tools/agorapulse-review/): Agorapulse's pricing, pros, cons and score, from our social media management tools ranking.
+- [Sprout Social Review](https://vettlo.com/tools/sprout-social-review/): Sprout Social's pricing, pros, cons and score, from our social media management tools ranking.
+- [SocialPilot Review](https://vettlo.com/tools/socialpilot-review/): SocialPilot's pricing, pros, cons and score, from our social media management tools ranking.
+- [Buffer Review](https://vettlo.com/tools/buffer-review/): Buffer's pricing, pros, cons and score, from our social media management tools ranking.
+- [Metricool Review](https://vettlo.com/tools/metricool-review/): Metricool's pricing, pros, cons and score, from our social media management tools ranking.
+- [Later Review](https://vettlo.com/tools/later-review/): Later's pricing, pros, cons and score, from our social media management tools ranking.
+- [Hootsuite Review](https://vettlo.com/tools/hootsuite-review/): Hootsuite's pricing, pros, cons and score, from our social media management tools ranking.
 - [Chargebee Review](https://vettlo.com/tools/chargebee-review/): Chargebee's pricing, pros, cons and score, from our subscription billing tools ranking.
 - [Stripe Billing Review](https://vettlo.com/tools/stripe-billing-review/): Stripe Billing's pricing, pros, cons and score, from our subscription billing tools ranking.
 - [Recurly Review](https://vettlo.com/tools/recurly-review/): Recurly's pricing, pros, cons and score, from our subscription billing tools ranking.

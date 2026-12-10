@@ -108,7 +108,7 @@ SEO = {
         ("Is there a free SEO tool?", "Semrush's free plan allows 10 reports a day and 1 demo project, Ahrefs Free gives site owners limited access to Site Explorer and Site Audit, and Screaming Frog's free version crawls up to 500 URLs per crawl."),
         ("Which SEO tools track AI search visibility?", "All five ranked tools do. Semrush includes AI visibility reports on its SEO plan and 50 tracked prompts a day from Starter, SE Ranking tracks 25 prompts a day across 5 AI engines on Core, Ahrefs tracks 5 prompts on Lite through Brand Radar, Serpstat includes 1,500 checks a month from Team, and Ubersuggest covers ChatGPT, Gemini and Google AI Overviews on every paid tier."),
     ],
-    "related": [("/tools/best-marketing-automation-software/", "Best marketing automation software"), ("/tools/best-email-marketing-software/", "Best email marketing software"), ("/tools/best-product-analytics-tools/", "Best product analytics tools"), ("/marketing-software/", "All marketing software")],
+    "related": [("/tools/best-marketing-automation-software/", "Best marketing automation software"), ("/tools/best-email-marketing-software/", "Best email marketing software"), ("/tools/best-product-analytics-tools/", "Best product analytics tools"), ("/tools/best-social-media-management-tools/", "Best social media management tools"), ("/marketing-software/", "All marketing software")],
 }
 
 SEO["others"] = [("Mangools", "Keyword research, rank tracking, SERP, backlink and site profile tools (KWFinder, SERPChecker, SERPWatcher, LinkMiner, SiteProfiler) in every plan, with a free plan.")]
