@@ -311,6 +311,27 @@
    "slug": "semrush-vs-ahrefs",
    "category": "best-seo-tools",
    "status": "todo"
+  },
+  {
+   "type": "category",
+   "slug": "best-bot-management-software",
+   "department": "IT & security",
+   "note": "Bot detection and bot management (incl. AI agent traffic): Cloudflare Bot Management, DataDome, HUMAN Security, Fingerprint, Arkose Labs, Kasada; head terms 'bot management software' and 'bot detection software'. Switchfrog asked to be reviewed; score it on the same criteria like any other tool.",
+   "status": "todo"
+  },
+  {
+   "type": "category",
+   "slug": "best-on-call-management-software",
+   "department": "IT & security",
+   "note": "On-call scheduling, rotations and escalation (not incident response or postmortems, which the incident management page owns): e.g. PagerDuty, Grafana IRM, ilert, Squadcast, Zenduty, Spike.sh, OnPage. Head terms 'on call management software' and 'on call scheduling software'. Write fresh analysis; don't reuse incident management cards.",
+   "status": "todo"
+  },
+  {
+   "type": "category",
+   "slug": "best-it-alerting-software",
+   "department": "IT & security",
+   "note": "IT alerting and critical-event notification: routing alerts from monitoring to people, noise reduction and mass notification (e.g. Everbridge, xMatters, AlertOps, OnPage, BigPanda, PagerDuty). Head term 'it alerting software'. Keep a distinct intent from on-call management and incident management; skip with a reason if the tool set overlaps too much.",
+   "status": "todo"
   }
  ],
  "guides": [
