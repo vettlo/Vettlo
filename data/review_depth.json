@@ -2940,5 +2940,259 @@
       "The annual toggle shows 16% off. Discounts are offered to qualifying non-profits and B Corps, and a startup plan is available.",
       "The team-size costs above are our sums of the listed per-user prices."
     ]
+  },
+  "LastPass": {
+    "checked": "2026-12-11",
+    "source": [
+      "Password Manager Plans for Small Businesses, Compared by Tier (LastPass, updated Dec 7, 2026)",
+      "https://perspectives.lastpass.com/password-manager-plans-for-small-businesses-compared-by-tier"
+    ],
+    "plans": [
+      [
+        "Teams",
+        "$4.25/user/mo, billed annually; up to 50 users",
+        "Admin console, shared folders, 25 security policies, dark web monitoring, basic reporting, admin-enforced MFA for vault access and 1 GB of file storage for secure notes"
+      ],
+      [
+        "Business",
+        "$7/user/mo, billed annually; unlimited users",
+        "Everything in Teams plus groups, customizable user management, directory integrations, federated login, SIEM integrations, 100+ security policies, advanced reporting, SSO for up to 3 apps with an employee SSO portal, and LastPass Families for employees"
+      ],
+      [
+        "Business Max",
+        "$11/user/mo, billed annually; unlimited users",
+        "Everything in Business plus unlimited SSO apps, MFA for SSO and cloud apps, workstation MFA, contextual authentication policies, LastPass Universal Proxy, and AI, SaaS and Web Monitoring & Protect"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Shared folders and admin console",
+        "Teams"
+      ],
+      [
+        "Dark web monitoring",
+        "Teams"
+      ],
+      [
+        "Groups and customizable user management",
+        "Business"
+      ],
+      [
+        "Directory integrations and federated login",
+        "Business"
+      ],
+      [
+        "SIEM integrations",
+        "Business"
+      ],
+      [
+        "100+ security policies",
+        "Business"
+      ],
+      [
+        "LastPass Families for employees",
+        "Business"
+      ],
+      [
+        "SSO for cloud apps (up to 3)",
+        "Business"
+      ],
+      [
+        "Unlimited SSO apps",
+        "Business Max"
+      ],
+      [
+        "Workstation MFA and contextual authentication policies",
+        "Business Max"
+      ],
+      [
+        "AI, SaaS and Web Monitoring & Protect",
+        "Business Max"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Teams",
+        "Business",
+        "Business Max"
+      ],
+      "rows": [
+        [
+          "Users",
+          "Up to 50",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Security policies",
+          "25",
+          "100+",
+          "100+"
+        ],
+        [
+          "SSO apps",
+          "None",
+          "3",
+          "Unlimited"
+        ],
+        [
+          "Reporting",
+          "Basic",
+          "Advanced",
+          "Advanced"
+        ],
+        [
+          "Family accounts for employees",
+          "None",
+          "Personal account + 5 licenses to share",
+          "Personal account + 5 licenses to share"
+        ],
+        [
+          "Secure-note file storage",
+          "1 GB",
+          "1 GB",
+          "1 GB"
+        ],
+        [
+          "Annual cost for 10 users",
+          "$510",
+          "$840",
+          "$1,320"
+        ],
+        [
+          "Annual cost for 50 users",
+          "$2,550",
+          "$4,200",
+          "$6,600"
+        ]
+      ]
+    },
+    "notes": [
+      "LastPass's business pricing page loads its prices with JavaScript and showed no figures in its page text on Dec 11, 2026; the prices above are from LastPass's own plan comparison, which says they are accurate as of November 2026. LastPass's older Teams vs Business page still cites $4 a user for Teams.",
+      "Each business plan has a 14-day free trial with no credit card required; personal plans get 30 days. If a trial ends without a purchase, the account can stay on the Free plan with its data.",
+      "All business plans are billed annually; applicable taxes are added at checkout.",
+      "Customer success management on Business and Business Max is account-based; personal support is listed on every plan.",
+      "Web Monitoring & Protect on Business Max sorts sites into 25 categories for blocking rules.",
+      "The team-size costs above are our sums of the listed per-user prices."
+    ]
+  },
+  "Dashlane": {
+    "checked": "2026-12-11",
+    "source": [
+      "Compare Dashlane professional plans (Dashlane Help Center, updated Dec 9, 2026)",
+      "https://support.dashlane.com/hc/en-us/articles/209420945-Compare-Dashlane-professional-plans"
+    ],
+    "plans": [
+      [
+        "Omnix Password Management",
+        "$8/user/mo, billed annually",
+        "Secure vault with AI-powered autofill, password generator, Password Health score, unlimited collections and secure sharing, admin vault policies, SSO and SCIM, Dark Web Monitoring, vault phishing alerts, VPN for Wi-Fi protection, Friends & Family dashboard and 1 GB of encrypted document storage"
+      ],
+      [
+        "Omnix Credential Protection",
+        "$4/user/mo, billed annually; sold through sales",
+        "Credential risk detection without a vault: Credential Risk Detection and alerts, AI Phishing Alerts with custom phishing rules, Omnix AI Advisor and a risk insights dashboard"
+      ],
+      [
+        "Omnix Enterprise",
+        "Custom pricing, for 50 employees or more",
+        "Password Management and Credential Protection in one package; admins choose the number of vault seats and the employees covered by Credential Protection, with dedicated account management"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Secure vault, password generator and Password Health score",
+        "Omnix Password Management"
+      ],
+      [
+        "Unlimited collections and secure sharing",
+        "Omnix Password Management"
+      ],
+      [
+        "SSO and SCIM provisioning",
+        "Omnix Password Management"
+      ],
+      [
+        "Dark Web Monitoring",
+        "Omnix Password Management"
+      ],
+      [
+        "VPN for Wi-Fi protection",
+        "Omnix Password Management"
+      ],
+      [
+        "Friends & Family dashboard",
+        "Omnix Password Management"
+      ],
+      [
+        "Credential Risk Detection",
+        "Omnix Credential Protection"
+      ],
+      [
+        "AI Phishing Alerts",
+        "Omnix Credential Protection"
+      ],
+      [
+        "Omnix AI Advisor",
+        "Omnix Credential Protection"
+      ],
+      [
+        "Vault and credential risk protection together",
+        "Omnix Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Omnix Password Management",
+        "Omnix Credential Protection",
+        "Omnix Enterprise"
+      ],
+      "rows": [
+        [
+          "Collections",
+          "Unlimited",
+          "None (no vault)",
+          "Unlimited"
+        ],
+        [
+          "Devices",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Encrypted document storage",
+          "1 GB",
+          "None",
+          "1 GB"
+        ],
+        [
+          "Company size",
+          "No minimum stated",
+          "No minimum stated",
+          "50 employees or more"
+        ],
+        [
+          "Annual cost for 10 users",
+          "$960",
+          "$480",
+          "Custom"
+        ],
+        [
+          "Annual cost for 50 users",
+          "$4,800",
+          "$2,400",
+          "Custom"
+        ]
+      ]
+    },
+    "notes": [
+      "The $8 and $4 prices are from Dashlane's FAQ about professional plan changes (updated Nov 20, 2026); Dashlane's pricing page shows the per user, per month billed annually basis but no figure in its page text.",
+      "Dashlane Business was renamed Omnix Password Management and Dashlane Omnix became Omnix Enterprise; Dashlane says these are name changes only, with features and pricing unchanged.",
+      "Password Management has a 14-day free trial; the VPN isn't available during the trial.",
+      "The older Starter, Team and Standard plans are no longer sold; Starter and Standard were capped at 10 seats.",
+      "Every plan includes email support 7 days a week and live chat; phone support, onboarding and a Customer Success Manager are for qualifying accounts.",
+      "The team-size costs above are our sums of the listed per-user prices."
+    ]
   }
 }

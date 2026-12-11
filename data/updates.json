@@ -190,14 +190,14 @@
     "note": "Re-verified Mailchimp's and Brevo's plan prices, free plans, seats, send limits and trials on vendor pages: no price changes (Mailchimp still $13 and $20 for 12 months on Essentials and Standard; Brevo $9 Starter and $18 Standard). Refreshed G2 review counts (Mailchimp 13,004, Brevo 2,783; ratings unchanged)."
   },
   "/tools/best-password-managers-for-business/": {
-    "updated": "2026-11-10",
+    "updated": "2026-12-11",
     "checked": "2026-11-10",
-    "note": "Re-verified prices, plans and trials for all 6 password managers on vendor pages: Keeper Business now from $4 a user (was $3.75) and Enterprise from $6, per Keeper's July 2026 plan guide; other prices unchanged (LastPass Business/Business Max and Dashlane prices not shown on their pricing pages, so unchanged). Refreshed G2 review counts (ratings unchanged)."
+    "note": "LastPass Teams is now $4.25 a user a month billed annually (was $4), per LastPass's own plan comparison, so 10 users cost $510 a year; other prices unchanged since the Nov 10 check."
   },
   "/tools/best-lastpass-alternatives/": {
-    "updated": "2026-11-10",
+    "updated": "2026-12-11",
     "checked": "2026-11-10",
-    "note": "Re-verified prices, plans and trials for all 6 password managers on vendor pages: Keeper Business now from $4 a user (was $3.75) and Enterprise from $6, per Keeper's July 2026 plan guide; other prices unchanged (LastPass Business/Business Max and Dashlane prices not shown on their pricing pages, so unchanged). Refreshed G2 review counts (ratings unchanged)."
+    "note": "LastPass Teams is now $4.25 a user a month billed annually (was $4), per LastPass's own plan comparison, so 10 users cost $510 a year; other prices unchanged since the Nov 10 check."
   },
   "/compare/1password-vs-bitwarden/": {
     "updated": "2026-11-10",
@@ -458,5 +458,30 @@
     "updated": "2026-12-10",
     "checked": "2026-12-10",
     "note": "First published: seven social media management tools compared, with prices and plan limits taken from each vendor's pricing page and G2 ratings checked on Dec 10, 2026."
+  },
+  "/tools/best-applicant-tracking-systems/": {
+    "updated": "2026-12-11",
+    "checked": "2026-12-11",
+    "note": "Re-checked all seven ATS pricing pages and G2 ratings: prices unchanged, Workable now also lists a $719 Enterprise plan, Teamtailor lists 550+ integrations, and G2 review counts were refreshed (ratings unchanged)."
+  },
+  "/tools/best-greenhouse-alternatives/": {
+    "updated": "2026-12-11",
+    "checked": "2026-12-11",
+    "note": "Re-checked Greenhouse and all five alternatives on their pricing pages and G2: prices unchanged, Teamtailor now lists 550+ integrations, and G2 review counts were refreshed."
+  },
+  "/compare/workable-vs-breezy-hr/": {
+    "updated": "2026-12-11",
+    "checked": "2026-12-11",
+    "note": "Re-checked Workable and Breezy HR pricing pages: plan prices unchanged; Breezy HR's Onboard add-on is now listed from $42 a month (was $49)."
+  },
+  "/tools/lastpass-review/": {
+    "updated": "2026-12-11",
+    "checked": "2026-12-11",
+    "note": "Added LastPass's three business plans with prices, user limits, policy counts, SSO app limits, team-size costs and trial terms from LastPass's own plan pages; Teams is now $4.25 a user (was $4)."
+  },
+  "/tools/dashlane-review/": {
+    "updated": "2026-12-11",
+    "checked": "2026-12-11",
+    "note": "Added Dashlane's three Omnix plans with prices, what each includes, storage and device limits, team-size costs and trial terms from Dashlane's own help center and pricing pages."
   }
 }
