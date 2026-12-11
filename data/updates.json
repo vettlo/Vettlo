@@ -285,9 +285,9 @@
     "note": "Re-verified Linear's Free, Basic and Business prices and limits on linear.app/pricing (unchanged) and refreshed G2 review counts; Jira's pricing page now shows prices only via a calculator, so its list prices are as last verified Nov 2."
   },
   "/tools/best-time-tracking-software/": {
-    "updated": "2026-11-18",
+    "updated": "2026-12-11",
     "checked": "2026-11-18",
-    "note": "Re-verified prices, free plans, trials and plan features for all 7 time trackers on vendor pages (no price changes; TimeCamp's pricing page no longer states its trial length and Hubstaff's pricing guide and help center disagree on whether a 1-seat free plan exists, so both stay as last verified) and refreshed G2 review counts (ratings unchanged; Toggl 1,684 to 1,685, Hubstaff 2,338 to 2,344, Harvest 845 to 846, TimeCamp 392 to 394)."
+    "note": "Dec 11: Rechecked TimeCamp's pricing page and updated its section: auto tracking is on every plan including Free, and the AI Time Tracker now costs about $2 to $3 per user a month after $5 of free credit; scores unchanged. Nov 18: Re-verified prices, free plans, trials and plan features for all 7 time trackers on vendor pages (no price changes; TimeCamp's pricing page no longer states its trial length and Hubstaff's pricing guide and help center disagree on whether a 1-seat free plan exists, so both stay as last verified) and refreshed G2 review counts (ratings unchanged; Toggl 1,684 to 1,685, Hubstaff 2,338 to 2,344, Harvest 845 to 846, TimeCamp 392 to 394)."
   },
   "/tools/best-toggl-alternatives/": {
     "updated": "2026-11-18",
