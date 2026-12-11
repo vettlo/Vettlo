@@ -1,4 +1,9 @@
 {
+  "/tools/airscale-review/": {
+    "updated": "2026-12-11",
+    "checked": "2026-12-11",
+    "note": "Added Airscale's new native Salesforce and Pipedrive integrations (checked on Airscale's integration pages) and raised its integrations score from 4 to 4.5."
+  },
   "/tools/best-incident-management-software/": {
     "updated": "2026-12-09",
     "checked": "2026-11-19",
@@ -55,9 +60,9 @@
     "note": "Re-verified HubSpot Sales Hub (Starter $7/$20, Professional $90 + $1,500 onboarding, Enterprise $150 + $3,500) and Pipedrive (Lite $14 to Ultimate $79, 14-day trial) on vendor pricing pages: no changes. G2 counts refreshed (HubSpot 14,414, Pipedrive 5,133)."
   },
   "/tools/best-b2b-data-providers/": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-11",
     "checked": "2026-12-09",
-    "note": "Added Listar and Airscale after checking their pricing and product pages, so the list now covers eight providers. Re-verified the other six on vendor pages: no price changes (Apollo.io's $49 Basic price is still confirmed only by Apollo's own pricing explainer, and ZoomInfo and Cognism still sell by quote). ZoomInfo's G2 rating moved from 4.5 to 4.4 (9,320 reviews); other G2 counts refreshed with ratings unchanged."
+    "note": "Dec 11: Airscale now integrates natively with Salesforce and Pipedrive, so its integrations score rose from 4 to 4.5. Dec 9: Added Listar and Airscale after checking their pricing and product pages, so the list now covers eight providers. Re-verified the other six on vendor pages: no price changes (Apollo.io's $49 Basic price is still confirmed only by Apollo's own pricing explainer, and ZoomInfo and Cognism still sell by quote). ZoomInfo's G2 rating moved from 4.5 to 4.4 (9,320 reviews); other G2 counts refreshed with ratings unchanged."
   },
   "/tools/best-zoominfo-alternatives/": {
     "updated": "2026-12-09",

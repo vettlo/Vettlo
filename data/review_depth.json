@@ -2622,6 +2622,8 @@
     "notes": [
       "Credits are charged only when a valid result is found, and they roll over and never expire.",
       "Other lookups: personal email 7 credits, reverse email 2, reverse phone 10, DNC check 0.01.",
+      "Native integrations: Salesforce (import lists, look up existing contacts and companies, create or update Contacts or Leads), Pipedrive (import lists, look up people and organizations, create or update Persons) and HubSpot (plus an Airscale app inside HubSpot). Imports, lookups and exports with these CRMs are free and use no credits.",
+      "It also exports natively to Attio and Close, and to Smartlead, lemlist, Instantly, HeyReach and Salesforge; the full list is on airscale.io/export-integrations.",
       "Airscale doesn't hold its own database; it queries third-party providers such as Icypeas, LeadMagic and Prospeo, and verifies mobiles with Clearout and emails with BounceBan.",
       "Its site says it is GDPR (RGPD) compliant; it doesn't publish further compliance documentation."
     ]
