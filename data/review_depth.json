@@ -3196,5 +3196,290 @@
       "Every plan includes email support 7 days a week and live chat; phone support, onboarding and a Customer Success Manager are for qualifying accounts.",
       "The team-size costs above are our sums of the listed per-user prices."
     ]
+  },
+  "Harvest": {
+    "checked": "2026-12-12",
+    "source": [
+      "Harvest pricing",
+      "https://www.getharvest.com/pricing"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0, forever",
+        "1 seat and 2 projects; time tracking, invoicing, expense tracking, and the Mac and iOS apps"
+      ],
+      [
+        "Teams",
+        "$9/seat/mo billed annually ($108 a seat a year), or $11/seat/mo billed monthly",
+        "Unlimited seats; adds team reporting, team capacity tracking, accounting and payment integrations (Stripe, QuickBooks Online, Xero, Deel and others), billable and cost rates for teams, project and people CSV import, and scheduled phone support"
+      ],
+      [
+        "Enterprise",
+        "$14/seat/mo billed annually ($168 a seat a year), or $17.50/seat/mo billed monthly",
+        "Unlimited seats; adds unlimited custom reports, profitability reporting, timesheet approvals, an activity log, SAML-based SSO, required notes on time entries and custom CSV exports"
+      ],
+      [
+        "Enterprise Plus",
+        "Custom pricing (contact sales)",
+        "Adds custom integrations, product customization, a dedicated Customer Success Manager, custom onboarding and training, assisted data migration, white labelling and early access to product development"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Invoicing from tracked time",
+        "Free"
+      ],
+      [
+        "Expense tracking",
+        "Free"
+      ],
+      [
+        "Billable and cost rates for teams",
+        "Teams"
+      ],
+      [
+        "Team capacity tracking",
+        "Teams"
+      ],
+      [
+        "QuickBooks Online, Xero and Stripe integrations",
+        "Teams"
+      ],
+      [
+        "Scheduled phone support",
+        "Teams"
+      ],
+      [
+        "Profitability reporting",
+        "Enterprise"
+      ],
+      [
+        "Timesheet approvals",
+        "Enterprise"
+      ],
+      [
+        "SAML-based SSO",
+        "Enterprise"
+      ],
+      [
+        "Activity log and required time-entry notes",
+        "Enterprise"
+      ],
+      [
+        "White labelling and a dedicated Customer Success Manager",
+        "Enterprise Plus"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Teams",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Seats",
+          "1",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Active projects",
+          "2",
+          "No cap stated",
+          "No cap stated"
+        ],
+        [
+          "Custom reports",
+          "Up to 4",
+          "Up to 4",
+          "Unlimited"
+        ],
+        [
+          "Price per seat a month, billed monthly",
+          "$0",
+          "$11",
+          "$17.50"
+        ],
+        [
+          "Annual cost for 5 seats (billed annually)",
+          "Not available",
+          "$540",
+          "$840"
+        ],
+        [
+          "Annual cost for 10 seats (billed annually)",
+          "Not available",
+          "$1,080",
+          "$1,680"
+        ],
+        [
+          "Annual cost for 25 seats (billed annually)",
+          "Not available",
+          "$2,700",
+          "$4,200"
+        ],
+        [
+          "Annual cost for 10 seats (billed monthly)",
+          "Not available",
+          "$1,320",
+          "$2,100"
+        ]
+      ]
+    },
+    "notes": [
+      "30-day free trial on paid plans with no credit card; trials include Enterprise features such as profitability reporting and timesheet approvals, but not SAML SSO. If you don't upgrade, the account is deactivated and its data is kept.",
+      "Teams and Enterprise can be billed as Flex (usage-based) or Unlimited (a fixed usage fee). On Flex, active projects, clients, tasks and invoicing above the plan's allowance are charged, counting only items with time tracked in the period; for new accounts these charges begin at the second paid renewal. Harvest's pages don't publish the allowance numbers or unit prices.",
+      "Seats can be added at any time with a prorated charge, but can't be removed mid-cycle; you set a lower seat count for renewal instead.",
+      "Annual prepaid plans with 10 or more seats can be paid by invoice, ACH or bank transfer; otherwise payment is by credit card.",
+      "Teams of 50 or more can book a consultation with sales.",
+      "The team-size costs above are our sums of the listed per-seat prices, before any Flex usage charges."
+    ]
+  },
+  "Dropbox Sign": {
+    "checked": "2026-12-12",
+    "source": [
+      "Dropbox Sign plans and pricing",
+      "https://sign.dropbox.com/products/dropbox-sign/pricing"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0",
+        "3 signature requests a month; no templates and no team features"
+      ],
+      [
+        "Essentials",
+        "$10.05/mo billed yearly ($120.60 a year), or $15/mo billed monthly",
+        "1 user; unlimited signature requests and up to 5 templates or template links"
+      ],
+      [
+        "Standard",
+        "$17.50/user/mo billed yearly (from $420 a year for 2 users), or $25/user/mo billed monthly",
+        "2 or more users (5+ users contact sales); 15 templates, team accounts, branding, in-person signing, bulk send and two-factor authentication"
+      ],
+      [
+        "Premium",
+        "Custom quote (contact sales)",
+        "5 or more users; unlimited templates and SAML single sign-on, priced by quote"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Unlimited signature requests",
+        "Essentials"
+      ],
+      [
+        "Templates and template links (5)",
+        "Essentials"
+      ],
+      [
+        "Team accounts and team transaction overview",
+        "Standard"
+      ],
+      [
+        "Branding (logo, tagline, email From name, signer redirect URL)",
+        "Standard"
+      ],
+      [
+        "In-person signing",
+        "Standard"
+      ],
+      [
+        "Bulk send, up to 250 signers per send",
+        "Standard"
+      ],
+      [
+        "SMS delivery and SMS authentication (paid add-on)",
+        "Standard"
+      ],
+      [
+        "Unlimited templates",
+        "Premium"
+      ],
+      [
+        "SAML single sign-on",
+        "Premium"
+      ],
+      [
+        "Salesforce integration",
+        "Enterprise plan or add-on, through sales"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Essentials",
+        "Standard",
+        "Premium"
+      ],
+      "rows": [
+        [
+          "Users",
+          "Not stated",
+          "1",
+          "2 or more (5+ via sales)",
+          "5 or more"
+        ],
+        [
+          "Signature requests",
+          "3 a month",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Templates",
+          "None",
+          "5",
+          "15",
+          "Unlimited"
+        ],
+        [
+          "Bulk send",
+          "No",
+          "No",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "SAML SSO",
+          "No",
+          "No",
+          "No",
+          "Yes"
+        ],
+        [
+          "Yearly cost, 1 user (billed yearly)",
+          "$0",
+          "$120.60",
+          "Needs 2 users",
+          "Quote"
+        ],
+        [
+          "Yearly cost, 2 users (billed yearly)",
+          "Not available",
+          "Not available",
+          "$420",
+          "Quote"
+        ],
+        [
+          "Yearly cost, 4 users (billed yearly)",
+          "Not available",
+          "Not available",
+          "$840",
+          "Quote"
+        ]
+      ]
+    },
+    "notes": [
+      "A sender is anyone who uploads, signs and sends documents; recipients who only sign don't need an account and don't pay.",
+      "30-day trials give access to paid-plan features, with no charge if you end the trial within 30 days. Subscriptions renew automatically.",
+      "The pricing page text pairs $15 a month with $180 billed yearly and $10.05 a month with $120.60 billed yearly for Essentials ($25 and $600, $17.50 and $420 for 2 Standard users) without labelling the toggle state; we list the lower figures as yearly billing.",
+      "SMS tools add-on (Standard and Premium, through sales): SMS delivery and SMS signer authentication, from $60 for 200 SMS signature requests or $300 for 1,000 a year; the UK isn't supported for SMS.",
+      "On Dec 12, 2026 the page offered 15% off the first 3 months of an eligible monthly plan or 30% off the first year of an eligible annual plan.",
+      "Plan limits for templates, bulk send, in-person signing, branding and SSO are from Dropbox's help center; the team-size costs above are our sums of the listed prices."
+    ]
   }
 }

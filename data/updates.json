@@ -488,5 +488,30 @@
     "updated": "2026-12-11",
     "checked": "2026-12-11",
     "note": "Added Dashlane's three Omnix plans with prices, what each includes, storage and device limits, team-size costs and trial terms from Dashlane's own help center and pricing pages."
+  },
+  "/tools/best-ci-cd-tools/": {
+    "updated": "2026-12-12",
+    "checked": "2026-12-12",
+    "note": "Re-verified all 7 CI/CD tools on vendor pricing pages and G2 (Dec 12): prices, included minutes and free tiers unchanged; CircleCI now lists single sign-on on its $15 Performance plan (we previously listed it on Scale only). G2 counts refreshed, ratings unchanged."
+  },
+  "/tools/best-jenkins-alternatives/": {
+    "updated": "2026-12-12",
+    "checked": "2026-12-12",
+    "note": "Re-verified all 7 CI/CD tools on vendor pricing pages and G2 (Dec 12): prices, included minutes and free tiers unchanged; CircleCI now lists single sign-on on its $15 Performance plan (we previously listed it on Scale only). G2 counts refreshed, ratings unchanged."
+  },
+  "/compare/github-actions-vs-gitlab/": {
+    "updated": "2026-12-12",
+    "checked": "2026-12-12",
+    "note": "Re-verified GitHub (Team $4, Enterprise $21; 2,000/3,000/50,000 minutes; $0.006 a Linux minute) and GitLab (Premium $29 billed annually; 400/10,000/50,000 minutes; $10 per 1,000 extra) on vendor pages: no price changes. G2 counts refreshed (GitHub 2,456, GitLab 905)."
+  },
+  "/tools/harvest-review/": {
+    "updated": "2026-12-12",
+    "checked": "2026-12-12",
+    "note": "Added Harvest's four plans with prices, what each adds, seat, project and custom-report limits, team-size costs, Flex usage billing and trial terms from Harvest's own pricing and help pages."
+  },
+  "/tools/dropbox-sign-review/": {
+    "updated": "2026-12-12",
+    "checked": "2026-12-12",
+    "note": "Added Dropbox Sign's four plans with prices, request and template limits, the first plan for bulk send, branding, in-person signing and SSO, team-size costs and SMS add-on prices from Dropbox's own pricing and help pages."
   }
 }
