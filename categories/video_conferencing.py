@@ -12,7 +12,7 @@ VC = {
     ],
     "criteria": [("Meeting features", 25), ("Scale & limits", 15), ("Recording & AI", 15),
                  ("Admin, security & integrations", 15), ("Ease of use", 15), ("Price & value", 15)],
-    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page, billed annually where shown, first checked Nov 1, 2026 and re-verified Nov 13, 2026. On Nov 1, Zoom's Pro product page showed $15.99 billed monthly; we use the pricing page's $16.99. On Nov 13, Google's pricing page also showed an introductory offer for new customers (Business Starter $4.90 per user for the first 3 months); we list the standard price. Zoho Meeting's per-tier prices didn't render on Nov 13, so its $1 starting price is as of Nov 1. Webex's US pricing page listed only its free plan and Enterprise (priced by quote). Zoho Meeting's price rises with the participant tier. Whereby's page does not say whether its prices are monthly or annual billing. G2 lists Google Meet under Google Workspace.",
+    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page, billed annually where shown, first checked Nov 1, 2026 and re-verified Nov 13, 2026. On Nov 1, Zoom's Pro product page showed $15.99 billed monthly; we use the pricing page's $16.99. On Nov 13, Google's pricing page also showed an introductory offer for new customers (Business Starter $4.90 per user for the first 3 months); we list the standard price. Zoho Meeting's per-tier prices didn't render on Nov 13, so its $1 starting price is as of Nov 1. On Dec 13, 2026, Webex's US pricing page listed Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month); on Nov 13 it had listed only its free plan and Enterprise (priced by quote). Zoho Meeting's price rises with the participant tier. Whereby's page does not say whether its prices are monthly or annual billing. G2 lists Google Meet under Google Workspace.",
     "tools": {
         "zoom": {
             "name": "Zoom Workplace", "short": "Zoom", "url": "https://www.zoom.com/",
@@ -57,15 +57,15 @@ VC = {
         "webex": {
             "name": "Webex", "short": "Webex", "url": "https://www.webex.com/",
             "bf": "Best for large enterprises with strict security needs",
-            "price": "Free", "price_note": "Free plan; Enterprise by quote (Meet and Suite prices not shown on the page we checked)", "trial": "Free plan (40-minute meetings, 100 attendees)", "trial_short": "Free plan",
+            "price": "$12/license/mo", "price_note": "Meet, $144 per license a year; Suite (Meet + Call) $270 a year; Enterprise by quote", "trial": "Free plan (40-minute meetings, 100 attendees)", "trial_short": "Free plan",
             "g2": ("4.2", "18,935", "https://www.g2.com/products/cisco-webex-suite/reviews"),
             "scores": [4.5, 4.5, 4.5, 5, 3.5, 3],
-            "what": "Webex is Cisco's meetings, calling and messaging platform. The free plan allows unlimited meetings of up to 40 minutes for 100 attendees with local recording; Enterprise, priced by quote, raises meetings to 1,000 attendees and adds unlimited cloud recording and the AI Assistant. Webex also sells Meet and Suite plans.",
+            "what": "Webex is Cisco's meetings, calling and messaging platform. The free plan allows unlimited meetings of up to 40 minutes for 100 attendees with local recording; Meet ($144 per license a year) allows 24-hour meetings for 200 attendees with 10 GB of cloud recording and the AI Assistant, Suite ($270) adds calling, and Enterprise, priced by quote, raises meetings to 1,000 attendees with unlimited cloud recording.",
             "who": "Large organizations, often already on Cisco hardware or calling, that need big meetings and tight security controls.",
             "why": "Its Enterprise plan covers 1,000-attendee meetings with unlimited cloud recording and AI, and Webex positions its security around a Zero Trust architecture.",
-            "pros": ["Up to 1,000 attendees and unlimited cloud recording on Enterprise", "AI Assistant on Enterprise", "Free plan needs no credit card"],
-            "cons": ["Free meetings end at 40 minutes, with local recording only", "Its US pricing page showed no self-serve paid prices on the day we checked", "Heavier admin setup than browser-first tools"],
-            "skip": "You're a small team that wants to buy online at a published price.",
+            "pros": ["Up to 1,000 attendees and unlimited cloud recording on Enterprise", "AI Assistant from Meet at $144 per license a year", "Free plan needs no credit card"],
+            "cons": ["Free meetings end at 40 minutes, with local recording only", "Meet and Suite cap meetings at 200 attendees; 1,000 needs Enterprise, priced by quote", "Heavier admin setup than browser-first tools"],
+            "skip": "You're a small team that already gets meetings with Microsoft 365 or Google Workspace.",
         },
         "zohomeeting": {
             "name": "Zoho Meeting", "short": "Zoho Meeting", "url": "https://www.zoho.com/meeting/",

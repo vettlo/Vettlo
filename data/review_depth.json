@@ -3481,5 +3481,292 @@
       "On Dec 12, 2026 the page offered 15% off the first 3 months of an eligible monthly plan or 30% off the first year of an eligible annual plan.",
       "Plan limits for templates, bulk send, in-person signing, branding and SSO are from Dropbox's help center; the team-size costs above are our sums of the listed prices."
     ]
+  },
+  "Zoom Workplace": {
+    "checked": "2026-12-13",
+    "source": [
+      "Zoom Workplace pricing",
+      "https://zoom.us/pricing"
+    ],
+    "plans": [
+      [
+        "Basic",
+        "$0",
+        "Meetings up to 40 minutes with 100 participants, local recording only, Team Chat, 3 editable whiteboards, 5 two-minute clips, 3 AI meeting summaries and 20 AI queries a month"
+      ],
+      [
+        "Pro",
+        "$14.16/user/mo billed annually, or $16.99/user/mo billed monthly",
+        "For 1 to 99 users: 30-hour meetings with 100 participants, 10 GB of cloud recording and storage per license, unlimited AI meeting summaries and clips, Zoom Mail and Calendar, unlimited Canvas attachments"
+      ],
+      [
+        "Business",
+        "$18.33/user/mo billed annually, or $21.99/user/mo billed monthly",
+        "Everything in Pro plus 300-participant meetings, unlimited whiteboards, booking pages, SAML 2.0 single sign-on, managed domains, device management, information barriers, archiving and DLP APIs"
+      ],
+      [
+        "Enterprise",
+        "Contact sales",
+        "Meetings for 500+ participants (1,000 in the plan summary), 500 webinar attendees, a full PBX phone system, Zoom Rooms, workspace reservation, visitor management, translated captions, customer-managed keys and unlimited cloud recording"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Team Chat with message and file history",
+        "Basic"
+      ],
+      [
+        "30-hour meetings",
+        "Pro"
+      ],
+      [
+        "Cloud recording (10 GB per license)",
+        "Pro"
+      ],
+      [
+        "Unlimited AI meeting summaries and AI note-taking",
+        "Pro"
+      ],
+      [
+        "Zoom Mail and Zoom Calendar",
+        "Pro"
+      ],
+      [
+        "300-participant meetings",
+        "Business"
+      ],
+      [
+        "Unlimited whiteboards and booking pages",
+        "Business"
+      ],
+      [
+        "SAML single sign-on and managed domains",
+        "Business"
+      ],
+      [
+        "Webinars for 500 attendees and a full PBX phone system",
+        "Enterprise"
+      ],
+      [
+        "Unlimited cloud recording and customer-managed keys",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Basic",
+        "Pro",
+        "Business"
+      ],
+      "rows": [
+        [
+          "Meeting length",
+          "40 minutes",
+          "30 hours",
+          "30 hours"
+        ],
+        [
+          "Meeting participants",
+          "100",
+          "100",
+          "300"
+        ],
+        [
+          "Cloud recording",
+          "None (local only)",
+          "10 GB per license",
+          "10 GB per license"
+        ],
+        [
+          "AI meeting summaries",
+          "3 a month",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Editable whiteboards",
+          "3",
+          "3",
+          "Unlimited"
+        ],
+        [
+          "Users",
+          "Not stated",
+          "1 to 99",
+          "Not stated"
+        ],
+        [
+          "Yearly cost, 10 users (billed annually)",
+          "$0",
+          "$1,699.20",
+          "$2,199.60"
+        ],
+        [
+          "Yearly cost, 25 users (billed annually)",
+          "$0",
+          "$4,248",
+          "$5,499"
+        ],
+        [
+          "Yearly cost, 10 users (billed monthly)",
+          "$0",
+          "$2,038.80",
+          "$2,638.80"
+        ]
+      ]
+    },
+    "notes": [
+      "Plans renew every month or year and you can cancel the auto-renewal at any time during the term; the pricing page offers quarterly billing in most cases and prepaid packages for 1, 2 or 3 years.",
+      "The pricing page and Pro product page mention no free trial for paid plans; Basic is free with no time limit on the account.",
+      "Large Meetings raises the participant cap to 1,000; Zoom Phone, Webinars, Events and Contact Center are sold as add-on licenses, and Zoom lists no add-on prices on these pages (contact sales).",
+      "Verified nonprofits get 50% off Pro, Business, Webinars and Large Meetings.",
+      "Live chat support on Pro applies to subscriptions above $10 a month.",
+      "Team-size costs above are our sums of the listed per-user prices, before taxes and add-ons."
+    ]
+  },
+  "Webex": {
+    "checked": "2026-12-13",
+    "source": [
+      "Webex plans and pricing",
+      "https://pricing.webex.com/us/en/hybrid-work/meetings/all-features/"
+    ],
+    "plans": [
+      [
+        "Webex Free",
+        "$0",
+        "Meetings up to 40 minutes with 100 attendees, local recording only, unlimited messaging and Webex-to-Webex calling, help center support; no credit card needed"
+      ],
+      [
+        "Webex Meet",
+        "$144/license/year (shown as $12/license/mo)",
+        "24-hour meetings with 200 attendees, 10 GB of cloud recording, AI Assistant, closed captions in 4 languages, English transcripts, Slido polling and Q&A, live streaming, simultaneous interpretation, toll dial-in; chat and phone support"
+      ],
+      [
+        "Webex Suite (Meet + Call)",
+        "$270/license/year (shown as $22.50/license/mo)",
+        "Everything in Meet plus a business phone line: calls to any number, auto attendant, call forwarding, visual voicemail, 6-way conference and unlimited domestic long distance"
+      ],
+      [
+        "Webex Enterprise",
+        "Contact sales",
+        "1,000 attendees, unlimited cloud recording, call queues and call recording, FedRAMP authorization, custom retention (with Propack) and dedicated support representatives"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Breakout rooms, whiteboarding, noise removal and end-to-end encrypted meetings",
+        "Webex Free"
+      ],
+      [
+        "HIPAA/BAA support and AES-256 encryption",
+        "Webex Free"
+      ],
+      [
+        "24-hour meetings and 200 attendees",
+        "Webex Meet"
+      ],
+      [
+        "Cloud recording (10 GB)",
+        "Webex Meet"
+      ],
+      [
+        "AI Assistant (summaries, rewrite, translation)",
+        "Webex Meet"
+      ],
+      [
+        "Slido polling and Q&A, live streaming to YouTube and Facebook",
+        "Webex Meet"
+      ],
+      [
+        "Calls to any phone number and auto attendant",
+        "Webex Suite (Meet + Call)"
+      ],
+      [
+        "1,000 attendees and unlimited cloud recording",
+        "Webex Enterprise"
+      ],
+      [
+        "Call queues, call recording and voicemail-to-email",
+        "Webex Enterprise"
+      ],
+      [
+        "FedRAMP authorization",
+        "Webex Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Meet",
+        "Suite",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Meeting length",
+          "40 minutes",
+          "24 hours",
+          "24 hours",
+          "24 hours"
+        ],
+        [
+          "Attendees",
+          "100",
+          "200",
+          "200",
+          "1,000"
+        ],
+        [
+          "Cloud recording",
+          "None (local only)",
+          "10 GB",
+          "10 GB",
+          "Unlimited"
+        ],
+        [
+          "AI Assistant",
+          "No",
+          "Yes",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Post-meeting transcript",
+          "No",
+          "English only",
+          "English only",
+          "English only"
+        ],
+        [
+          "Business phone calling",
+          "No",
+          "No",
+          "Yes",
+          "Yes"
+        ],
+        [
+          "Yearly cost, 10 licenses",
+          "$0",
+          "$1,440",
+          "$2,700",
+          "Quote"
+        ],
+        [
+          "Yearly cost, 25 licenses",
+          "$0",
+          "$3,600",
+          "$6,750",
+          "Quote"
+        ]
+      ]
+    },
+    "notes": [
+      "Licenses are per host; participants join free, and running overlapping meetings needs an extra host license.",
+      "The pricing page shows Meet and Suite as yearly per-license prices alongside a monthly figure; it doesn't state a separate monthly-billing price or a free trial for paid plans.",
+      "Closed captions on Meet and Suite cover English, French, German and Spanish; Enterprise has captions without that limit.",
+      "International long-distance calling on Suite and Enterprise is charged per minute.",
+      "On Nov 13, 2026 the same page listed only the free plan and Enterprise; Meet and Suite prices appeared by Dec 13, 2026.",
+      "Team-size costs above are our sums of the listed per-license yearly prices, before taxes."
+    ]
   }
 }

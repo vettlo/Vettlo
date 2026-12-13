@@ -20,9 +20,9 @@
     "note": "Re-verified Docusign and PandaDoc pricing pages (no price changes; PandaDoc lists SSO as optional on Business and Salesforce as a paid add-on) and refreshed PandaDoc's G2 review count."
   },
   "/compare/aircall-vs-justcall/": {
-    "updated": "2026-12-02",
-    "checked": "2026-12-02",
-    "note": "Re-verified Aircall and JustCall plan prices, license minimums, dialers, AI add-ons and trials (no price changes) and refreshed G2 review counts."
+    "updated": "2026-12-13",
+    "checked": "2026-12-13",
+    "note": "Re-verified Aircall (Essentials $30, Professional $50 per license billed annually, 3-license minimum, AI Assist Pro $49) and JustCall (Team $29, Pro $49, Pro Plus $89 per user billed annually, 2-license minimum) on their pricing pages: no price changes. Aircall's G2 count refreshed to 1,715 reviews (rating unchanged)."
   },
   "/tools/best-slack-alternatives/": {
     "updated": "2026-11-30",
@@ -80,14 +80,14 @@
     "note": "Re-verified prices, plans, add-ons and trials for all 5 tools on vendor pricing pages: no price changes, and Gong still sells by quote. Refreshed G2 review counts with ratings unchanged (Otter.ai 535 to 565 reviews, Fireflies.ai 756 to 757)."
   },
   "/tools/best-sales-dialers/": {
-    "updated": "2026-11-09",
-    "checked": "2026-11-09",
-    "note": "Re-verified plans, dialer availability, seat minimums and trials for all 6 dialers on vendor pages (no price changes; CloudTalk's pricing page couldn't be read; its help center lists the same Essential 29 and Expert 49 price points and Expert's 3-seat minimum, so CloudTalk is unchanged) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-12-13",
+    "checked": "2026-12-13",
+    "note": "Re-checked all 6 dialers on vendor pricing pages on Dec 13, 2026: no price changes, but CloudTalk now lists a €25 Starter plan and includes its smart dialer on Expert (€49). On G2, Kixie moved from 4.8 to 4.7 (871 reviews) and other review counts were refreshed; Kixie's plan details are unchanged because its pricing page couldn't be read."
   },
   "/tools/best-aircall-alternatives/": {
-    "updated": "2026-11-09",
-    "checked": "2026-11-09",
-    "note": "Re-verified plans, dialer availability, seat minimums and trials for all 6 dialers on vendor pages (no price changes; CloudTalk's pricing page couldn't be read; its help center lists the same Essential 29 and Expert 49 price points and Expert's 3-seat minimum, so CloudTalk is unchanged) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-12-13",
+    "checked": "2026-12-13",
+    "note": "Re-checked all 6 dialers on vendor pricing pages on Dec 13, 2026: no price changes, but CloudTalk now lists a €25 Starter plan and includes its smart dialer on Expert (€49). On G2, Kixie moved from 4.8 to 4.7 (871 reviews) and other review counts were refreshed; Kixie's plan details are unchanged because its pricing page couldn't be read."
   },
   "/tools/best-sales-engagement-software/": {
     "updated": "2026-11-09",
@@ -235,14 +235,14 @@
     "note": "Re-verified plans, send limits, seats, automation limits and free plans on MailerLite's and Mailchimp's pricing pages, and the 10,000-contact prices ($129 MailerLite Power, $200 Mailchimp Standard); no changes. G2 review counts refreshed."
   },
   "/tools/best-video-conferencing-software/": {
-    "updated": "2026-11-13",
+    "updated": "2026-12-13",
     "checked": "2026-11-13",
-    "note": "Re-verified Zoom, Microsoft Teams, Google Workspace, Webex and Whereby prices and limits on vendor pages (unchanged; Google now shows a new-customer intro offer, noted in the footnote; Zoho Meeting's prices didn't render, so its $1 starting price is unchanged and unconfirmed) and refreshed G2 review counts (ratings unchanged)."
+    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording."
   },
   "/tools/best-zoom-alternatives/": {
-    "updated": "2026-11-13",
+    "updated": "2026-12-13",
     "checked": "2026-11-13",
-    "note": "Re-verified prices and limits for Zoom and its alternatives on vendor pages (unchanged; Zoho Meeting's prices didn't render and stay as of Nov 1) and refreshed G2 review counts."
+    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording."
   },
   "/compare/hubspot-vs-activecampaign/": {
     "updated": "2026-11-13",
@@ -513,5 +513,15 @@
     "updated": "2026-12-12",
     "checked": "2026-12-12",
     "note": "Added Dropbox Sign's four plans with prices, request and template limits, the first plan for bulk send, branding, in-person signing and SSO, team-size costs and SMS add-on prices from Dropbox's own pricing and help pages."
+  },
+  "/tools/zoom-workplace-review/": {
+    "updated": "2026-12-13",
+    "checked": "2026-12-13",
+    "note": "Added Zoom Workplace's four plans with prices (monthly and annual), meeting, participant, recording and AI limits, the first plan for SSO, whiteboards and webinars, and team-size costs from Zoom's own pricing pages."
+  },
+  "/tools/webex-review/": {
+    "updated": "2026-12-13",
+    "checked": "2026-12-13",
+    "note": "Added Webex's four plans, including the newly listed Meet ($144 per license a year) and Suite ($270) prices, with meeting, attendee, recording, AI and calling limits and team-size costs from Webex's own pricing page."
   }
 }
