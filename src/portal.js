@@ -1285,38 +1285,9 @@ async function placeOnReview(env, response) {
   return new Response(html, { status: 200, headers });
 }
 
-// One-off orders placed from a chat session without admin-panel access (Dec 9, 2026). Runs once (guarded by the oneoffs
-// table) through adminCreateOrder, the same path as the admin "New order" form: live now, unpaid hold, no vendor email.
-const ONEOFF_ORDERS = { key: "orders-2026-12-09-b2b", page: "/tools/best-b2b-data-providers/", orders: [
-  { email: "romain@listar-app.com", company: "Listar", product_name: "Listar", product_website: "listar.fr", plan: "p3", period: "month", tool_id: "listar" },
-  { email: "mathis@airscale.io", company: "Airscale", product_name: "Airscale", product_website: "airscale.io", plan: "p4", period: "month", tool_id: "airscale" },
-] };
-async function runOneoffOrders(request, env) {
-  await env.DB.prepare("CREATE TABLE IF NOT EXISTS oneoffs (key TEXT PRIMARY KEY, result TEXT, created_at TEXT NOT NULL)").run();
-  const claim = await env.DB.prepare("INSERT OR IGNORE INTO oneoffs (key, created_at) VALUES (?, ?)").bind(ONEOFF_ORDERS.key, now()).run();
-  if (!claim.meta || !claim.meta.changes) return;
-  const results = [];
-  for (const o of ONEOFF_ORDERS.orders) {
-    try { const r = await adminCreateOrder(request, env, { ...o, page: ONEOFF_ORDERS.page, hold_days: 14, notify: false }); results.push(o.product_name + ": " + (await r.text()).slice(0, 200)); }
-    catch (e) { results.push(o.product_name + ": error " + e.message); }
-  }
-  await env.DB.prepare("UPDATE oneoffs SET result = ? WHERE key = ?").bind(results.join(" | "), ONEOFF_ORDERS.key).run();
-  await clearPlacements();
-}
-// One-off landing URL change the vendor asked for by email (Airscale UTM link, Dec 9, 2026).
-const ONEOFF_LANDING = { key: "landing-2026-12-09-airscale", email: "mathis@airscale.io", product: "Airscale", url: "https://airscale.io/?utm_source=vettlo&utm_medium=referral&utm_campaign=listicle" };
-async function runOneoffLanding(env) {
-  const claim = await env.DB.prepare("INSERT OR IGNORE INTO oneoffs (key, created_at) VALUES (?, ?)").bind(ONEOFF_LANDING.key, now()).run();
-  if (!claim.meta || !claim.meta.changes) return;
-  const r = await env.DB.prepare("UPDATE listings SET landing_url = ?, updated_at = ? WHERE lower(product_name) = lower(?) AND vendor_id = (SELECT id FROM vendors WHERE email = ?)")
-    .bind(ONEOFF_LANDING.url, now(), ONEOFF_LANDING.product, ONEOFF_LANDING.email).run();
-  await env.DB.prepare("UPDATE oneoffs SET result = ? WHERE key = ?").bind("updated " + ((r.meta && r.meta.changes) || 0), ONEOFF_LANDING.key).run();
-  await clearPlacements();
-}
 
 export async function placeOnShortlist(request, env, response, ctx) {
   const url = new URL(request.url);
-  if (url.pathname === ONEOFF_ORDERS.page && env.DB) { try { await runOneoffOrders(request, env); await runOneoffLanding(env); } catch {} }
   if (/^\/tools\/[a-z0-9-]+-review\/$/.test(url.pathname) && env.DB && response.status === 200) {
     try { return await placeOnReview(env, response); } catch { return response; }
   }
