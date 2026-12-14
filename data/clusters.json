@@ -442,6 +442,77 @@
    ]
   },
   {
+   "pillar": "best-ai-customer-service-agents",
+   "dept": "Customer support",
+   "why": "New pillar (Dec 14, 2026); no Search Console data yet. Adds AI customer service agents to Customer support next to help desk and live chat. Cost per resolution is planned under the help desk pillar (/guides/ai-customer-service-pricing/), so no cost article here.",
+   "articles": [
+    {
+     "slug": "how-do-ai-customer-service-agents-work",
+     "type": "explainer",
+     "title": "How Do AI Customer Service Agents Work?",
+     "intent": "how do ai customer service agents work",
+     "angle": "Plain explanation of retrieval from help content, actions through connected systems, guardrails and handoff; how vendors define a resolution or outcome, with billing definitions from the pillar's vendor pages.",
+     "status": "todo",
+     "url": "/guides/how-do-ai-customer-service-agents-work/",
+     "target_keyword": "how do ai customer service agents work",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "ai-resolution-rate",
+     "type": "reference",
+     "title": "AI Resolution Rate: What It Measures and How Vendors Count It",
+     "intent": "ai resolution rate",
+     "angle": "Define resolution rate vs automation rate vs deflection; how Fin, Zendesk, HubSpot and Freshworks count billable resolutions or sessions (from pillar data); how to calculate it from your own help desk exports. No invented benchmarks.",
+     "status": "todo",
+     "url": "/guides/ai-resolution-rate/",
+     "target_keyword": "ai resolution rate",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "ai-to-human-handoff",
+     "type": "how-to",
+     "title": "AI to Human Handoff: How to Set Up Escalation From an AI Agent",
+     "intent": "ai to human handoff",
+     "angle": "Step-by-step: handoff triggers, passing conversation history, routing to the right queue, business-hours fallbacks and reviewing handed-off conversations; which ranked tools charge or don't charge for handed-off conversations.",
+     "status": "todo",
+     "url": "/guides/ai-to-human-handoff/",
+     "target_keyword": "ai to human handoff",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "how-to-evaluate-ai-customer-service-agents",
+     "type": "buying",
+     "title": "How to Evaluate AI Customer Service Agents Before You Buy",
+     "intent": "how to evaluate ai customer service agents",
+     "angle": "Buying checklist: build a test set from last month's tickets, set a spending cap, measure resolution and handoff quality, check billing unit and contract minimums, and plan the rollout channel by channel; plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/how-to-evaluate-ai-customer-service-agents/",
+     "target_keyword": "how to evaluate ai customer service agents",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    }
+   ]
+  },
+  {
    "pillar": "best-payroll-software",
    "dept": "HR & people",
    "why": "~710 impressions; dropped to ~85 on Nov 5; needs supporting depth and links.",

@@ -120,7 +120,7 @@ HD = {
         ("How much does Zendesk cost?", "Zendesk Support Team is $19 per agent per month billed annually ($25 monthly). Suite Team, which adds AI agents, live chat and a knowledge base, is $55 billed annually ($69 monthly)."),
         ("How do AI agents change help desk pricing?", "Many vendors now charge per AI resolution on top of seats: Intercom from $0.99 per outcome, Help Scout $0.75 per resolution, and Zendesk $1.50 to $2.00 per resolution above the included amount."),
     ],
-    "related": [("/tools/best-zendesk-alternatives/", "Best Zendesk alternatives"), ("/customer-support-software/", "All customer support software")],
+    "related": [("/tools/best-zendesk-alternatives/", "Best Zendesk alternatives"), ("/tools/best-ai-customer-service-agents/", "Best AI customer service agents"), ("/customer-support-software/", "All customer support software")],
 }
 
 HD["others"] = [('Gorgias', 'AI help desk for ecommerce brands, especially on Shopify.'), ('HappyFox', 'Help desk with ticketing automation and SLAs for support, IT and HR teams.'), ('LiveAgent', 'Help desk that brings email, chat, calls and social into one inbox.'), ('Jira Service Management', 'Service desk for IT, engineering, HR and other service teams.'), ('Kayako', 'AI help desk for reducing ticket backlogs.'), ('Gladly', 'AI service and shopping assistance for retail brands.')]

@@ -79,6 +79,14 @@ EXPLAIN = {
                      ("AI agents and copilots", "AI that answers customers or drafts replies for agents.")],
         "guide": "/guides/help-desk-software-cost/",
     },
+    "best-ai-customer-service-agents": {
+        "what": "An AI customer service agent is software that answers customers by itself in chat, email, messaging apps or voice. It draws on your help center articles and, on most platforms, can take actions such as looking up an order or updating an account, then hands the conversation to a human agent when it can't finish. Vendors bill it per resolved conversation, per session, per conversation or action, or as a monthly conversation quota, usually on top of help desk seats.",
+        "features": [("Grounded answers", "Replies built from your knowledge base, website and past answers rather than general web knowledge."),
+                     ("Actions and workflows", "Steps such as checking an order, issuing a refund or updating a record through connected systems."),
+                     ("Human handoff", "Passes the conversation, with its history, to a person in the help desk when the AI can't resolve it."),
+                     ("Channels and languages", "The same agent on website chat, email, messaging apps and sometimes phone, in several languages."),
+                     ("Resolution reporting", "Automation rate, resolved versus handed-off conversations and spend against a monthly cap.")],
+    },
     "best-live-chat-software": {
         "what": "Live chat software puts a chat widget on your website or app so visitors can message your team in real time, and gives agents a shared inbox to answer, route and follow up on those conversations. Most tools now add chatbots or AI agents that answer common questions on their own and hand harder ones to a person.",
         "features": [("Chat widget", "A customizable chat window for your website, app or online store."),

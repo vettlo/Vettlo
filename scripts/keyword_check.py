@@ -43,6 +43,7 @@ PILLAR_HEADS = {
     "/tools/best-social-media-management-tools/": ["social media management tools", "social media management software", "social media management platform", "social media scheduling tools", "social media scheduler", "social media tools"],
     "/tools/best-learning-management-systems/": ["lms", "lms software", "best lms", "learning management system", "lms platform"],
     "/tools/best-subscription-billing-software/": ["subscription billing software", "recurring billing software", "subscription billing", "recurring billing", "subscription management software", "subscription billing platform"],
+    "/tools/best-ai-customer-service-agents/": ["ai customer service agent", "ai customer service software", "ai customer service", "ai agent for customer service", "ai customer support agent", "ai customer support software"],
     "/tools/best-incident-management-software/": ["incident management software", "incident management tools", "incident response software", "on call software"],
 }
 STOP = {"the", "a", "an", "for", "of", "to", "and", "is", "are", "do", "does", "your", "in", "on", "with", "2026", "best", "software", "tool", "tools", "app"}

@@ -558,5 +558,10 @@
     "updated": "2026-12-14",
     "checked": "2026-12-14",
     "note": "Added Mixpanel's three plans with Growth prices at six event volumes (billed yearly and monthly), replay, feature flag, experiment, retention and audit-log limits, and the first plan for SSO, SCIM and HIPAA, from Mixpanel's own pricing page."
+  },
+  "/tools/best-ai-customer-service-agents/": {
+    "updated": "2026-12-14",
+    "checked": "2026-12-14",
+    "note": "First published: six AI customer service agents compared, with prices, billing units and included allowances taken from each vendor's own pricing pages and G2 ratings checked on Dec 14, 2026."
   }
 }

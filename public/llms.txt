@@ -11,6 +11,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best HubSpot alternatives](https://vettlo.com/tools/best-hubspot-alternatives/): 6 CRMs for teams leaving HubSpot Sales Hub
 - [Best Accounting Software](https://vettlo.com/tools/best-accounting-software/): Six tools compared on bookkeeping, invoicing and regular price after promotions.
 - [Best QuickBooks Alternatives](https://vettlo.com/tools/best-quickbooks-alternatives/): Five options for lower prices, unlimited users or bigger finance teams.
+- [Best AI Customer Service Agents](https://vettlo.com/tools/best-ai-customer-service-agents/): Six AI agents compared on actions, channels and real cost per resolution.
 - [Best Applicant Tracking Systems](https://vettlo.com/tools/best-applicant-tracking-systems/): Seven ATS tools compared on pipelines, scheduling, AI and how each one prices.
 - [Best Greenhouse Alternatives](https://vettlo.com/tools/best-greenhouse-alternatives/): Five ATS tools with published prices, free trials or a better fit for smaller teams.
 - [Best B2B Contact Data Providers](https://vettlo.com/tools/best-b2b-data-providers/): Six providers compared on coverage, phone data and how credits work.
@@ -113,6 +114,12 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Sage Intacct Review](https://vettlo.com/tools/sage-intacct-review/): Sage Intacct's pricing, pros, cons and score, from our accounting tools ranking.
 - [FreshBooks Review](https://vettlo.com/tools/freshbooks-review/): FreshBooks's pricing, pros, cons and score, from our accounting tools ranking.
 - [Wave Review](https://vettlo.com/tools/wave-review/): Wave's pricing, pros, cons and score, from our accounting tools ranking.
+- [Fin by Intercom Review](https://vettlo.com/tools/fin-by-intercom-review/): Fin by Intercom's pricing, pros, cons and score, from our AI customer service agents ranking.
+- [Freddy AI Agent Review](https://vettlo.com/tools/freddy-ai-agent-review/): Freddy AI Agent's pricing, pros, cons and score, from our AI customer service agents ranking.
+- [Zendesk AI agents Review](https://vettlo.com/tools/zendesk-ai-agents-review/): Zendesk AI agents's pricing, pros, cons and score, from our AI customer service agents ranking.
+- [HubSpot Customer Agent Review](https://vettlo.com/tools/hubspot-customer-agent-review/): HubSpot Customer Agent's pricing, pros, cons and score, from our AI customer service agents ranking.
+- [Lyro by Tidio Review](https://vettlo.com/tools/lyro-by-tidio-review/): Lyro by Tidio's pricing, pros, cons and score, from our AI customer service agents ranking.
+- [Salesforce Agentforce Review](https://vettlo.com/tools/salesforce-agentforce-review/): Salesforce Agentforce's pricing, pros, cons and score, from our AI customer service agents ranking.
 - [Workable Review](https://vettlo.com/tools/workable-review/): Workable's pricing, pros, cons and score, from our applicant tracking systems ranking.
 - [Ashby Review](https://vettlo.com/tools/ashby-review/): Ashby's pricing, pros, cons and score, from our applicant tracking systems ranking.
 - [Greenhouse Review](https://vettlo.com/tools/greenhouse-review/): Greenhouse's pricing, pros, cons and score, from our applicant tracking systems ranking.

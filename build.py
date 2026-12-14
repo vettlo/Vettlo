@@ -207,7 +207,7 @@ DEPTS = [
     ("Customer support", "Tickets, chat and feedback", [
         ("best-help-desk-software", "Help Desk Software", "Ticketing, SLAs and shared inboxes", True),
         ("best-live-chat-software", "Live Chat Software", "Website chat, bots and routing", True),
-        ("best-ai-customer-service-agents", "AI Customer Service Agents", "AI that resolves tickets on its own", False),
+        ("best-ai-customer-service-agents", "AI Customer Service Agents", "AI that resolves tickets on its own", True),
         ("best-call-center-software", "Call Center Software", "Inbound queues, IVR and routing", False),
         ("best-customer-success-software", "Customer Success Software", "Health scores, renewals and playbooks", False),
         ("best-customer-feedback-software", "Customer Feedback Software", "NPS, CSAT and surveys", False)]),
@@ -1483,7 +1483,7 @@ BADGE_CODES = []  # (tool, category, rank, embed html) for outreach emails
 DEPT_INTRO = {
     "Sales": "The software a sales team runs on: a CRM to track deals, a sales engagement platform for outreach, contact data to find buyers, a dialer to call them and conversation intelligence to learn from every call. Each shortlist below is scored on criteria built for that job, with prices checked against the vendors' own pricing pages.",
     "Projects & operations": "The tools teams use to plan and deliver work: project management for tasks and timelines, time tracking for billable hours and a knowledge base for the documentation everyone relies on. Each shortlist shows which plan unlocks the features that matter, at real per-seat prices.",
-    "Customer support": "The software support teams use to answer customers: help desks for ticketing, SLAs and self-service, and live chat for real-time conversations. Each shortlist compares channels, AI and what you really pay per agent once AI resolutions are counted.",
+    "Customer support": "The software support teams use to answer customers: help desks for ticketing, SLAs and self-service, live chat for real-time conversations, and AI customer service agents that resolve questions on their own. Each shortlist compares channels, AI and what you really pay per agent and per AI resolution.",
     "Finance": "The software that keeps a company's books and spending in order: accounting for bookkeeping and reporting, expense management for cards and receipts, and subscription billing for recurring invoices, usage charges and failed-payment recovery. Each shortlist compares regular prices after introductory discounts end, and what each plan limits.",
     "Marketing": "The software marketing teams use to reach and convert buyers: email marketing for newsletters and automated campaigns, marketing automation for lead nurturing and scoring, webinar software for live and on-demand events, SEO tools, and social media management for scheduling posts and answering comments from one inbox. Each shortlist compares what you pay at the same list or audience size and which plan unlocks the automation you need.",
     "HR & people": "The software HR teams use to hire, pay and manage people: payroll to run pay and file taxes, an HRIS for employee records and time off, an applicant tracking system for hiring, and a learning management system for training. Each shortlist compares what you really pay per employee, including base fees and add-ons, and which plan first includes multi-state payroll, time tracking and HR support.",

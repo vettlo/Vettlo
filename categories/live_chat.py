@@ -124,7 +124,7 @@ LC = {
         ("How much does live chat software cost?", "Per-agent tools start at $19 a month billed annually (LiveChat Essential, Freshchat Growth and Intercom Essential at its introductory price). Crisp charges $45 to $295 per workspace, and Tidio's Starter with Lyro AI is $390 a year for 50 AI + human conversations."),
         ("How is AI priced in live chat tools?", "Intercom charges $0.99 per Fin outcome, Freshchat $49 per 100 Freddy AI sessions, LiveChat $49.50 per 50 extra resolutions after its included allowance, and Tidio includes Lyro in its With Lyro AI plans, from $390 a year for 50 AI + human conversations."),
     ],
-    "related": [("/tools/best-intercom-alternatives/", "Best Intercom alternatives"), ("/tools/best-help-desk-software/", "Best help desk software"), ("/customer-support-software/", "All customer support software")],
+    "related": [("/tools/best-intercom-alternatives/", "Best Intercom alternatives"), ("/tools/best-help-desk-software/", "Best help desk software"), ("/tools/best-ai-customer-service-agents/", "Best AI customer service agents"), ("/customer-support-software/", "All customer support software")],
 }
 
 LC["others"] = [("Zoho SalesIQ", "Live chat and visitor tracking from the Zoho suite, with chatbots and Zia AI."),

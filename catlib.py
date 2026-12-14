@@ -338,7 +338,7 @@ def explainer_sections(slug, only_what=False):
             summary.append("Free for small teams, with paid per-user rates that weren't shown on the pricing page we checked: " + ", ".join(f"{n} ({_lc(p)})" for n, p in freeup) + ".")
         if onreq:
             summary.append(f"No published price: {', '.join(onreq)}.")
-        out += (f'<section id="pricing" class="prose"><h2>How much {pr["plural"].lower().replace("crm", "CRM").replace("b2b", "B2B").replace("hris", "HRIS").replace("itsm", "ITSM").replace("ci/cd", "CI/CD")} cost{"" if pr["plural"].endswith("s") and not pr["plural"].endswith("Software") else "s"}</h2><p>{" ".join(summary)}</p>'
+        out += (f'<section id="pricing" class="prose"><h2>How much {pr["plural"].lower().replace("crm", "CRM").replace("b2b", "B2B").replace("hris", "HRIS").replace("itsm", "ITSM").replace("ci/cd", "CI/CD").replace("ai customer", "AI customer")} cost{"" if pr["plural"].endswith("s") and not pr["plural"].endswith("Software") else "s"}</h2><p>{" ".join(summary)}</p>'
                 f'<ul>{lis}</ul><p class="small muted">Entry prices from each vendor\'s pricing page, as shown in the comparison table above.</p></section>')
     if pr and pr.get("others"):
         # entries: (name, what it is) or, once verified on the vendor's own site,
