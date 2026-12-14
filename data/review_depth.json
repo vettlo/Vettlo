@@ -3768,5 +3768,79 @@
       "On Nov 13, 2026 the same page listed only the free plan and Enterprise; Meet and Suite prices appeared by Dec 13, 2026.",
       "Team-size costs above are our sums of the listed per-license yearly prices, before taxes."
     ]
+  },
+  "Google Meet": {
+    "checked": "2026-12-14",
+    "source": ["Google Workspace: compare Flexible and Annual/Fixed-Term payment plans", "https://knowledge.workspace.google.com/admin/billing/compare-flexible-and-annual-fixed-term-payment-plans"],
+    "plans": [
+      ["Google Meet (free, personal Google Account)", "$0", "Meetings of up to 60 minutes with up to 100 participants; no time limit on 1:1 and mobile calls"],
+      ["Business Starter", "$7/user/mo on the Annual/Fixed-Term plan ($84 a year); $8.40/user/mo on the Flexible plan", "Meet with up to 100 participants and 24-hour meetings, US or international dial-in, business Gmail, 30 GB of pooled storage per user"],
+      ["Business Standard", "$14/user/mo Annual/Fixed-Term ($168 a year); $16.80/user/mo Flexible", "Up to 150 participants; meeting recordings saved to Drive, noise cancellation, hand raising, breakout rooms, polls and Q&A; Gemini in Meet; 2 TB of pooled storage per user"],
+      ["Business Plus", "$22/user/mo Annual/Fixed-Term ($264 a year); $26.40/user/mo Flexible", "Up to 500 participants and attendance tracking; Vault for eDiscovery and retention; 5 TB of pooled storage per user"],
+      ["Enterprise", "Contact sales", "Up to 1,000 participants and in-domain live streaming; 5 TB of pooled storage per user with the option to request more; no user limit"]
+    ],
+    "first_plan": [
+      ["Meetings longer than 60 minutes with 3 or more people", "Business Starter"],
+      ["US or international dial-in numbers", "Business Starter"],
+      ["Meeting recordings saved to Google Drive", "Business Standard"],
+      ["Noise cancellation (Studio Sound)", "Business Standard"],
+      ["Breakout rooms, polls and Q&A", "Business Standard"],
+      ["Gemini in Meet (notes, summaries, translation)", "Business Standard"],
+      ["Attendance tracking", "Business Plus"],
+      ["Vault for eDiscovery and retention", "Business Plus"],
+      ["In-domain live streaming", "Enterprise"]
+    ],
+    "limits": {"cols": ["Free", "Business Starter", "Business Standard", "Business Plus", "Enterprise"], "rows": [
+      ["Meeting participants", "100", "100", "150", "500", "1,000"],
+      ["Maximum meeting length", "60 minutes (no limit on 1:1 and mobile calls)", "24 hours", "24 hours", "24 hours", "24 hours"],
+      ["Pooled storage per user", "Not listed", "30 GB", "2 TB", "5 TB", "5 TB, more on request"],
+      ["Users per organization", "Personal account", "Up to 300", "Up to 300", "Up to 300", "No limit"],
+      ["Yearly cost, 10 users (Annual/Fixed-Term)", "$0", "$840", "$1,680", "$2,640", "Quote"],
+      ["Yearly cost, 10 users (Flexible)", "$0", "$1,008", "$2,016", "$3,168", "Quote"],
+      ["Yearly cost, 25 users (Annual/Fixed-Term)", "$0", "$2,100", "$4,200", "$6,600", "Quote"]
+    ]},
+    "notes": [
+      "Google Meet isn't sold on its own for businesses: it comes with every Google Workspace plan, together with Gmail, Calendar, Drive and Docs.",
+      "Google's help center lists the Annual/Fixed-Term plan at about 16.7% less than the Flexible plan, which can be changed month to month.",
+      "Google Workspace offers a 14-day free trial.",
+      "Yearly costs above are our calculation from Google's per-user prices and exclude taxes and add-ons."
+    ]
+  },
+  "Mixpanel": {
+    "checked": "2026-12-14",
+    "source": ["Mixpanel pricing", "https://mixpanel.com/pricing/"],
+    "plans": [
+      ["Free", "$0, no credit card required", "Up to 1M events a month, unlimited seats and saved reports, 10,000 session replays a month, up to 10 active feature flags, 1,000 monthly experiment users, 2 years of data"],
+      ["Growth", "Starts at $0 (first 1M events a month free); priced by event volume up to 20M events, billed monthly or yearly", "20,000 session replays a month (up to 500,000 with add-ons), up to 50 active feature flags, 5,000 monthly experiment users, warehouse connectors, SAML SSO, up to 5 alerts per project"],
+      ["Enterprise", "Custom pricing (contact sales)", "Up to 1T events a month, customizable data and replay retention (7 to 360 days), SCIM, HIPAA with BAAs, anomaly detection and root cause analysis, a 2-year audit log, 24/7 support and a dedicated account manager"]
+    ],
+    "first_plan": [
+      ["Unlimited seats and saved reports", "Free"],
+      ["Session replay", "Free (10,000 a month)"],
+      ["Feature flags", "Free (up to 10 active)"],
+      ["Experiments", "Free (1,000 monthly experiment users)"],
+      ["Warehouse connectors", "Growth"],
+      ["SAML single sign-on", "Growth"],
+      ["SCIM provisioning", "Enterprise"],
+      ["Anomaly detection and root cause analysis", "Enterprise"],
+      ["HIPAA support with BAAs", "Enterprise"],
+      ["Customizable data retention", "Enterprise"]
+    ],
+    "limits": {"cols": ["Free", "Growth", "Enterprise"], "rows": [
+      ["Events a month", "Up to 1M", "First 1M free, up to 20M", "Up to 1T"],
+      ["Session replays a month", "10,000", "20,000 (up to 500,000)", "20,000, customizable"],
+      ["Replay retention", "30 days", "30 days", "7 to 360 days"],
+      ["Active feature flags", "Up to 10", "Up to 50 (500 with more experiment users)", "Custom"],
+      ["Monthly experiment users", "1,000", "5,000 (up to 100,000)", "Custom"],
+      ["Data retention", "2 years", "2 years", "Customizable"],
+      ["Audit log", "90 days", "90 days", "2 years"]
+    ]},
+    "notes": [
+      "Growth price per month at each event volume, billed yearly / monthly: 1.5M events $100 / $140; 2M $185 / $259; 5M $438 / $613; 10M $840 / $1,176; 20M $1,635 / $2,289.",
+      "That makes 10M events a month $10,080 a year billed yearly or $14,112 billed monthly; above 20M events a month Mixpanel asks you to contact sales.",
+      "On Free, data keeps being collected above 1M events a month but querying pauses until you upgrade; on Growth, events above your plan are billed the next month at your plan's per-event rate (per Mixpanel's pricing docs).",
+      "Group Analytics, Data Pipelines and Metric Trees are add-ons for an extra fee; the pricing page doesn't list their prices. Data Pipelines has a 30-day free trial.",
+      "Startups founded less than 5 years ago with up to $8M in total funding can get the first year free on the Startup Plan, with 1 billion events and 1 million session replays."
+    ]
   }
 }

@@ -25,14 +25,14 @@
     "note": "Re-verified Aircall (Essentials $30, Professional $50 per license billed annually, 3-license minimum, AI Assist Pro $49) and JustCall (Team $29, Pro $49, Pro Plus $89 per user billed annually, 2-license minimum) on their pricing pages: no price changes. Aircall's G2 count refreshed to 1,715 reviews (rating unchanged)."
   },
   "/tools/best-slack-alternatives/": {
-    "updated": "2026-11-30",
+    "updated": "2026-12-14",
     "checked": "2026-11-30",
-    "note": "Added Lark as a sixth alternative, with its free-plan limits and the plan where group video meetings start."
+    "note": "Corrected Microsoft Teams billing: Teams Essentials is sold only as a yearly subscription, while Microsoft 365 Business Basic is also offered at $8.40 a user month to month. G2 review counts refreshed for Slack (40,836) and Teams (19,522); ratings unchanged."
   },
   "/tools/best-team-chat-apps/": {
-    "updated": "2026-11-30",
+    "updated": "2026-12-14",
     "checked": "2026-11-30",
-    "note": "Added Lark after checking its plans on Lark's pricing page and its G2 rating; the list now scores eight apps."
+    "note": "Corrected Microsoft Teams billing: Teams Essentials is sold only as a yearly subscription, while Microsoft 365 Business Basic is also offered at $8.40 a user month to month. G2 review counts refreshed for Slack (40,836) and Teams (19,522); ratings unchanged."
   },
   "/tools/best-crm-software/": {
     "updated": "2026-11-28",
@@ -235,14 +235,14 @@
     "note": "Re-verified plans, send limits, seats, automation limits and free plans on MailerLite's and Mailchimp's pricing pages, and the 10,000-contact prices ($129 MailerLite Power, $200 Mailchimp Standard); no changes. G2 review counts refreshed."
   },
   "/tools/best-video-conferencing-software/": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "checked": "2026-11-13",
-    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording."
+    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording. Dec 14: corrected Microsoft Teams billing: Teams Essentials is yearly only, and Business Basic is also offered month to month at $8.40."
   },
   "/tools/best-zoom-alternatives/": {
-    "updated": "2026-12-13",
+    "updated": "2026-12-14",
     "checked": "2026-11-13",
-    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording."
+    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording. Dec 14: corrected Microsoft Teams billing: Teams Essentials is yearly only, and Business Basic is also offered month to month at $8.40."
   },
   "/compare/hubspot-vs-activecampaign/": {
     "updated": "2026-11-13",
@@ -523,5 +523,40 @@
     "updated": "2026-12-13",
     "checked": "2026-12-13",
     "note": "Added Webex's four plans, including the newly listed Meet ($144 per license a year) and Suite ($270) prices, with meeting, attendee, recording, AI and calling limits and team-size costs from Webex's own pricing page."
+  },
+  "/compare/slack-vs-teams/": {
+    "updated": "2026-12-14",
+    "checked": "2026-12-14",
+    "note": "Re-verified Slack (Pro $7.25 billed annually or $8.75 monthly, Business+ $15 or $18 monthly) and Microsoft (Teams Essentials $4 and Business Basic $7 per user, paid yearly): no price changes. Microsoft's Business Basic page also lists $8.40 a user month to month, so the monthly-billing comparison now uses it instead of saying Microsoft has no monthly option. G2 counts refreshed (Slack 40,836, Teams 19,522; ratings unchanged)."
+  },
+  "/compare/klaviyo-vs-mailchimp/": {
+    "updated": "2026-12-14",
+    "checked": "2026-12-14",
+    "note": "Re-verified Klaviyo (Email $20 and Marketing $25 at 500 active profiles) and Mailchimp (Essentials $13, Standard $20, Premium $350 for the first 12 months): no price changes. Klaviyo's $1 first-month Marketing offer is now shown as limited-time with no end date, and its support row now says 24/7 email with weekday live chat. G2 counts refreshed (Klaviyo 1,373, Mailchimp 13,006)."
+  },
+  "/tools/best-product-analytics-tools/": {
+    "updated": "2026-12-14",
+    "checked": "2026-11-09",
+    "note": "Corrected Mixpanel's plan details from its pricing page (Dec 14): the free plan now includes unlimited saved reports (it previously allowed 5 per seat), and SCIM is listed on Enterprise rather than Growth. Prices are unchanged."
+  },
+  "/tools/best-mixpanel-alternatives/": {
+    "updated": "2026-12-14",
+    "checked": "2026-11-09",
+    "note": "Corrected Mixpanel's plan details from its pricing page (Dec 14): the free plan now includes unlimited saved reports (it previously allowed 5 per seat), and SCIM is listed on Enterprise rather than Growth. Prices are unchanged."
+  },
+  "/compare/mixpanel-vs-posthog/": {
+    "updated": "2026-12-14",
+    "checked": "2026-11-09",
+    "note": "Corrected Mixpanel's plan details from its pricing page (Dec 14): the free plan now includes unlimited saved reports (it previously allowed 5 per seat), and SCIM is listed on Enterprise rather than Growth. Prices are unchanged."
+  },
+  "/tools/google-meet-review/": {
+    "updated": "2026-12-14",
+    "checked": "2026-12-14",
+    "note": "Added Google Workspace's plan-by-plan prices for Google Meet (Annual/Fixed-Term and Flexible), participant, meeting-length and storage limits, the first plan for recording, Gemini and attendance tracking, and computed yearly costs from Google's own pages."
+  },
+  "/tools/mixpanel-review/": {
+    "updated": "2026-12-14",
+    "checked": "2026-12-14",
+    "note": "Added Mixpanel's three plans with Growth prices at six event volumes (billed yearly and monthly), replay, feature flag, experiment, retention and audit-log limits, and the first plan for SSO, SCIM and HIPAA, from Mixpanel's own pricing page."
   }
 }

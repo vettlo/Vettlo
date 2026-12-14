@@ -38,7 +38,7 @@ VC = {
             "who": "Companies that run on Microsoft 365, or any team that wants large, long meetings for the lowest per-user price.",
             "why": "It's the cheapest paid plan here by a wide margin, and that $4 plan already allows 300 participants and 30-hour meetings.",
             "pros": ["300 participants and 30-hour meetings from $4 per user", "Business email and Office apps from $7 with Business Basic", "Free plan allows 60-minute meetings for 100 people"],
-            "cons": ["Paid plans are annual, auto-renewing subscriptions", "Copilot is an add-on below Business Standard", "Trial needs a credit card and converts to paid"],
+            "cons": ["Teams Essentials is sold only as a yearly, auto-renewing subscription", "Copilot is an add-on below Business Standard", "Trial needs a credit card and converts to paid"],
             "skip": "Most of your meetings are with outside guests who don't use Microsoft tools and you want the simplest join flow.",
         },
         "google_meet": {
