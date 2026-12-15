@@ -3842,5 +3842,83 @@
       "Group Analytics, Data Pipelines and Metric Trees are add-ons for an extra fee; the pricing page doesn't list their prices. Data Pipelines has a 30-day free trial.",
       "Startups founded less than 5 years ago with up to $8M in total funding can get the first year free on the Startup Plan, with 1 billion events and 1 million session replays."
     ]
+  },
+  "Greenhouse": {
+    "checked": "2026-12-15",
+    "source": ["Greenhouse Plans & Pricing", "https://www.greenhouse.com/pricing"],
+    "plans": [
+      ["Core", "Pricing on request (custom quote)", "For bringing structure to hiring: Sourcing & CRM, structured interview kits and scorecards, AI Notetaker, scheduling, reporting and analytics, SSO and Talent Matching (Real Talent)"],
+      ["Plus", "Pricing on request (custom quote)", "Everything in Core, plus AI-powered report filters, a Business Intelligence Connector, Greenhouse Sourcing Automation, texting and fraud and spam detection (Real Talent); aimed at companies adding teams, locations or brands"],
+      ["Pro", "Pricing on request (custom quote)", "Everything in Plus, plus unlimited CRM events, enterprise-level data configuration and security, an audit log, a developer sandbox and sync, and enterprise-level Real Talent features; aimed at hiring across regions and business units"]
+    ],
+    "first_plan": [
+      ["Structured interview kits and scorecards", "Core"],
+      ["AI Notetaker", "Core"],
+      ["Interview scheduling", "Core"],
+      ["Sourcing & CRM", "Core"],
+      ["SSO", "Core"],
+      ["Talent Matching (Real Talent)", "Core"],
+      ["Candidate texting", "Plus"],
+      ["Greenhouse Sourcing Automation", "Plus"],
+      ["Business Intelligence Connector", "Plus"],
+      ["Fraud and spam detection (Real Talent)", "Plus"],
+      ["Audit log", "Pro"],
+      ["Developer sandbox and sync", "Pro"],
+      ["Unlimited CRM events", "Pro"]
+    ],
+    "limits": {"cols": ["Core", "Plus", "Pro"], "rows": [
+      ["Built for", "Consistent, repeatable hiring; replacing manual tools", "Adding teams, locations or brands; process control", "Multiple regions and business units; advanced governance"],
+      ["CRM events", "Not stated", "Not stated", "Unlimited"],
+      ["Real Talent", "Talent Matching", "Talent Matching, fraud and spam detection", "Enterprise-level Real Talent features"],
+      ["Reporting", "Reporting & analytics", "Adds AI-powered report filters and a BI Connector", "Adds enterprise-level data configuration"],
+      ["Candidate Insights", "Included", "Included", "Included"],
+      ["Security and admin", "SSO", "SSO", "SSO, audit log, enterprise-level security, developer sandbox"]
+    ]},
+    "notes": [
+      "Greenhouse publishes no prices. A Greenhouse expert recommends a plan and quotes a price based on the plan, hiring volume, organizational complexity and the features you need; you can upgrade plans at any time.",
+      "No free trial is listed; the pricing page offers a demo instead, and Greenhouse says a team member replies to demo requests within 24 business hours.",
+      "Greenhouse lists 40+ pre-built reports and dashboards, and says its AI is ISO/IEC 42001 certified with monthly bias audits by an independent third party.",
+      "Real Talent identity verification runs through CLEAR: candidates confirm their identity directly in Greenhouse Recruiting.",
+      "AI Notetaker consent can be set to opt-in or opt-out, and audio-only recording can be configured, by office or department."
+    ]
+  },
+  "GitHub Actions": {
+    "checked": "2026-12-15",
+    "source": ["GitHub Actions billing (GitHub Docs)", "https://docs.github.com/en/billing/concepts/product-billing/github-actions"],
+    "plans": [
+      ["Free", "$0", "2,000 Actions minutes a month ($12 of included compute), 500 MB of artifact and Packages storage, 10 GB of cache per repository; standard runners are free in public repositories and self-hosted runners are free"],
+      ["Team", "$4 per user/month", "3,000 minutes a month ($18 of included compute), 2 GB of storage, 75 GB of custom image storage, larger runners, deployment branches and secrets and repository rules in private repositories, required reviewers"],
+      ["Enterprise", "$21 per user/month", "50,000 minutes a month ($300 of included compute), 50 GB of storage, 150 GB of custom image storage, environment protection rules in private repositories, SAML single sign-on and the audit log API; 30-day free trial"]
+    ],
+    "first_plan": [
+      ["Standard runners free in public repositories", "Free"],
+      ["Self-hosted runners at no charge", "Free"],
+      ["Audit log", "Free"],
+      ["Larger runners (up to 96-core, GPU, macOS M2 Pro)", "Team"],
+      ["Custom runner images", "Team (75 GB)"],
+      ["Deployment branches and secrets in private repos", "Team"],
+      ["Repository rules (protected branches) in private repos", "Team"],
+      ["Environment protection rules in private repos", "Enterprise"],
+      ["SAML single sign-on", "Enterprise"],
+      ["Audit log API", "Enterprise"]
+    ],
+    "limits": {"cols": ["Free", "Team", "Enterprise"], "rows": [
+      ["Included compute a month", "$12", "$18", "$300"],
+      ["Linux 2-core minutes that covers", "2,000", "3,000", "50,000"],
+      ["macOS minutes that covers (at $0.062)", "About 190", "About 290", "About 4,840"],
+      ["Artifact and Packages storage", "500 MB", "2 GB", "50 GB"],
+      ["Custom image storage", "Not listed", "75 GB", "150 GB"],
+      ["Cache storage per repository", "10 GB", "10 GB", "10 GB"],
+      ["Larger runners", "No", "Yes", "Yes"],
+      ["Environment protection rules", "Public repos only", "Public repos only", "All repos"]
+    ]},
+    "notes": [
+      "Usage beyond the allowance is billed per minute, rounded up per job: Linux 1-core $0.002, Linux 2-core $0.006 (arm64 $0.005), Windows 2-core $0.010 and macOS 3- or 4-core $0.062. Larger Linux x64 runners run from $0.012 (4-core) to $0.252 (96-core), macOS 12-core is $0.077, macOS M2 Pro $0.102 and a Linux 4-core GPU runner $0.052.",
+      "Example: a 10-person team on Team pays $40 a month ($480 a year). If it runs 10,000 Linux 2-core minutes a month, the 7,000 minutes above the allowance add $42, for $82 a month.",
+      "Extra storage costs $0.25 per GB-month for artifacts and Packages and $0.07 per GB-month for cache and custom images.",
+      "Once the included usage runs out, extra usage is billed to the payment method on file; without one, usage is blocked. Budgets can cap spending, and GitHub emails at 90% and 100% of included usage. Larger runners always need a payment method and are billed even in public repositories.",
+      "GitHub cut hosted runner prices by up to 39% from January 1, 2026. A planned $0.002-per-minute platform charge for self-hosted runners (originally from March 1, 2026) is postponed with no new date.",
+      "GitHub Pro, for individual accounts, includes $18 of compute and 1 GB of artifact storage."
+    ]
   }
 }

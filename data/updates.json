@@ -425,14 +425,14 @@
     "note": "Added Wrike's plan-by-plan prices, user ranges, storage, task and automation limits and computed yearly costs from Wrike's pricing page and plan comparison."
   },
   "/tools/best-knowledge-base-software/": {
-    "updated": "2026-12-09",
-    "checked": "2026-11-09",
-    "note": "Added Confluence's Standard ($5.78) and Premium ($11.16) per-user monthly prices and its 7-day trial terms, as shown on Atlassian's pricing page on Dec 9, 2026."
+    "updated": "2026-12-15",
+    "checked": "2026-12-15",
+    "note": "Outline now prices Cloud per user: $3 (Standard) or $4 (Business, with AI answers and the audit log) a month, replacing its flat team-size plans. The other tools' plans and G2 ratings were re-checked against vendor pages on Dec 15, 2026."
   },
   "/tools/best-confluence-alternatives/": {
-    "updated": "2026-12-09",
-    "checked": "2026-11-09",
-    "note": "Added Confluence's Standard ($5.78) and Premium ($11.16) per-user monthly prices and its 7-day trial terms, as shown on Atlassian's pricing page on Dec 9, 2026."
+    "updated": "2026-12-15",
+    "checked": "2026-12-15",
+    "note": "Outline now prices Cloud per user: $3 (Standard) or $4 (Business, with AI answers and the audit log) a month, replacing its flat team-size plans. The other tools' plans and G2 ratings were re-checked against vendor pages on Dec 15, 2026."
   },
   "/tools/confluence-review/": {
     "updated": "2026-12-09",
@@ -563,5 +563,15 @@
     "updated": "2026-12-14",
     "checked": "2026-12-14",
     "note": "First published: six AI customer service agents compared, with prices, billing units and included allowances taken from each vendor's own pricing pages and G2 ratings checked on Dec 14, 2026."
+  },
+  "/tools/greenhouse-review/": {
+    "updated": "2026-12-15",
+    "checked": "2026-12-15",
+    "note": "Added Greenhouse's Core, Plus and Pro plans, the first plan for 13 features (from SSO and AI Notetaker to the audit log) and how Greenhouse quotes prices, from its own pricing page."
+  },
+  "/tools/github-actions-review/": {
+    "updated": "2026-12-15",
+    "checked": "2026-12-15",
+    "note": "Added GitHub Actions' included compute, minutes and storage per plan, per-minute runner rates, a worked cost example for a 10-person team and the postponed self-hosted charge, from GitHub's own billing docs and pricing page."
   }
 }
