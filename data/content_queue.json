@@ -334,6 +334,20 @@
    "department": "IT & security",
    "note": "IT alerting and critical-event notification: routing alerts from monitoring to people, noise reduction and mass notification (e.g. Everbridge, xMatters, AlertOps, OnPage, BigPanda, PagerDuty). Head term 'it alerting software'. Keep a distinct intent from on-call management and incident management; skip with a reason if the tool set overlaps too much.",
    "status": "todo"
+  },
+  {
+   "type": "category",
+   "slug": "best-time-and-attendance-software",
+   "department": "HR & people",
+   "note": "Time and attendance / time clock for hourly and shift teams: clock-in methods (kiosk, mobile GPS, geofencing, facial recognition), attendance rules, overtime and break tracking, PTO, payroll export. E.g. Jibble, Homebase, Connecteam, When I Work, Deputy, ClockShark, QuickBooks Time. Head terms 'time and attendance software' and 'time clock software'. Keep a distinct intent from the time tracking shortlist (project/billable time for knowledge workers): don't reuse its cards. Jibble asked to be reviewed; score it on the same criteria like any other tool.",
+   "status": "todo"
+  },
+  {
+   "type": "category",
+   "slug": "best-employee-scheduling-software",
+   "department": "HR & people",
+   "note": "Employee and shift scheduling: shift templates, availability, shift swaps, labor-cost forecasting, team messaging. E.g. Deputy, When I Work, Homebase, 7shifts, Sling, Connecteam, Jibble. Head terms 'employee scheduling software' and 'shift scheduling software'. Distinct from time and attendance (clocking hours) and from on-call management (IT rotations).",
+   "status": "todo"
   }
  ],
  "guides": [
