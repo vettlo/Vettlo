@@ -535,19 +535,19 @@
     "note": "Re-verified Klaviyo (Email $20 and Marketing $25 at 500 active profiles) and Mailchimp (Essentials $13, Standard $20, Premium $350 for the first 12 months): no price changes. Klaviyo's $1 first-month Marketing offer is now shown as limited-time with no end date, and its support row now says 24/7 email with weekday live chat. G2 counts refreshed (Klaviyo 1,373, Mailchimp 13,006)."
   },
   "/tools/best-product-analytics-tools/": {
-    "updated": "2026-12-14",
-    "checked": "2026-11-09",
-    "note": "Corrected Mixpanel's plan details from its pricing page (Dec 14): the free plan now includes unlimited saved reports (it previously allowed 5 per seat), and SCIM is listed on Enterprise rather than Growth. Prices are unchanged."
+    "updated": "2026-12-16",
+    "checked": "2026-12-16",
+    "note": "Re-verified all 7 tools on vendor pricing pages and G2 (Dec 16; Mixpanel's prices as verified on its pricing page Dec 14): prices unchanged; PostHog's Enterprise package, which adds role-based access, is now custom-priced (was $2,000/mo); G2 counts refreshed (LogRocket 2,404 → 2,494 reviews), ratings unchanged."
   },
   "/tools/best-mixpanel-alternatives/": {
-    "updated": "2026-12-14",
-    "checked": "2026-11-09",
-    "note": "Corrected Mixpanel's plan details from its pricing page (Dec 14): the free plan now includes unlimited saved reports (it previously allowed 5 per seat), and SCIM is listed on Enterprise rather than Growth. Prices are unchanged."
+    "updated": "2026-12-16",
+    "checked": "2026-12-16",
+    "note": "Re-verified all 7 tools on vendor pricing pages and G2 (Dec 16; Mixpanel's prices as verified on its pricing page Dec 14): prices unchanged; PostHog's Enterprise package, which adds role-based access, is now custom-priced (was $2,000/mo); G2 counts refreshed (LogRocket 2,404 → 2,494 reviews), ratings unchanged."
   },
   "/compare/mixpanel-vs-posthog/": {
-    "updated": "2026-12-14",
-    "checked": "2026-11-09",
-    "note": "Corrected Mixpanel's plan details from its pricing page (Dec 14): the free plan now includes unlimited saved reports (it previously allowed 5 per seat), and SCIM is listed on Enterprise rather than Growth. Prices are unchanged."
+    "updated": "2026-12-16",
+    "checked": "2026-12-16",
+    "note": "Re-verified PostHog's pricing (Dec 16) and Mixpanel's (Dec 14): event prices unchanged. PostHog's Enterprise package is now custom-priced (was $2,000/mo), and the table now shows SCIM on Mixpanel Enterprise and unlimited saved reports on Mixpanel Free."
   },
   "/tools/google-meet-review/": {
     "updated": "2026-12-14",
@@ -573,5 +573,20 @@
     "updated": "2026-12-15",
     "checked": "2026-12-15",
     "note": "Added GitHub Actions' included compute, minutes and storage per plan, per-minute runner rates, a worked cost example for a 10-person team and the postponed self-hosted charge, from GitHub's own billing docs and pricing page."
+  },
+  "/tools/best-seo-tools/": {
+    "updated": "2026-12-16",
+    "checked": "2026-11-26",
+    "note": "Ahrefs' pricing page (Dec 16) also lists a $29/mo Starter plan without published limits; Lite at $129/mo stays the entry plan we compare."
+  },
+  "/tools/ahrefs-review/": {
+    "updated": "2026-12-16",
+    "checked": "2026-12-16",
+    "note": "Added Ahrefs' six plans, the first plan for 9 features, 14 limits per plan (credits, tracked keywords, crawl credits, history, extra-user prices) and add-on prices, from Ahrefs' own pricing page."
+  },
+  "/tools/pagerduty-review/": {
+    "updated": "2026-12-16",
+    "checked": "2026-12-16",
+    "note": "Added PagerDuty's Free and Professional plans and the four PD Reliability Platform tiers ($2,800 to $48,000 a year), with seats, events, AI Actions and call-routing limits and yearly costs for 10 and 25 users, from PagerDuty's own pricing page."
   }
 }

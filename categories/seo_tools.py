@@ -44,7 +44,7 @@ SEO = {
         "ahrefs": {
             "name": "Ahrefs", "short": "Ahrefs", "url": "https://ahrefs.com/",
             "bf": "Best for backlink research",
-            "price": "$129/mo", "price_note": "Lite, 1 user, 750 tracked keywords; Standard $249, Advanced $449", "trial": "Free plan (Ahrefs Free for site owners); no free trial", "trial_short": "Free plan",
+            "price": "$129/mo", "price_note": "Lite, 1 user, 750 tracked keywords; Standard $249, Advanced $449; a $29/mo Starter plan for keyword and competitor lookups is also listed, without published limits", "trial": "Free plan (Ahrefs Free for site owners); no free trial", "trial_short": "Free plan",
             "g2": ("4.5", "725", "https://www.g2.com/products/ahrefs/reviews"),
             "scores": [5, 3, 4.5, 5, 4, 2.5],
             "what": "Ahrefs is an SEO platform built around its own web crawler, with Site Explorer for backlinks and competitor pages, Keywords Explorer, Site Audit, Rank Tracker and Brand Radar for AI visibility. Lite ($129 a month) includes 1 user, 1,000 credits, 750 tracked keywords, 25,000 pages per audit project and 6 months of history. Standard ($249) removes the credit cap and adds Content Explorer, Portfolios and 2 years of history; Advanced ($449) adds 5,000 tracked keywords and 5 years.",
