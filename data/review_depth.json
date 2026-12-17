@@ -4007,5 +4007,85 @@
       "PagerDuty notes that PD Reliability entitlements for plans bought before November 3, 2026 may differ.",
       "The page offers a free trial but doesn't state its length."
     ]
+  },
+  "Wave": {
+    "checked": "2026-12-17",
+    "source": ["Wave pricing", "https://www.waveapps.com/pricing"],
+    "plans": [
+      ["Starter", "$0", "Unlimited estimates, invoices, bills and bookkeeping records, mobile invoicing, and profit and loss, balance sheet, cash flow and sales tax reports; no bank connections, and receipt capture is a paid add-on"],
+      ["Pro", "$19 a month billed monthly, or $190 a year billed annually (CAD $25 a month or $250 a year)", "Everything in Starter plus unlimited bank and credit card connections with auto-import, auto-merge and categorization, unlimited receipt capture, unlimited users, automated late-payment reminders and lower card fees on the first 10 transactions a month"],
+      ["Payroll (add-on)", "US: $40/mo base + $6 per active employee and $6 per contractor paid; Canada: CAD $25/mo base + $6 each", "Wave Payroll, with tax payments and filings available in all 50 US states and every Canadian province and territory except Quebec"],
+      ["Wave Advisors (service)", "From $149/mo (the page also shows a $199 starting price without stating the billing term)", "Pro features plus a dedicated bookkeeper and monthly statements"]
+    ],
+    "first_plan": [
+      ["Invoices, estimates and bills (unlimited)", "Starter"],
+      ["Core reports (P&L, balance sheet, cash flow, sales tax)", "Starter"],
+      ["Online card and bank (ACH) payments", "Starter (per-transaction fees)"],
+      ["Receipt capture", "Starter as a paid add-on ($11/mo or $96 a year); unlimited on Pro"],
+      ["Automatic bank and credit card imports (via Plaid)", "Pro"],
+      ["Auto-merge and categorization of bank transactions", "Pro"],
+      ["Automated late-payment reminders", "Pro"],
+      ["Unlimited users", "Pro"],
+      ["Discounted card fees on the first 10 transactions a month", "Pro"]
+    ],
+    "limits": {"cols": ["Starter", "Pro"], "rows": [
+      ["Monthly price (USD)", "$0", "$19 monthly, or $190 a year (about $15.83 a month)"],
+      ["Invoices, estimates, bills", "Unlimited", "Unlimited"],
+      ["Bank and credit card connections", "Not included", "Unlimited"],
+      ["Receipt capture", "Paid add-on", "Unlimited"],
+      ["Users", "Not stated", "Unlimited"],
+      ["Visa, Mastercard, Discover fee", "2.9% + $0.60", "2.9% + $0 on the first 10 transactions a month, then 2.9% + $0.60"],
+      ["American Express fee", "3.4% + $0.60", "3.4% + $0 on the first 10 transactions a month, then 3.4% + $0.60"],
+      ["Bank payment (ACH) fee", "1%, $1 minimum", "1%, $1 minimum"],
+      ["Payroll, 5 employees (US)", "$70/mo ($40 + 5 × $6)", "$70/mo ($40 + 5 × $6)"],
+      ["Payroll, 10 employees (US)", "$100/mo ($40 + 10 × $6)", "$100/mo ($40 + 10 × $6)"]
+    ]},
+    "notes": [
+      "Pro on annual billing costs $190 a year, $38 less than 12 months at $19 ($228).",
+      "Card payouts take 2 business days in the US and 1 in Canada; bank (ACH) payments take 2 to 7 business days in the US and 1 to 6 in Canada, according to Wave's help center (updated Dec 16, 2026).",
+      "Discover card processing is available only to US customers.",
+      "Wave Payroll can be used for up to 30 days commitment-free after the first payroll run; the payroll prices apply to customers who signed up after April 2, 2025.",
+      "No Pro trial is mentioned; Starter is free and you can upgrade to Pro at any time. Plans renew automatically and cancellation takes effect at the end of the billing period."
+    ]
+  },
+  "Front": {
+    "checked": "2026-12-17",
+    "source": ["Front pricing", "https://front.com/pricing"],
+    "plans": [
+      ["Starter", "$25/seat/mo billed annually, up to 10 seats", "Shared inbox and ticketing on a single channel type (email, chat or SMS), AI Topics, up to 10 automation rules, basic analytics, a no-code public knowledge base, 1 workspace"],
+      ["Professional", "$65/seat/mo billed annually, up to 50 seats", "Omnichannel (email, SMS, social, WhatsApp and more), macros and up to 20 automation rules, advanced analytics, up to 5 workspaces, SSO and SCIM, a customizable knowledge base"],
+      ["Enterprise", "$105/seat/mo billed annually, no seat cap listed", "AI-powered routing and tagging, unlimited rules and macros, unlimited workspaces, a multi-language knowledge base, custom roles and permissions, custom reports, with AI Copilot, Smart QA and Smart CSAT included; sold after a sales demo"]
+    ],
+    "first_plan": [
+      ["Shared inbox and ticketing", "Starter"],
+      ["Public knowledge base", "Starter (customizable on Professional, multi-language on Enterprise)"],
+      ["Omnichannel inbox (more than one channel type)", "Professional"],
+      ["Macros", "Professional"],
+      ["Advanced analytics", "Professional"],
+      ["SSO and SCIM", "Professional"],
+      ["Native WhatsApp channel", "Professional (Meta charges plus a 20% admin fee)"],
+      ["AI Copilot", "Enterprise (included); $20/seat/mo add-on on Starter and Professional"],
+      ["Smart QA and Smart CSAT", "Enterprise"],
+      ["Custom roles and permissions, custom reports", "Enterprise"]
+    ],
+    "limits": {"cols": ["Starter", "Professional", "Enterprise"], "rows": [
+      ["Seats", "Up to 10", "Up to 50", "No cap listed"],
+      ["Channel types", "1", "Omnichannel", "Omnichannel"],
+      ["Channels per license", "Up to 10", "Up to 30", "Up to 50"],
+      ["Automation rules", "Up to 10", "Up to 20 (plus macros)", "Unlimited rules and macros"],
+      ["Workspaces", "1", "Up to 5", "Unlimited"],
+      ["Analytics", "Basic", "Advanced", "Custom reports"],
+      ["Monthly cost, 5 seats (annual billing)", "$125", "$325", "$525"],
+      ["Monthly cost, 10 seats (annual billing)", "$250", "$650", "$1,050"],
+      ["Monthly cost, 25 seats (annual billing)", "Not available (10-seat cap)", "$1,625", "$2,625"],
+      ["Adding Copilot to 10 seats", "+$200/mo", "+$200/mo", "Included"]
+    ]},
+    "notes": [
+      "The pricing page shows annual-billing prices only and says annual billing saves 24%; it doesn't list monthly rates.",
+      "The free trial lasts 14 days, includes Professional features and needs no credit card.",
+      "Autopilot, Front's AI agent, starts at $0.39 per conversation through sales. Front AI's Compose, Translate and Summarize are capped at 200 uses per teammate per day.",
+      "Extra API capacity costs $200 a month per 100 additional requests a minute, on every plan.",
+      "Wire transfer or ACH is available only on annual plans with a total contract value over $12,000, and an onboarding package is required for contracts over $25,000."
+    ]
   }
 }
