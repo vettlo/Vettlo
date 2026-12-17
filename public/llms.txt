@@ -48,6 +48,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best Intercom Alternatives](https://vettlo.com/tools/best-intercom-alternatives/): Five live chat tools with free plans or more predictable pricing.
 - [Best Marketing Automation Software](https://vettlo.com/tools/best-marketing-automation-software/): Six platforms compared on journeys, lead scoring and real cost.
 - [Best HubSpot Marketing Hub Alternatives](https://vettlo.com/tools/best-hubspot-marketing-hub-alternatives/): Four platforms with cheaper automation, Salesforce scoring or event-driven journeys.
+- [Best MDM Software](https://vettlo.com/tools/best-mdm-software/): Seven MDM tools compared on platforms, enrollment and per-device or per-user price.
 - [Best Password Managers for Business](https://vettlo.com/tools/best-password-managers-for-business/): Six business password managers compared on SSO, admin policies and real per-user cost.
 - [Best LastPass Alternatives](https://vettlo.com/tools/best-lastpass-alternatives/): Five password managers with cheaper SSO, provisioning or a stronger track record.
 - [Best Payroll Software](https://vettlo.com/tools/best-payroll-software/): Seven payroll services compared on tax filing, multi-state pay and real per-person cost.
@@ -239,6 +240,13 @@ Scores are editorial only and based on published, weighted criteria per category
 - [HubSpot Marketing Hub Review](https://vettlo.com/tools/hubspot-marketing-hub-review/): HubSpot Marketing Hub's pricing, pros, cons and score, from our marketing automation tools ranking.
 - [Salesforce Marketing Cloud Account Engagement Review](https://vettlo.com/tools/salesforce-marketing-cloud-account-engagement-review/): Salesforce Marketing Cloud Account Engagement's pricing, pros, cons and score, from our marketing automation tools ranking.
 - [Customer.io Review](https://vettlo.com/tools/customer-io-review/): Customer.io's pricing, pros, cons and score, from our marketing automation tools ranking.
+- [Microsoft Intune Review](https://vettlo.com/tools/microsoft-intune-review/): Microsoft Intune's pricing, pros, cons and score, from our MDM tools ranking.
+- [Scalefusion Review](https://vettlo.com/tools/scalefusion-review/): Scalefusion's pricing, pros, cons and score, from our MDM tools ranking.
+- [Hexnode UEM Review](https://vettlo.com/tools/hexnode-uem-review/): Hexnode UEM's pricing, pros, cons and score, from our MDM tools ranking.
+- [Jamf Review](https://vettlo.com/tools/jamf-review/): Jamf's pricing, pros, cons and score, from our MDM tools ranking.
+- [ManageEngine Mobile Device Manager Plus Review](https://vettlo.com/tools/manageengine-mobile-device-manager-plus-review/): ManageEngine Mobile Device Manager Plus's pricing, pros, cons and score, from our MDM tools ranking.
+- [SimpleMDM Review](https://vettlo.com/tools/simplemdm-review/): SimpleMDM's pricing, pros, cons and score, from our MDM tools ranking.
+- [JumpCloud Review](https://vettlo.com/tools/jumpcloud-review/): JumpCloud's pricing, pros, cons and score, from our MDM tools ranking.
 - [Bitwarden Review](https://vettlo.com/tools/bitwarden-review/): Bitwarden's pricing, pros, cons and score, from our password managers for business ranking.
 - [1Password Review](https://vettlo.com/tools/1password-review/): 1Password's pricing, pros, cons and score, from our password managers for business ranking.
 - [Keeper Review](https://vettlo.com/tools/keeper-review/): Keeper's pricing, pros, cons and score, from our password managers for business ranking.

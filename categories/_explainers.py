@@ -128,6 +128,14 @@ EXPLAIN = {
                      ("Status pages", "Public or internal pages that tell customers and colleagues what is down and when it is fixed."),
                      ("Postmortems", "Timelines, action items and retrospective templates, increasingly drafted with AI.")],
     },
+    "best-mdm-software": {
+        "what": "MDM (mobile device management) software is how IT teams enroll, configure, secure and retire the laptops, phones and tablets people use for work. Using each operating system's built-in management framework, and sometimes an installed agent, admins push settings and apps, enforce passcodes and encryption, schedule updates and lock or wipe a device remotely. Tools that also manage Windows, macOS and Linux computers are often sold as unified endpoint management (UEM).",
+        "features": [("Zero-touch enrollment", "New devices enroll themselves on first boot through Apple Business Manager, Windows Autopilot or Android zero-touch."),
+                     ("Configuration profiles and policies", "Wi-Fi, VPN, passcode, encryption and restriction settings pushed to groups of devices."),
+                     ("App deployment", "Install, update and remove work apps silently, including kiosk and single-app modes."),
+                     ("OS and patch management", "Schedule operating system and third-party app updates and report devices that fall behind."),
+                     ("Remote lock, wipe and locate", "Secure a lost device or remove company data when someone leaves, with a full or work-only wipe.")],
+    },
     "best-password-managers-for-business": {
         "what": "A business password manager stores logins and other secrets in encrypted vaults and lets teams share them safely, without passing passwords around in chat or spreadsheets. Admins control who can see what and enforce security policies across the company.",
         "features": [("Shared vaults", "Team and project collections with granular permissions."),

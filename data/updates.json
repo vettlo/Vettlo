@@ -598,5 +598,10 @@
     "updated": "2026-12-17",
     "checked": "2026-12-17",
     "note": "Added Front's Starter, Professional and Enterprise plans, the first plan for 10 features, seat, channel, rule and workspace limits per plan, and monthly costs for 5, 10 and 25 seats, from Front's own pricing page."
+  },
+  "/tools/best-mdm-software/": {
+    "updated": "2026-12-17",
+    "checked": "2026-12-17",
+    "note": "First published: seven MDM tools compared, with per-device and per-user prices, minimums and plan features taken from each vendor's own pricing pages and G2 ratings checked on Dec 17, 2026."
   }
 }

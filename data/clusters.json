@@ -1218,6 +1218,77 @@
    ]
   },
   {
+   "pillar": "best-mdm-software",
+   "dept": "IT & security",
+   "why": "New pillar (Dec 17, 2026); no Search Console or keyword-volume data yet. Opens device management in IT & security next to password managers, ITSM and incident management.",
+   "articles": [
+    {
+     "slug": "what-is-mdm",
+     "type": "explainer",
+     "title": "What Is MDM? Mobile Device Management Explained",
+     "intent": "what is mdm",
+     "angle": "Plain definition of MDM vs MAM vs UEM, how enrollment and configuration profiles work on Apple, Windows and Android, company-owned vs BYOD, and what IT can and can't see on a managed phone; plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/what-is-mdm/",
+     "target_keyword": "what is mdm",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "mdm-cost",
+     "type": "pricing",
+     "title": "How Much Does MDM Cost? Per-Device and Per-User Prices",
+     "intent": "mdm cost",
+     "angle": "Cost tables for 25, 50 and 250 devices from the pillar's verified prices; per-device vs per-user billing, minimums, device-count tiers, add-ons (Intune Suite, extra technicians) and when MDM is already included in Microsoft 365.",
+     "status": "todo",
+     "url": "/guides/mdm-cost/",
+     "target_keyword": "mdm cost",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "byod-policy",
+     "type": "reference",
+     "title": "BYOD Policy: What to Include and How MDM Enforces It",
+     "intent": "byod policy",
+     "angle": "What a bring-your-own-device policy covers (eligible devices, work profiles, privacy, wipe rules, offboarding) and how Android work profiles and Apple User Enrollment separate work and personal data; no invented templates presented as real companies' policies.",
+     "status": "todo",
+     "url": "/guides/byod-policy/",
+     "target_keyword": "byod policy",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "mdm-migration",
+     "type": "migration",
+     "title": "MDM Migration: How to Switch MDM Providers",
+     "intent": "mdm migration",
+     "angle": "Step-by-step switch between MDM vendors: inventory, Apple Business Manager and Autopilot reassignment, re-enrollment options, app and profile mapping, staged rollout and user communication; facts from vendor documentation fetched the same day.",
+     "status": "todo",
+     "url": "/guides/mdm-migration/",
+     "target_keyword": "mdm migration",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    }
+   ]
+  },
+  {
    "pillar": "best-webinar-software",
    "dept": "Marketing",
    "why": "New pillar (Nov 23, 2026); no Search Console data yet. Opens webinars in the Marketing department next to email marketing and marketing automation.",

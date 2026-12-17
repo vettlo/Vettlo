@@ -108,7 +108,7 @@ PWM = {
         ("Which business password manager includes SSO for the lowest price?", "Proton Pass Professional, at $4.99 per user per month billed annually, includes SSO and SCIM. Bitwarden Enterprise is next at $6 and adds self-hosting and free Families plans for staff."),
         ("Is LastPass still safe for business?", "LastPass disclosed security incidents in 2022, which is why it scores 3/5 on track record in our ranking. It still ranks (77/100) for its 100+ policies and dark web monitoring; if track record matters most, see our LastPass alternatives."),
     ],
-    "related": [("/tools/best-lastpass-alternatives/", "Best LastPass alternatives"), ("/it-security-software/", "All IT & security software")],
+    "related": [("/tools/best-lastpass-alternatives/", "Best LastPass alternatives"), ("/tools/best-mdm-software/", "Best MDM software"), ("/it-security-software/", "All IT & security software")],
 }
 
 PWM["others"] = [('NordPass Business', 'Stores, generates and shares team credentials.'), ('RoboForm for Business', 'Centralized credential management, autofill and security controls.'), ('Zoho Vault', 'Password and passkey manager for teams and enterprises.'), ('Passbolt', 'Open-source password manager for teams, popular with public and regulated organizations.')]

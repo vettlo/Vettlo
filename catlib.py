@@ -338,7 +338,7 @@ def explainer_sections(slug, only_what=False):
             summary.append("Free for small teams, with paid per-user rates that weren't shown on the pricing page we checked: " + ", ".join(f"{n} ({_lc(p)})" for n, p in freeup) + ".")
         if onreq:
             summary.append(f"No published price: {', '.join(onreq)}.")
-        out += (f'<section id="pricing" class="prose"><h2>How much {pr["plural"].lower().replace("crm", "CRM").replace("b2b", "B2B").replace("hris", "HRIS").replace("itsm", "ITSM").replace("ci/cd", "CI/CD").replace("ai customer", "AI customer")} cost{"" if pr["plural"].endswith("s") and not pr["plural"].endswith("Software") else "s"}</h2><p>{" ".join(summary)}</p>'
+        out += (f'<section id="pricing" class="prose"><h2>How much {pr["plural"].lower().replace("crm", "CRM").replace("b2b", "B2B").replace("hris", "HRIS").replace("itsm", "ITSM").replace("ci/cd", "CI/CD").replace("ai customer", "AI customer").replace("mdm", "MDM")} cost{"" if pr["plural"].endswith("s") and not pr["plural"].endswith("Software") else "s"}</h2><p>{" ".join(summary)}</p>'
                 f'<ul>{lis}</ul><p class="small muted">Entry prices from each vendor\'s pricing page, as shown in the comparison table above.</p></section>')
     if pr and pr.get("others"):
         # entries: (name, what it is) or, once verified on the vendor's own site,
@@ -848,7 +848,7 @@ def _reasons_phrase(reasons):
 
 def _units_sentence(rows):
     notes = " ".join((nt or "") + " " + (p or "") for _, p, nt, _, _ in rows).lower()
-    kinds = [w for k, w in (("per user", "per user"), ("per seat", "per seat"), ("per agent", "per agent"), ("per employee", "per employee"),
+    kinds = [w for k, w in (("per user", "per user"), ("per seat", "per seat"), ("per agent", "per agent"), ("per employee", "per employee"), ("per device", "per device"),
                             ("contact", "by contact count"), ("per month", "")) if k in notes and w]
     kinds = list(dict.fromkeys(kinds))
     if len(kinds) >= 2:
