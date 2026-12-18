@@ -341,7 +341,7 @@
     renderAdmin();
   }
   async function renderAdmin() {
-    const d = await api("/api/admin/overview");
+    const [d, ai] = await Promise.all([api("/api/admin/overview"), api("/api/admin/ai?days=30").catch(() => ({}))]);
     const D = (iso) => iso ? iso.slice(0, 10) : "";
     const toolOpts = (slug, cur) => `<option value="">Not on our list</option>` + ((CATS.find((c) => c.slug === slug) || {}).tools || []).map((t) => `<option value="${esc(t.id)}" ${t.id === cur ? "selected" : ""}>${esc(t.name)}</option>`).join("");
     const ptitle = (u) => esc((pageOf(u) || {}).title || u || "");
@@ -388,7 +388,12 @@
       <h2>Vendors</h2><div class="table-wrap"><table class="pt-table"><thead><tr><th>Company</th><th>Email</th><th>Website</th><th>Joined</th><th></th></tr></thead><tbody>
       ${d.vendors.map((v) => `<tr data-vid="${v.id}"><td>${esc(v.company || "")}</td><td><input name="vemail" type="email" value="${esc(v.email)}"></td><td>${esc(v.website || "")}</td><td>${D(v.created_at)}</td><td><button class="btn ghost small" data-vact="email">Save email</button></td></tr>`).join("")}</tbody></table></div>
       <h2>Sponsor traffic, last 30 days</h2><div class="table-wrap"><table class="pt-table"><thead><tr><th>Day</th><th>Impressions</th><th>Visits</th></tr></thead><tbody>
-      ${d.stats.map((c) => `<tr><td>${c.day}</td><td>${c.impressions}</td><td>${c.clicks}</td></tr>`).join("") || `<tr><td colspan="3" class="muted">No data yet.</td></tr>`}</tbody></table></div>`;
+      ${d.stats.map((c) => `<tr><td>${c.day}</td><td>${c.impressions}</td><td>${c.clicks}</td></tr>`).join("") || `<tr><td colspan="3" class="muted">No data yet.</td></tr>`}</tbody></table></div>
+      <h2>AI visibility, last 30 days</h2><p class="muted small">Answer fetches: an AI assistant (ChatGPT, Perplexity, Claude and others) read the page live to answer someone's question, the closest measurable sign of a citation. AI visits: people who arrived from an AI assistant. Index: AI search crawlers. Training: AI training crawlers. Counted since Dec 18, 2026.</p>
+      <div class="table-wrap"><table class="pt-table"><thead><tr><th>Source</th><th>Type</th><th>Count</th></tr></thead><tbody>
+      ${(ai.totals || []).map((r) => `<tr><td>${esc(r.source)}</td><td>${esc(r.kind)}</td><td>${r.n}</td></tr>`).join("") || `<tr><td colspan="3" class="muted">No AI activity recorded yet.</td></tr>`}</tbody></table></div>
+      <div class="table-wrap"><table class="pt-table"><thead><tr><th>Page</th><th>Answer fetches</th><th>AI visits</th><th>Index</th><th>Training</th></tr></thead><tbody>
+      ${(ai.pages || []).map((r) => `<tr><td>${esc(r.path)}</td><td>${r.answer}</td><td>${r.visit}</td><td>${r.idx}</td><td>${r.train}</td></tr>`).join("") || `<tr><td colspan="5" class="muted">No AI activity recorded yet.</td></tr>`}</tbody></table></div>`;
     labelTables($("#pt-view"));
     const post = async (url, body) => { const r = await api(url, { method: "POST", body }); toast(r.ok ? "Saved." : r.error, !r.ok); renderAdmin(); };
     document.querySelectorAll("[data-act]").forEach((b) => b.addEventListener("click", () => { const tr = b.closest("tr, .pt-req");

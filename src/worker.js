@@ -2,7 +2,7 @@
 // Mail goes through Cloudflare Email Routing's send_email binding to the verified
 // address stored in the FORM_TO variable (set in the Cloudflare dashboard, not in this repo).
 import { EmailMessage } from "cloudflare:email";
-import { handlePortalApi, handleGo, handleCheckoutPage, placeOnShortlist, warmSponsors, rateLimited, billingDaily } from "./portal.js";
+import { handlePortalApi, handleGo, handleCheckoutPage, placeOnShortlist, warmSponsors, rateLimited, billingDaily, trackAi } from "./portal.js";
 
 // Same security headers as public/_headers, added to everything the Worker returns (API, redirects, shortlist pages).
 const SECURITY = {
@@ -126,6 +126,7 @@ async function route(request, env, ctx) {
       const to = (await redirects(env, request))[url.pathname.endsWith("/") ? url.pathname : url.pathname + "/"];
       if (to) return new Response(null, { status: 301, headers: { location: new URL(to, url).toString() + url.search, "cache-control": "public, max-age=86400" } });
     }
+    try { trackAi(request, env, ctx, res.status); } catch (e) {}
     if (tools) {
       try { return await placeOnShortlist(request, env, res, ctx); } catch (e) { return res; }
     }

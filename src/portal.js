@@ -65,6 +65,7 @@ const SCHEMA = [
   `CREATE TABLE IF NOT EXISTS billing (vendor_id INTEGER PRIMARY KEY, name TEXT, surname TEXT, phone TEXT, tax_id TEXT, address TEXT, city TEXT, country TEXT, zip TEXT, updated_at TEXT)`,
   `CREATE TABLE IF NOT EXISTS pay_sessions (token TEXT PRIMARY KEY, invoice_id INTEGER NOT NULL, vendor_id INTEGER NOT NULL, created_at TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS impressions (listing_id INTEGER NOT NULL, day TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (listing_id, day))`,
+  `CREATE TABLE IF NOT EXISTS ai_hits (day TEXT NOT NULL, path TEXT NOT NULL, source TEXT NOT NULL, kind TEXT NOT NULL, n INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (day, path, source, kind))`,
   `CREATE TABLE IF NOT EXISTS iyzico_refs (key TEXT PRIMARY KEY, ref TEXT NOT NULL, created_at TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS pay_forms (token TEXT PRIMARY KEY, invoice_id INTEGER NOT NULL, vendor_id INTEGER NOT NULL, html TEXT NOT NULL, created_at TEXT NOT NULL)`,
   `CREATE TABLE IF NOT EXISTS hits (key TEXT NOT NULL, ts TEXT NOT NULL)`,
@@ -488,11 +489,61 @@ async function vendorApi(request, env, vendor, path) {
   return null;
 }
 
+// ---------- AI visibility: AI assistants fetching a page to answer a user (closest measurable proxy for a citation),
+// AI search indexers, AI training crawlers, and visitors who arrive from an AI assistant (referrer or utm_source).
+const AI_BOTS = [
+  // [user-agent token, source, kind]  answer = live fetch for a user's question; index = AI search index; train = training crawl
+  ["ChatGPT-User", "ChatGPT", "answer"], ["OAI-SearchBot", "ChatGPT", "index"], ["GPTBot", "OpenAI", "train"],
+  ["Perplexity-User", "Perplexity", "answer"], ["PerplexityBot", "Perplexity", "index"],
+  ["Claude-User", "Claude", "answer"], ["Claude-SearchBot", "Claude", "index"], ["ClaudeBot", "Anthropic", "train"],
+  ["MistralAI-User", "Mistral", "answer"], ["DuckAssistBot", "DuckDuckGo", "answer"], ["Google-CloudVertexBot", "Google", "answer"],
+  ["Meta-ExternalFetcher", "Meta AI", "answer"], ["Meta-ExternalAgent", "Meta AI", "train"], ["Applebot-Extended", "Apple", "train"],
+  ["Amazonbot", "Amazon", "train"], ["Bytespider", "ByteDance", "train"], ["CCBot", "Common Crawl", "train"], ["cohere-ai", "Cohere", "train"],
+];
+const AI_REFERRERS = [
+  [/(^|\.)chatgpt\.com$|(^|\.)chat\.openai\.com$/, "ChatGPT"], [/(^|\.)perplexity\.ai$/, "Perplexity"], [/^gemini\.google\.com$/, "Gemini"],
+  [/^copilot\.microsoft\.com$/, "Copilot"], [/(^|\.)claude\.ai$/, "Claude"], [/(^|\.)you\.com$/, "You.com"], [/(^|\.)phind\.com$/, "Phind"],
+  [/^chat\.deepseek\.com$/, "DeepSeek"], [/(^|\.)meta\.ai$/, "Meta AI"], [/^chat\.mistral\.ai$/, "Mistral"],
+];
+const AI_UTM = { "chatgpt.com": "ChatGPT", "perplexity": "Perplexity", "perplexity.ai": "Perplexity", "copilot.com": "Copilot", "gemini": "Gemini", "claude.ai": "Claude" };
+export function classifyAi(request) {
+  const ua = request.headers.get("user-agent") || "";
+  for (const [tok, source, kind] of AI_BOTS) if (ua.includes(tok)) return { source, kind };
+  let ref = "";
+  try { ref = new URL(request.headers.get("referer") || "").hostname.toLowerCase(); } catch {}
+  if (ref) for (const [re, source] of AI_REFERRERS) if (re.test(ref)) return { source, kind: "visit" };
+  const utm = (new URL(request.url).searchParams.get("utm_source") || "").toLowerCase();
+  if (AI_UTM[utm]) return { source: AI_UTM[utm], kind: "visit" };
+  return null;
+}
+export function trackAi(request, env, ctx, status) {
+  if (!env.DB || request.method !== "GET" || status >= 400) return;
+  const url = new URL(request.url);
+  if (/\.(css|js|png|jpe?g|svg|webp|ico|json|xml|woff2?)$/i.test(url.pathname) && url.pathname !== "/llms.txt") return;
+  const hit = classifyAi(request);
+  if (!hit) return;
+  const day = new Date().toISOString().slice(0, 10);
+  const ins = () => env.DB.prepare("INSERT INTO ai_hits (day, path, source, kind, n) VALUES (?, ?, ?, ?, 1) ON CONFLICT(day, path, source, kind) DO UPDATE SET n = n + 1")
+    .bind(day, url.pathname.slice(0, 200), hit.source, hit.kind).run();
+  ctx.waitUntil(ins().catch(async () => {  // table not created yet (schema runs on first portal call): create it and retry once
+    try { await env.DB.prepare(SCHEMA.find((q) => q.includes("ai_hits"))).run(); await ins(); } catch {}
+  }));
+}
+
 // ---------- admin API
 async function adminApi(request, env, vendor, path) {
   if (!vendor.is_admin) return json({ ok: false, error: "Forbidden." }, 403);
   const method = request.method;
   const body = method === "GET" ? {} : await request.json().catch(() => ({}));
+  if (path === "/api/admin/ai") {
+    const days = Math.min(Math.max(parseInt(new URL(request.url).searchParams.get("days") || "30", 10) || 30, 1), 365);
+    const since = new Date(Date.now() - days * 864e5).toISOString().slice(0, 10);
+    const q = async (sql, ...b) => (await env.DB.prepare(sql).bind(...b).all()).results;
+    return json({ ok: true, days, since,
+      totals: await q("SELECT kind, source, SUM(n) AS n FROM ai_hits WHERE day >= ? GROUP BY kind, source ORDER BY n DESC", since),
+      pages: await q("SELECT path, SUM(CASE WHEN kind = 'answer' THEN n ELSE 0 END) AS answer, SUM(CASE WHEN kind = 'visit' THEN n ELSE 0 END) AS visit, SUM(CASE WHEN kind = 'index' THEN n ELSE 0 END) AS idx, SUM(CASE WHEN kind = 'train' THEN n ELSE 0 END) AS train FROM ai_hits WHERE day >= ? GROUP BY path ORDER BY answer DESC, visit DESC, idx DESC LIMIT 200", since),
+      daily: await q("SELECT day, kind, SUM(n) AS n FROM ai_hits WHERE day >= ? GROUP BY day, kind ORDER BY day DESC", since) });
+  }
   if (path === "/api/admin/overview") {
     const q = async (sql, ...b) => (await env.DB.prepare(sql).bind(...b).all()).results;
     return json({ ok: true, now: now(),
