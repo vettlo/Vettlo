@@ -4087,5 +4087,277 @@
       "Extra API capacity costs $200 a month per 100 additional requests a minute, on every plan.",
       "Wire transfer or ACH is available only on annual plans with a total contract value over $12,000, and an onboarding package is required for contracts over $25,000."
     ]
+  },
+  "Tidio": {
+    "checked": "2026-12-18",
+    "source": [
+      "Tidio pricing",
+      "https://www.tidio.com/pricing"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0",
+        "50 human conversations a month, 100 Flows visitors a month, a one-time 50 Lyro AI conversations that don't renew, up to 10 agent seats"
+      ],
+      [
+        "Starter",
+        "$33/mo billed monthly or $390/yr billed annually",
+        "50 AI + human conversations a month, up to 10 agent seats, live chat, ticketing, social channels, live visitors list, operating hours, basic analytics, Lyro for chat and email, product recommendations, 5 Lyro Guidance instructions, 3 Lyro Smart Actions + 3 MCP tools"
+      ],
+      [
+        "Growth",
+        "From $63/mo billed monthly or from $750/yr billed annually (100 conversations)",
+        "100 to 1,000 AI + human conversations a month, up to 10 agent seats, advanced analytics, automatic routing and ticketing workflows, quick replies with macros, user permissions, native Shopify actions, live typing preview, viewed pages history, 5 Lyro Smart Actions + 5 MCP tools"
+      ],
+      [
+        "Plus",
+        "From $300/mo + monthly usage",
+        "Custom conversation volume (needed above 1,000 a month), custom seats and limits, discounted usage rates, departments, multiproject, custom branding, a dedicated Success Manager, premium support, 10 Lyro Guidance instructions, 10 Smart Actions + 10 MCP tools"
+      ],
+      [
+        "Premium",
+        "Pricing on request",
+        "Custom analytics, SSO, super admin role, compliance, mobile SDK, a dedicated services team; from 3,000 Lyro conversations, a guaranteed 50% Lyro resolution rate and pay-per-resolution billing by agreement"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Live chat",
+        "Free (50 human conversations a month)"
+      ],
+      [
+        "Lyro AI agent (renewing quota)",
+        "Starter"
+      ],
+      [
+        "Operating hours and live visitors list",
+        "Starter"
+      ],
+      [
+        "Automatic routing and assignment",
+        "Growth"
+      ],
+      [
+        "Quick replies with macros",
+        "Growth"
+      ],
+      [
+        "User permissions and advanced analytics",
+        "Growth"
+      ],
+      [
+        "Native Shopify actions",
+        "Growth"
+      ],
+      [
+        "Custom branding",
+        "Plus (or the No Tidio branding add-on at $20/mo)"
+      ],
+      [
+        "Dedicated Success Manager",
+        "Plus"
+      ],
+      [
+        "SSO and compliance",
+        "Premium"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Starter",
+        "Growth",
+        "Plus"
+      ],
+      "rows": [
+        [
+          "AI + human conversations a month",
+          "50 human (plus a one-time 50 Lyro)",
+          "50",
+          "100 to 1,000",
+          "Custom (above 1,000)"
+        ],
+        [
+          "Agent seats",
+          "Up to 10",
+          "Up to 10",
+          "Up to 10",
+          "Custom"
+        ],
+        [
+          "Flows visitors a month included",
+          "100",
+          "100",
+          "100",
+          "Not stated"
+        ],
+        [
+          "Lyro Smart Actions + MCP tools",
+          "Not stated",
+          "3 + 3",
+          "5 + 5",
+          "10 + 10"
+        ],
+        [
+          "Lyro Guidance instructions",
+          "Not stated",
+          "5",
+          "Not stated",
+          "10"
+        ],
+        [
+          "Cost per month, monthly billing",
+          "$0",
+          "$33",
+          "From $63",
+          "From $300 + usage"
+        ],
+        [
+          "Cost per year, annual billing",
+          "$0",
+          "$390",
+          "From $750",
+          "Not stated"
+        ]
+      ]
+    },
+    "notes": [
+      "A conversation counts once your team or Lyro replies in it, however many messages it has; visitor-only messages and spam don't count. Live chat, email, Messenger, Instagram and WhatsApp share one quota, and voice has its own.",
+      "Every paid plan has a 7-day free trial with Growth features and Lyro AI, no credit card needed; afterward the account moves to the Free plan unless you pick a paid one.",
+      "Quotas come in steps of 50, 100, 200, 300, 500, 750 and 1,000 conversations a month. With automatic upgrades on, a quota moves to the next step at 95% use and you pay that step's price.",
+      "Add-ons: Flows from $24/mo (2,000 visitors reached), Inbox AI from $8/mo, Help Center $10/mo, Voice $16/mo for 20 voice conversations (US, Canada, Australia and UK) and No Tidio branding $20/mo.",
+      "Annual billing gives 2 months free on Starter, Growth and the Flows, Inbox AI and Voice add-ons; bank transfer is available only on Plus and Premium."
+    ]
+  },
+  "RUN Powered by ADP": {
+    "checked": "2026-12-18",
+    "source": [
+      "RUN Powered by ADP payroll packages",
+      "https://www.adp.com/what-we-offer/payroll/payroll-for-1-49-employees/payroll-packages"
+    ],
+    "plans": [
+      [
+        "Essential",
+        "Pricing on request",
+        "Payroll processing, direct deposit, tax filing, W-2 and 1099 processing, new-hire reporting, multi-state and multi-company payroll, general ledger interface, reporting, new hire onboarding, employee access and 24/7 support"
+      ],
+      [
+        "Enhanced",
+        "Pricing on request",
+        "Everything in Essential plus check signing, state unemployment insurance (SUI) management, garnishment payment service, job costing, labor law poster compliance, ZipRecruiter job posting and electronic Form I-9"
+      ],
+      [
+        "Complete",
+        "Pricing on request",
+        "Everything in Enhanced plus HR HelpDesk with live HR support, employee handbook wizard, salary benchmarks, HR forms and documents, HR training and toolkits, and two rotating ZipRecruiter job slots"
+      ],
+      [
+        "HR Pro",
+        "Pricing on request",
+        "Everything in Complete plus applicant tracking powered by CareerPlug, a learning management system with 80+ courses, sexual harassment prevention training and legal assistance from Upnetic Legal Services"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Multi-state and multi-company payroll",
+        "Essential"
+      ],
+      [
+        "Tax filing, W-2s and 1099s",
+        "Essential"
+      ],
+      [
+        "State unemployment insurance management",
+        "Enhanced"
+      ],
+      [
+        "Job costing",
+        "Enhanced"
+      ],
+      [
+        "Labor law poster compliance",
+        "Enhanced"
+      ],
+      [
+        "Electronic Form I-9",
+        "Enhanced"
+      ],
+      [
+        "HR HelpDesk (live HR support)",
+        "Complete"
+      ],
+      [
+        "Employee handbook wizard and salary benchmarks",
+        "Complete"
+      ],
+      [
+        "Applicant tracking (CareerPlug)",
+        "HR Pro"
+      ],
+      [
+        "Legal assistance (Upnetic Legal Services)",
+        "HR Pro"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Essential",
+        "Enhanced",
+        "Complete",
+        "HR Pro"
+      ],
+      "rows": [
+        [
+          "Company size ADP lists",
+          "1 to 49 employees",
+          "1 to 49 employees",
+          "1 to 49 employees",
+          "1 to 49 employees"
+        ],
+        [
+          "Published price",
+          "None (Get pricing)",
+          "None (Get pricing)",
+          "None (Get pricing)",
+          "None (Get pricing)"
+        ],
+        [
+          "ZipRecruiter job posting",
+          "Not included",
+          "Included",
+          "Two rotating job slots",
+          "Included"
+        ],
+        [
+          "HR training",
+          "Not included",
+          "Not included",
+          "HR training and toolkits",
+          "LMS with 80+ courses"
+        ],
+        [
+          "Live HR support",
+          "Not included",
+          "Not included",
+          "Included",
+          "Included"
+        ],
+        [
+          "Legal assistance",
+          "Not included",
+          "Not included",
+          "Not included",
+          "Included"
+        ]
+      ]
+    },
+    "notes": [
+      "ADP shows no RUN prices; every package has a Get pricing button. On Dec 18, 2026 the packages page advertised up to 6 months free for businesses that switch payroll and HR by December 24.",
+      "No long-term contract is required and you can cancel at any time, per the packages page.",
+      "Extra fees ADP lists: off-schedule payroll runs (rising with frequency), contractor payments (a monthly base price plus a per-contractor fee), year-end tax filings, and possible county or state fees for background checks.",
+      "Time and attendance, 401(k) and other retirement plans (connected through SMARTSync), and workers' compensation and health insurance through ADP's insurance affiliate are add-on services.",
+      "Phone support is listed as 24/7; live chat runs Monday to Friday, 7:30 a.m. to 10 p.m. ET; RUN has employer and employee mobile apps."
+    ]
   }
 }

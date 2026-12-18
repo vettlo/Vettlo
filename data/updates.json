@@ -195,19 +195,19 @@
     "note": "Re-verified Mailchimp's and Brevo's plan prices, free plans, seats, send limits and trials on vendor pages: no price changes (Mailchimp still $13 and $20 for 12 months on Essentials and Standard; Brevo $9 Starter and $18 Standard). Refreshed G2 review counts (Mailchimp 13,004, Brevo 2,783; ratings unchanged)."
   },
   "/tools/best-password-managers-for-business/": {
-    "updated": "2026-12-11",
-    "checked": "2026-11-10",
-    "note": "LastPass Teams is now $4.25 a user a month billed annually (was $4), per LastPass's own plan comparison, so 10 users cost $510 a year; other prices unchanged since the Nov 10 check."
+    "updated": "2026-12-18",
+    "checked": "2026-12-18",
+    "note": "Re-checked all six vendors' pricing pages on Dec 18, 2026: no price changes (Keeper, Dashlane and LastPass Business still don't show prices there); added that 1Password's Teams Starter Pack can take up to 10 extra seats at $4.99 each a month, and refreshed G2 review counts."
   },
   "/tools/best-lastpass-alternatives/": {
-    "updated": "2026-12-11",
-    "checked": "2026-11-10",
-    "note": "LastPass Teams is now $4.25 a user a month billed annually (was $4), per LastPass's own plan comparison, so 10 users cost $510 a year; other prices unchanged since the Nov 10 check."
+    "updated": "2026-12-18",
+    "checked": "2026-12-18",
+    "note": "Re-checked all six vendors' pricing pages on Dec 18, 2026: no price changes (Keeper, Dashlane and LastPass Business still don't show prices there); added that 1Password's Teams Starter Pack can take up to 10 extra seats at $4.99 each a month, and refreshed G2 review counts."
   },
   "/compare/1password-vs-bitwarden/": {
-    "updated": "2026-11-10",
-    "checked": "2026-11-10",
-    "note": "Re-verified 1Password and Bitwarden plan prices, SSO/provisioning placement and trials on vendor pricing pages (no changes) and refreshed G2 review counts."
+    "updated": "2026-12-18",
+    "checked": "2026-12-18",
+    "note": "Re-checked 1Password and Bitwarden pricing pages on Dec 18, 2026 (no price changes) and refreshed G2 review counts: Bitwarden 1,543, 1Password 1,832."
   },
   "/tools/best-monday-alternatives/": {
     "updated": "2026-11-30",
@@ -603,5 +603,15 @@
     "updated": "2026-12-17",
     "checked": "2026-12-17",
     "note": "First published: seven MDM tools compared, with per-device and per-user prices, minimums and plan features taken from each vendor's own pricing pages and G2 ratings checked on Dec 17, 2026."
+  },
+  "/tools/tidio-review/": {
+    "updated": "2026-12-18",
+    "checked": "2026-12-18",
+    "note": "Added Tidio's Free, Starter, Growth, Plus and Premium plans with monthly and annual prices, the first plan for 10 features, conversation, seat and Lyro limits per plan, and add-on prices, from Tidio's own pricing page and help center."
+  },
+  "/tools/run-powered-by-adp-review/": {
+    "updated": "2026-12-18",
+    "checked": "2026-12-18",
+    "note": "Added what each RUN Powered by ADP package (Essential, Enhanced, Complete, HR Pro) includes, the first package for 10 features, extra fees and add-on services ADP lists, from ADP's own package comparison and RUN help pages; ADP still publishes no prices."
   }
 }
