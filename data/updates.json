@@ -100,14 +100,14 @@
     "note": "Re-verified all 7 platforms on vendor pricing pages and G2 on Dec 17, 2026: prices and plans unchanged (Apollo.io Basic $49/seat, Reply.io Email Volume $49/user, lemlist Email $55, Instantly Growth $37.60, Mixmax $29); G2 review counts refreshed (lemlist 2,656 → 2,947), ratings unchanged."
   },
   "/tools/best-project-management-software/": {
-    "updated": "2026-11-30",
-    "checked": "2026-11-30",
-    "note": "Added Lark after checking its plans, automation limits and table row caps on Lark's pricing page."
+    "updated": "2026-12-19",
+    "checked": "2026-12-19",
+    "note": "Re-verified Asana, ClickUp, monday.com, Smartsheet, Wrike, Trello and Basecamp plans on vendor pages on Dec 19, 2026: no price or plan changes. G2 review counts refreshed (ratings unchanged), e.g. ClickUp 16,387 and monday.com 18,047. Lark's plans page couldn't be read, so its Nov 30 prices stand."
   },
   "/tools/best-asana-alternatives/": {
-    "updated": "2026-11-10",
-    "checked": "2026-11-10",
-    "note": "Re-verified prices, plans, seat limits and trials for all 7 tools on vendor pricing pages (no price changes) and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-12-19",
+    "checked": "2026-12-19",
+    "note": "Re-verified Asana, ClickUp, monday.com, Smartsheet, Wrike and Trello prices, seat limits, automation caps and trials on vendor pages on Dec 19, 2026 (no price changes) and refreshed G2 review counts (ratings unchanged)."
   },
   "/tools/best-accounting-software/": {
     "updated": "2026-11-12",
@@ -150,9 +150,9 @@
     "note": "Re-verified ZoomInfo's sales editions (Professional, Copilot Advanced, Copilot Enterprise), quote-based pricing and features on zoominfo.com/pricing (no changes); Apollo.io's $49, $79 and $119 plan prices and 3-seat Organization minimum confirmed via Apollo's own plan guide (its pricing page couldn't be read). Refreshed G2 review counts (Apollo.io 9,859 to 9,863, ZoomInfo 9,228 to 9,240; ratings unchanged)."
   },
   "/compare/asana-vs-monday/": {
-    "updated": "2026-11-10",
-    "checked": "2026-11-10",
-    "note": "Re-verified Asana and monday.com plan prices, seat minimums, automation limits and trials on vendor pricing pages (no changes) and refreshed G2 review counts."
+    "updated": "2026-12-19",
+    "checked": "2026-12-19",
+    "note": "Re-verified Asana and monday.com prices, the 3-seat minimum, automation caps (250 on Standard, 25,000 on Pro) and trials on Dec 19, 2026: no changes. G2 review counts refreshed."
   },
   "/compare/zendesk-vs-freshdesk/": {
     "updated": "2026-11-19",
@@ -215,9 +215,9 @@
     "note": "Added Lark as a sixth alternative, with its free-plan automation allowance and table row limits."
   },
   "/compare/clickup-vs-asana/": {
-    "updated": "2026-11-10",
-    "checked": "2026-11-10",
-    "note": "Re-verified ClickUp and Asana plan prices on vendor pricing pages (no changes) and refreshed G2 review counts."
+    "updated": "2026-12-19",
+    "checked": "2026-12-19",
+    "note": "Re-verified ClickUp and Asana prices, automation actions, AI allowances and whiteboard limits on vendor pricing pages on Dec 19, 2026: no changes. G2 review counts refreshed."
   },
   "/tools/best-marketing-automation-software/": {
     "updated": "2026-11-18",
@@ -315,14 +315,14 @@
     "note": "Re-verified prices, plans and trials for all 7 BI tools on vendor pricing pages (no price changes: Power BI Pro $14 and Premium Per User $24, Tableau Creator $75/Explorer $42/Viewer $15, Qlik Starter $300, Metabase Starter $100, Data Studio Pro $9; Domo still quote-only; Zoho Analytics' pricing page shows no dollar figures, so its prices are unchanged and last fully confirmed Nov 3) and refreshed G2 review counts (ratings unchanged; Power BI 1,662 to 1,671, Tableau 4,235 to 4,237)."
   },
   "/tools/best-e-signature-software/": {
-    "updated": "2026-11-22",
+    "updated": "2026-12-19",
     "checked": "2026-11-22",
-    "note": "Re-verified Docusign, Adobe, SignWell and Dropbox Sign on vendor pricing pages: Dropbox Sign's yearly prices corrected to $10.05/mo Essentials and $17.50/user Standard (price & value score 3.5 to 4); Docusign's SMS bonus is now on Standard only; Adobe's trial wording updated. PandaDoc and signNow pages couldn't be read (unchanged). G2 review counts refreshed (ratings unchanged)."
+    "note": "Adobe's free trial is now described as a trial of Acrobat Pro for teams (up to 10 licenses), as Adobe's pricing page lists no trial for Acrobat Standard (checked Dec 19, 2026). Other prices were last verified on Nov 22, 2026."
   },
   "/tools/best-docusign-alternatives/": {
-    "updated": "2026-11-22",
+    "updated": "2026-12-19",
     "checked": "2026-11-22",
-    "note": "Re-verified Docusign, Adobe, SignWell and Dropbox Sign on vendor pricing pages: Dropbox Sign's yearly prices corrected to $10.05/mo Essentials and $17.50/user Standard (price & value score 3.5 to 4); Docusign's SMS bonus is now on Standard only; Adobe's trial wording updated. PandaDoc and signNow pages couldn't be read (unchanged). G2 review counts refreshed (ratings unchanged)."
+    "note": "Adobe's free trial is now described as a trial of Acrobat Pro for teams (up to 10 licenses), as Adobe's pricing page lists no trial for Acrobat Standard (checked Dec 19, 2026). Other prices were last verified on Nov 22, 2026."
   },
   "/tools/best-live-chat-software/": {
     "updated": "2026-11-27",
@@ -613,5 +613,20 @@
     "updated": "2026-12-18",
     "checked": "2026-12-18",
     "note": "Added what each RUN Powered by ADP package (Essential, Enhanced, Complete, HR Pro) includes, the first package for 10 features, extra fees and add-on services ADP lists, from ADP's own package comparison and RUN help pages; ADP still publishes no prices."
+  },
+  "/compare/notion-vs-slab/": {
+    "updated": "2026-12-19",
+    "checked": "2026-12-19",
+    "note": "Re-verified Notion ($10 Plus, $20 Business per seat) and Slab ($6.67 Startup, $12.50 Business per user, billed annually) on Dec 19, 2026: no price changes. Notion's G2 count updated to 14,058 reviews."
+  },
+  "/tools/adobe-acrobat-sign-review/": {
+    "updated": "2026-12-19",
+    "checked": "2026-12-19",
+    "note": "Added Adobe's four business plans with monthly and prepaid prices per license, the first plan for 10 e-signature and PDF features, yearly costs for 5 and 10 licenses, and trial and cancellation terms, from Adobe's own pricing page."
+  },
+  "/tools/fin-by-intercom-review/": {
+    "updated": "2026-12-19",
+    "checked": "2026-12-19",
+    "note": "Added Fin's pricing options on another help desk or with Intercom Essential, Advanced and Expert, what counts as a billable outcome, seat and minimum costs, a 500-outcome cost example, and add-on prices, from Fin's and Intercom's own pricing pages."
   }
 }

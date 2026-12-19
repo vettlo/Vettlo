@@ -4359,5 +4359,266 @@
       "Time and attendance, 401(k) and other retirement plans (connected through SMARTSync), and workers' compensation and health insurance through ADP's insurance affiliate are add-on services.",
       "Phone support is listed as 24/7; live chat runs Monday to Friday, 7:30 a.m. to 10 p.m. ET; RUN has employer and employee mobile apps."
     ]
+  },
+  "Adobe Acrobat Sign": {
+    "checked": "2026-12-19",
+    "source": [
+      "Adobe Acrobat plans and pricing for business",
+      "https://www.adobe.com/acrobat/business/pricing-plans.html"
+    ],
+    "plans": [
+      [
+        "Acrobat Standard for teams",
+        "$16.99/license/mo on an annual plan billed monthly, or $203.88/license/yr prepaid",
+        "Create, edit, convert, export and organize PDFs; collect e-signatures and track responses; fill, sign and password-protect PDFs; admin console; 24x7 support"
+      ],
+      [
+        "Acrobat Pro for teams",
+        "$23.99/license/mo on an annual plan billed monthly, or $287.88/license/yr prepaid",
+        "Everything in Standard plus 70+ advanced PDF features (compare, redaction, scan to editable PDF), web forms, bulk e-signature sending, reusable templates and brand customization"
+      ],
+      [
+        "Acrobat Studio for teams",
+        "$29.99/license/mo on an annual plan billed monthly, or $359.88/license/yr prepaid",
+        "Everything in Pro plus AI Assistant (edit, convert and compress with AI, summaries), PDF Spaces and Adobe Express Premium for marketing content"
+      ],
+      [
+        "Acrobat Sign Solutions",
+        "Contact sales",
+        "Enterprise e-signature with advanced signer authentication, integration with existing business systems, industry compliance certification and workflow automation"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Request e-signatures and track responses",
+        "Acrobat Standard for teams"
+      ],
+      [
+        "Admin console and 24x7 support",
+        "Acrobat Standard for teams"
+      ],
+      [
+        "Web forms",
+        "Acrobat Pro for teams"
+      ],
+      [
+        "Bulk e-signature sending",
+        "Acrobat Pro for teams"
+      ],
+      [
+        "Reusable e-signature templates",
+        "Acrobat Pro for teams"
+      ],
+      [
+        "Brand customization",
+        "Acrobat Pro for teams"
+      ],
+      [
+        "Redaction and PDF compare",
+        "Acrobat Pro for teams"
+      ],
+      [
+        "AI Assistant and PDF Spaces",
+        "Acrobat Studio for teams"
+      ],
+      [
+        "Advanced signer authentication",
+        "Acrobat Sign Solutions"
+      ],
+      [
+        "Industry compliance certification",
+        "Acrobat Sign Solutions"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Standard for teams",
+        "Pro for teams",
+        "Studio for teams"
+      ],
+      "rows": [
+        [
+          "Price per license, annual plan billed monthly",
+          "$16.99/mo",
+          "$23.99/mo",
+          "$29.99/mo"
+        ],
+        [
+          "Price per license, annual prepaid",
+          "$203.88/yr",
+          "$287.88/yr",
+          "$359.88/yr"
+        ],
+        [
+          "Yearly cost, 5 licenses (our calculation)",
+          "$1,019.40",
+          "$1,439.40",
+          "$1,799.40"
+        ],
+        [
+          "Yearly cost, 10 licenses (our calculation)",
+          "$2,038.80",
+          "$2,878.80",
+          "$3,598.80"
+        ],
+        [
+          "Free trial",
+          "Not listed",
+          "Up to 10 licenses",
+          "Up to 10 licenses"
+        ],
+        [
+          "Cancel after 14 days, billed monthly",
+          "Fee of half the remaining annual commitment",
+          "Fee of half the remaining annual commitment",
+          "Fee of half the remaining annual commitment"
+        ],
+        [
+          "Cancel after 14 days, prepaid",
+          "No refund",
+          "No refund",
+          "No refund"
+        ]
+      ]
+    },
+    "notes": [
+      "Teams plans are bought per license, with a selector from 1 to 10+ licenses; larger organizations are directed to Adobe sales for volume pricing.",
+      "Adobe says Acrobat Standard and Pro e-signature capabilities don't offer the same level of compliance as Acrobat Sign Solutions, which is priced by quote.",
+      "Acrobat Express for teams ($11.99 a license a month regularly, shown at $8.26 on an annual plan billed monthly) lists basic PDF tools and AI Assistant but not collecting e-signatures.",
+      "The pricing page doesn't state a trial length, e-signature transaction limits, SSO or API access for the teams plans.",
+      "Prices are Adobe's US list prices before tax."
+    ]
+  },
+  "Fin by Intercom": {
+    "checked": "2026-12-19",
+    "source": [
+      "Fin AI Agent pricing",
+      "https://fin.ai/pricing"
+    ],
+    "plans": [
+      [
+        "Fin on your current help desk",
+        "$0.99 per outcome, $49/mo minimum that includes 50 outcomes",
+        "Fin on Zendesk, Salesforce, Freshdesk, HubSpot or another help desk; no seat costs and no setup or integration fees"
+      ],
+      [
+        "Fin with Intercom Essential",
+        "$0.99 per outcome plus $19 per seat/mo billed annually (shown down from $29 for new customers)",
+        "Fin, Messenger live chat, shared inbox and ticketing, pre-built reports, public help center, SSO and identity management"
+      ],
+      [
+        "Fin with Intercom Advanced",
+        "$0.99 per outcome plus $85 per seat/mo billed annually",
+        "Everything in Essential plus the workflow automation builder, multiple team inboxes, round robin assignment, a private and multilingual help center and 20 free Lite seats"
+      ],
+      [
+        "Fin with Intercom Expert",
+        "$0.99 per outcome plus $132 per seat/mo billed annually",
+        "Everything in Advanced plus workload management, HIPAA support, SLAs, multibrand Messenger and help center and 50 free Lite seats"
+      ],
+      [
+        "Fin Voice",
+        "$1.99 per voice outcome",
+        "Fin answering phone calls, billed per voice outcome on top of the option above"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Fin AI Agent on chat and email",
+        "Fin on your current help desk ($49/mo minimum) or Intercom Essential"
+      ],
+      [
+        "Fin on a third-party help desk with no seat costs",
+        "Fin on your current help desk"
+      ],
+      [
+        "SSO and identity management",
+        "Intercom Essential"
+      ],
+      [
+        "Workflow automation builder",
+        "Intercom Advanced"
+      ],
+      [
+        "Private and multilingual help center",
+        "Intercom Advanced"
+      ],
+      [
+        "Free Lite seats",
+        "Intercom Advanced (20)"
+      ],
+      [
+        "HIPAA support",
+        "Intercom Expert"
+      ],
+      [
+        "Service level agreements (SLAs)",
+        "Intercom Expert"
+      ],
+      [
+        "Multibrand Messenger and help center",
+        "Intercom Expert"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Current help desk",
+        "Essential",
+        "Advanced",
+        "Expert"
+      ],
+      "rows": [
+        [
+          "Fin price per outcome (chat, email)",
+          "$0.99",
+          "$0.99",
+          "$0.99",
+          "$0.99"
+        ],
+        [
+          "Fin Voice per outcome",
+          "$1.99",
+          "$1.99",
+          "$1.99",
+          "$1.99"
+        ],
+        [
+          "Seat price, billed annually",
+          "No seat costs",
+          "$19",
+          "$85",
+          "$132"
+        ],
+        [
+          "Monthly minimum",
+          "$49, includes 50 outcomes",
+          "1 Full seat",
+          "1 Full seat",
+          "1 Full seat"
+        ],
+        [
+          "Free Lite seats",
+          "Not applicable",
+          "None listed",
+          "20",
+          "50"
+        ],
+        [
+          "Monthly cost at 500 outcomes and 2 seats (our calculation)",
+          "$495",
+          "$533",
+          "$665",
+          "$759"
+        ]
+      ]
+    },
+    "notes": [
+      "An outcome is counted when the customer confirms the issue is resolved, doesn't ask for more help after Fin's answer, or when Fin completes a Procedure, including a handoff. Fin charges at most one outcome per conversation.",
+      "Nothing is charged when Fin can't answer, fails to perform an action or the customer asks for a human, and the outcome is refunded if the conversation is reopened.",
+      "The 14-day free trial needs no credit card and includes all features, Fin and the add-ons.",
+      "Add-ons: Copilot $29 per teammate a month billed annually ($35 monthly), with 10 free Copilot conversations per agent a month; Pro from $100 per workspace a month; Proactive Support Plus $99 a month with 500 messages.",
+      "Fin's pricing estimator shows a default monthly spending limit of $1,000; its own example of 200 conversations at a 76% resolution rate comes to 152 outcomes ($150.48) plus one $19 seat, $169.48 a month.",
+      "Intercom's Early Stage program (under $10M raised and 15 or fewer employees) offers up to 93% off; it isn't available for Fin on a third-party help desk."
+    ]
   }
 }
