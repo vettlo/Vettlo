@@ -350,6 +350,13 @@
    "department": "HR & people",
    "note": "Employee and shift scheduling: shift templates, availability, shift swaps, labor-cost forecasting, team messaging. E.g. Deputy, When I Work, Homebase, 7shifts, Sling, Connecteam, Jibble. Head terms 'employee scheduling software' and 'shift scheduling software'. Distinct from time and attendance (clocking hours) and from on-call management (IT rotations).",
    "status": "todo"
+  },
+  {
+   "type": "category",
+   "slug": "best-error-tracking-software",
+   "department": "Engineering & DevOps",
+   "note": "Error tracking and application monitoring for developers: exception capture, stack traces, release health, alerting (e.g. Sentry, Rollbar, Bugsnag, Honeybadger, Raygun, LogBrew). Head term 'error tracking software'. Distinct intent from incident management and on-call. LogBrew (logbrew.co) asked to be considered on Dec 19, 2026; review it on the same criteria as the rest, no promise of inclusion.",
+   "status": "todo"
   }
  ],
  "guides": [
