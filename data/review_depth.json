@@ -4620,5 +4620,335 @@
       "Fin's pricing estimator shows a default monthly spending limit of $1,000; its own example of 200 conversations at a 76% resolution rate comes to 152 outcomes ($150.48) plus one $19 seat, $169.48 a month.",
       "Intercom's Early Stage program (under $10M raised and 15 or fewer employees) offers up to 93% off; it isn't available for Fin on a third-party help desk."
     ]
+  },
+  "Salesforce Marketing Cloud Account Engagement": {
+    "checked": "2026-12-20",
+    "source": [
+      "Marketing Cloud Account Engagement pricing",
+      "https://www.salesforce.com/marketing/b2b-automation/pricing/"
+    ],
+    "plans": [
+      [
+        "Growth+",
+        "$1,250 per org a month, billed annually",
+        "10,000 contacts, Marketing Cloud Next Growth Edition, Agentforce Campaign Creation, lead nurturing and scoring, 50 forms, 50 form handlers and 50 landing pages, 25,000 API calls a day"
+      ],
+      [
+        "Plus+",
+        "$2,750 per org a month, billed annually",
+        "10,000 contacts, Marketing Cloud Next Advanced Edition, AI-powered scoring, B2B Marketing Analytics with 5 licenses, unlimited forms and landing pages, 50,000 API calls a day"
+      ],
+      [
+        "Advanced+",
+        "$4,400 per org a month, billed annually",
+        "10,000 contacts, Marketing Cloud Next Advanced Edition, 2 business units, a dedicated IP address, 100,000 API calls a day"
+      ],
+      [
+        "Premium+",
+        "$15,000 per org a month, billed annually",
+        "75,000 contacts, Premier Success, 5 business units, 5 B2B Marketing Analytics Plus licenses, all capabilities included"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Lead nurturing and scoring",
+        "Growth+"
+      ],
+      [
+        "Agentforce Campaign Creation",
+        "Growth+"
+      ],
+      [
+        "AI-powered scoring",
+        "Plus+"
+      ],
+      [
+        "B2B Marketing Analytics (5 licenses)",
+        "Plus+"
+      ],
+      [
+        "Unlimited forms, form handlers and landing pages",
+        "Plus+"
+      ],
+      [
+        "External Activity API",
+        "Plus+ (50,000)"
+      ],
+      [
+        "Business units",
+        "Advanced+ (2)"
+      ],
+      [
+        "Dedicated IP address",
+        "Advanced+ (also shown as a $500-a-month add-on in the Plus+ column)"
+      ],
+      [
+        "B2B Marketing Analytics Plus included",
+        "Premium+ (5 licenses)"
+      ],
+      [
+        "Premier Success",
+        "Premium+"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Growth+",
+        "Plus+",
+        "Advanced+",
+        "Premium+"
+      ],
+      "rows": [
+        [
+          "Price per org a month, billed annually",
+          "$1,250",
+          "$2,750",
+          "$4,400",
+          "$15,000"
+        ],
+        [
+          "Yearly cost (our calculation)",
+          "$15,000",
+          "$33,000",
+          "$52,800",
+          "$180,000"
+        ],
+        [
+          "Contacts included",
+          "10,000",
+          "10,000",
+          "10,000",
+          "75,000"
+        ],
+        [
+          "Monthly cost at 30,000 contacts (our calculation, $100 per extra 10,000)",
+          "$1,450",
+          "$2,950",
+          "$4,600",
+          "$15,000"
+        ],
+        [
+          "Forms and form handlers",
+          "50 each",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Landing pages",
+          "50",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "API calls per day",
+          "25,000",
+          "50,000",
+          "100,000",
+          "100,000"
+        ],
+        [
+          "External Activity API",
+          "None listed",
+          "50,000",
+          "100,000",
+          "100,000"
+        ],
+        [
+          "B2B Marketing Analytics licenses",
+          "None listed",
+          "5",
+          "5",
+          "5"
+        ],
+        [
+          "Business units",
+          "None listed",
+          "None listed",
+          "2",
+          "5"
+        ]
+      ]
+    },
+    "notes": [
+      "Every edition is priced per org per month and needs an annual contract; Salesforce says the prices are for information and subject to change.",
+      "Add-ons listed: additional contacts $100 per 10,000 a month, B2B Marketing Analytics Plus $3,000 per user a month, Sales Emails and Alerts $50 per user a month, and Advanced Dynamic Content, Custom Object Integration and Advanced Email Analytics at $400 a month each.",
+      "SMS credits start at $10 per 1,000 (setup and a lease code purchase are required) and WhatsApp credits at $10 per 1,000.",
+      "Premier Success and a Developer Sandbox for Account Engagement are listed as add-ons without a published price.",
+      "The pricing page doesn't mention a free trial."
+    ]
+  },
+  "HubSpot Service Hub": {
+    "checked": "2026-12-20",
+    "source": [
+      "HubSpot Service Hub pricing",
+      "https://www.hubspot.com/pricing/service"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0",
+        "Up to 2 users, no credit card; 10 reporting dashboards, 3 canned snippets, 3 email templates, 1 meeting link; live chat shows HubSpot branding"
+      ],
+      [
+        "Starter",
+        "Starts at $7 per seat a month (also shown at $20; discounts for new customers only)",
+        "500 HubSpot Credits, 500 calling minutes and 1 phone number, 30 dashboards, 5,000 canned snippets, 10,000 email templates, live chat without HubSpot branding, email support"
+      ],
+      [
+        "Professional",
+        "Starts at $90 per seat a month (also shown at $100), plus $1,500 one-time onboarding",
+        "3,000 credits, 3,000 calling minutes, up to 3 numbers, 750 hours of call transcription a month, 1 knowledge base with 2,000 articles, feedback surveys, 500 macros, 5 playbooks, 75 dashboards, email and phone support"
+      ],
+      [
+        "Enterprise",
+        "Starts at $150 per seat a month, plus $3,500 one-time onboarding",
+        "5,000 credits, 12,000 calling minutes, up to 5 numbers, 1,500 transcription hours, 25 knowledge bases with 10,000 articles, conversation intelligence, 5,000 playbooks, 1,500 macros, 100 dashboards, up to 99 active chats"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Live chat without HubSpot branding",
+        "Starter"
+      ],
+      [
+        "Calling (500 minutes, 1 number)",
+        "Starter"
+      ],
+      [
+        "Knowledge base",
+        "Professional"
+      ],
+      [
+        "Customer feedback surveys (NPS, CES, CSAT)",
+        "Professional"
+      ],
+      [
+        "Macros",
+        "Professional"
+      ],
+      [
+        "Customer health scores",
+        "Professional"
+      ],
+      [
+        "Call transcription",
+        "Professional"
+      ],
+      [
+        "WhatsApp messages (1,000 a month)",
+        "Professional"
+      ],
+      [
+        "Conversation intelligence",
+        "Enterprise"
+      ],
+      [
+        "Custom events",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Starter",
+        "Professional",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Lowest seat price shown, per month",
+          "$0",
+          "$7",
+          "$90",
+          "$150"
+        ],
+        [
+          "One-time onboarding fee",
+          "None listed",
+          "None listed",
+          "$1,500",
+          "$3,500"
+        ],
+        [
+          "First-year cost for 5 seats (our calculation, lowest seat price plus onboarding)",
+          "Not available (2 users max)",
+          "$420",
+          "$6,900",
+          "$12,500"
+        ],
+        [
+          "HubSpot Credits a month",
+          "None listed",
+          "500",
+          "3,000",
+          "5,000"
+        ],
+        [
+          "Calling minutes",
+          "None listed",
+          "500",
+          "3,000",
+          "12,000"
+        ],
+        [
+          "Phone numbers",
+          "None listed",
+          "1",
+          "Up to 3",
+          "Up to 5"
+        ],
+        [
+          "Call transcription a month",
+          "None listed",
+          "None listed",
+          "750 hours",
+          "1,500 hours"
+        ],
+        [
+          "Knowledge base",
+          "None listed",
+          "None listed",
+          "1, with 2,000 articles",
+          "25, with 10,000 articles"
+        ],
+        [
+          "Reporting dashboards (50 reports each)",
+          "10",
+          "30",
+          "75",
+          "100"
+        ],
+        [
+          "Macros",
+          "None listed",
+          "None listed",
+          "500",
+          "1,500"
+        ],
+        [
+          "Playbooks",
+          "None listed",
+          "None listed",
+          "5",
+          "5,000"
+        ],
+        [
+          "Canned snippets",
+          "3",
+          "5,000",
+          "5,000",
+          "5,000"
+        ]
+      ]
+    },
+    "notes": [
+      "HubSpot shows two prices for Starter ($7 and $20 per seat) and Professional ($90 and $100) next to its monthly and annual billing options without saying which price goes with which; Starter discounts are for new customers only.",
+      "Extra HubSpot Credits cost $0.010 each, and unused monthly credits don't roll over. View-only seats are free.",
+      "Professional includes 50 NPS, 50 CES and 100 CSAT surveys plus 100 custom surveys, and 5,000 sequences (500 sends per user a day; 1,000 on Enterprise).",
+      "The Customer Agent is free for 14 days, with unrestricted access, when you buy at least one paid seat.",
+      "Startup and nonprofit discounts are offered through separate HubSpot programs."
+    ]
   }
 }

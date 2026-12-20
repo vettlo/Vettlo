@@ -220,14 +220,14 @@
     "note": "Re-verified ClickUp and Asana prices, automation actions, AI allowances and whiteboard limits on vendor pricing pages on Dec 19, 2026: no changes. G2 review counts refreshed."
   },
   "/tools/best-marketing-automation-software/": {
-    "updated": "2026-11-18",
-    "checked": "2026-11-11",
-    "note": "Re-verified all 6 platforms on vendor pricing pages: Keap's pricing page now shows $320/mo, or $3,195 a year on annual billing (was $249/mo billed annually, $299 monthly); other prices unchanged. Refreshed G2: Account Engagement 4.0 to 4.1; review counts updated. Nov 18: Corrected Brevo Starter: Brevo's plan comparison shows marketing automation on Starter for up to 2,000 contacts (unlimited from Standard), so the text no longer says Starter has no automation."
+    "updated": "2026-12-20",
+    "checked": "2026-12-20",
+    "note": "Re-verified all 6 platforms on vendor pricing pages. Customer.io replaced its $100 Essentials plan with Flex, which is free to start and charged by usage ($0.02 per active profile, $0.55 per 1,000 emails); Keap now shows $299 a month, or $2,988 a year on annual billing (was $320, or $3,195 a year). Other prices unchanged; G2: Account Engagement 4.1 to 4.0, review counts updated."
   },
   "/tools/best-hubspot-marketing-hub-alternatives/": {
-    "updated": "2026-11-18",
-    "checked": "2026-11-11",
-    "note": "Re-verified HubSpot Marketing Hub, ActiveCampaign, Brevo, Account Engagement and Customer.io prices on vendor pages (unchanged) and refreshed G2 ratings and review counts. Nov 18: Corrected Brevo Starter: Brevo's plan comparison shows marketing automation on Starter for up to 2,000 contacts (unlimited from Standard), so the text no longer says Starter has no automation."
+    "updated": "2026-12-20",
+    "checked": "2026-12-20",
+    "note": "Re-verified HubSpot Marketing Hub, ActiveCampaign, Brevo, Account Engagement and Customer.io on vendor pricing pages. Customer.io's entry plan is now Flex, free to start and pay as you go, instead of $100 Essentials; other prices unchanged. G2: Account Engagement 4.1 to 4.0, review counts updated."
   },
   "/compare/mailerlite-vs-mailchimp/": {
     "updated": "2026-11-11",
@@ -628,5 +628,20 @@
     "updated": "2026-12-19",
     "checked": "2026-12-19",
     "note": "Added Fin's pricing options on another help desk or with Intercom Essential, Advanced and Expert, what counts as a billable outcome, seat and minimum costs, a 500-outcome cost example, and add-on prices, from Fin's and Intercom's own pricing pages."
+  },
+  "/tools/salesforce-marketing-cloud-account-engagement-review/": {
+    "updated": "2026-12-20",
+    "checked": "2026-12-20",
+    "note": "Added all four Account Engagement editions with prices, contacts, form, landing page and API limits, the first edition for each feature, yearly and 30,000-contact cost examples, and add-on prices, from Salesforce's own pricing page. G2 rating updated to 4.0."
+  },
+  "/tools/hubspot-service-hub-review/": {
+    "updated": "2026-12-20",
+    "checked": "2026-12-20",
+    "note": "Added Service Hub's Free, Starter, Professional and Enterprise plans with seat prices, onboarding fees, credits, calling, knowledge base and dashboard limits, the first plan for each feature, and a 5-seat first-year cost example, from HubSpot's own pricing page."
+  },
+  "/tools/customer-io-review/": {
+    "updated": "2026-12-20",
+    "checked": "2026-12-20",
+    "note": "Customer.io's pricing page now offers Flex, free to start and pay as you go ($0.02 per active profile after 250, $0.55 per 1,000 emails), instead of the $100 Essentials plan, which is closed to new customers; Premium still starts at $1,000 a month billed yearly."
   }
 }
