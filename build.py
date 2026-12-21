@@ -200,7 +200,7 @@ DEPTS = [
         ("best-time-tracking-software", "Time Tracking Software", "Timesheets, billable hours and reports", True),
         ("best-knowledge-base-software", "Knowledge Base Software", "Internal wikis and documentation", True),
         ("best-resource-management-software", "Resource Management Software", "Capacity, scheduling and utilization", False),
-        ("best-workflow-automation-software", "Workflow Automation Software", "No-code automations between apps", False),
+        ("best-workflow-automation-software", "Workflow Automation Software", "No-code automations between apps", True),
         ("best-okr-software", "OKR Software", "Goals, check-ins and alignment", False),
         ("best-online-form-builders", "Online Form Builders", "Forms, surveys and data capture", False),
         ("best-appointment-scheduling-software", "Appointment Scheduling Software", "Booking pages and calendars", False)]),
@@ -1482,7 +1482,7 @@ BADGE_CODES = []  # (tool, category, rank, embed html) for outreach emails
 
 DEPT_INTRO = {
     "Sales": "The software a sales team runs on: a CRM to track deals, a sales engagement platform for outreach, contact data to find buyers, a dialer to call them and conversation intelligence to learn from every call. Each shortlist below is scored on criteria built for that job, with prices checked against the vendors' own pricing pages.",
-    "Projects & operations": "The tools teams use to plan and deliver work: project management for tasks and timelines, time tracking for billable hours and a knowledge base for the documentation everyone relies on. Each shortlist shows which plan unlocks the features that matter, at real per-seat prices.",
+    "Projects & operations": "The tools teams use to plan and deliver work: project management for tasks and timelines, time tracking for billable hours, a knowledge base for the documentation everyone relies on and workflow automation to move data between apps without copying it by hand. Each shortlist shows which plan unlocks the features that matter, at real per-seat or usage-based prices.",
     "Customer support": "The software support teams use to answer customers: help desks for ticketing, SLAs and self-service, live chat for real-time conversations, and AI customer service agents that resolve questions on their own. Each shortlist compares channels, AI and what you really pay per agent and per AI resolution.",
     "Finance": "The software that keeps a company's books and spending in order: accounting for bookkeeping and reporting, expense management for cards and receipts, and subscription billing for recurring invoices, usage charges and failed-payment recovery. Each shortlist compares regular prices after introductory discounts end, and what each plan limits.",
     "Marketing": "The software marketing teams use to reach and convert buyers: email marketing for newsletters and automated campaigns, marketing automation for lead nurturing and scoring, webinar software for live and on-demand events, SEO tools, and social media management for scheduling posts and answering comments from one inbox. Each shortlist compares what you pay at the same list or audience size and which plan unlocks the automation you need.",

@@ -1289,6 +1289,77 @@
    ]
   },
   {
+   "pillar": "best-workflow-automation-software",
+   "dept": "Projects & operations",
+   "why": "New pillar (Dec 21, 2026); no Search Console or keyword-volume data yet. Opens workflow automation in Projects & operations next to project management, time tracking and knowledge base.",
+   "articles": [
+    {
+     "slug": "what-is-workflow-automation",
+     "type": "explainer",
+     "title": "What Is Workflow Automation? Triggers, Actions and Examples",
+     "intent": "what is workflow automation",
+     "angle": "Plain definition of triggers, actions, filters and branches; workflow automation vs RPA vs iPaaS; generic, clearly hypothetical examples (form to CRM, invoice to accounting); how tasks, credits and executions are billed, with plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/what-is-workflow-automation/",
+     "target_keyword": "what is workflow automation",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "workflow-automation-cost",
+     "type": "pricing",
+     "title": "How Much Does Workflow Automation Cost? Tasks, Credits and Runs",
+     "intent": "workflow automation cost",
+     "angle": "Cost tables for low, medium and high monthly volume from the pillar's verified prices; per-action vs per-operation vs per-run billing, overage rules, per-user licensing (Power Automate) and self-hosting costs.",
+     "status": "todo",
+     "url": "/guides/workflow-automation-cost/",
+     "target_keyword": "workflow automation cost",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "what-is-a-webhook",
+     "type": "reference",
+     "title": "What Is a Webhook? How Webhooks Trigger Automations",
+     "intent": "what is a webhook",
+     "angle": "Reference on webhooks vs polling vs APIs, payloads, signatures and retries, and how Zapier, Make and n8n receive them; facts from vendor documentation fetched the same day.",
+     "status": "todo",
+     "url": "/guides/what-is-a-webhook/",
+     "target_keyword": "what is a webhook",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "migrate-from-zapier",
+     "type": "migration",
+     "title": "How to Migrate From Zapier: A Step-by-Step Plan",
+     "intent": "migrate from zapier",
+     "angle": "Inventory Zaps and task usage, map triggers and actions to Make, n8n or Activepieces equivalents, rebuild and run in parallel, reconnect app accounts, and cut over; facts from vendor documentation fetched the same day, no invented case studies.",
+     "status": "todo",
+     "url": "/guides/migrate-from-zapier/",
+     "target_keyword": "migrate from zapier",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    }
+   ]
+  },
+  {
    "pillar": "best-webinar-software",
    "dept": "Marketing",
    "why": "New pillar (Nov 23, 2026); no Search Console data yet. Opens webinars in the Marketing department next to email marketing and marketing automation.",

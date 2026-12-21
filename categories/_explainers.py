@@ -62,6 +62,14 @@ EXPLAIN = {
                      ("Attribution and reporting", "Which campaigns create pipeline and revenue.")],
         "guide": "/guides/marketing-automation-vs-email-marketing/",
     },
+    "best-workflow-automation-software": {
+        "what": "Workflow automation software runs repeatable work between apps without anyone copying data by hand. Each workflow starts with a trigger, such as a new form entry, a paid invoice or a webhook call, and continues with actions in other apps, plus filters, branches and data formatting in between. Vendors bill by how much of that work runs: per action (tasks), per module operation (credits) or per complete run (executions), and some price per user instead.",
+        "features": [("Triggers and app connectors", "Prebuilt triggers and actions for SaaS apps, plus webhooks and HTTP requests for anything without a connector."),
+                     ("Branching and data handling", "Filters, routers or paths, loops, delays and formatters that shape data between steps."),
+                     ("Code steps", "JavaScript or Python inside a workflow for logic the visual builder can't express."),
+                     ("AI steps and agents", "Steps that call a language model to classify, summarize or extract data, and agents that choose which tools to call."),
+                     ("Run history and error handling", "Logs of every run, automatic retries and alerts when a step fails.")],
+    },
     "best-project-management-software": {
         "what": "Project management software helps teams plan work, assign tasks, set deadlines and see progress in one place. Most tools offer several views of the same work, such as lists, boards, timelines and calendars, plus automation and reporting for managers.",
         "features": [("Tasks and subtasks", "Owners, due dates, dependencies and comments."),

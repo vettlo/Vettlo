@@ -70,6 +70,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best Video Conferencing Software](https://vettlo.com/tools/best-video-conferencing-software/): Six meeting tools compared on free-plan limits, recording and per-user price.
 - [Best Zoom Alternatives](https://vettlo.com/tools/best-zoom-alternatives/): Five meeting tools with longer free meetings or lower prices.
 - [Best Webinar Software](https://vettlo.com/tools/best-webinar-software/): Five webinar platforms compared on attendee caps, automated replays and yearly cost.
+- [Best Workflow Automation Software](https://vettlo.com/tools/best-workflow-automation-software/): Six workflow automation tools compared on apps, logic, AI and task, credit or per-run pricing.
 - [Asana vs monday.com](https://vettlo.com/compare/asana-vs-monday/): Asana and monday.com compared on price, features and fit.
 - [ClickUp vs Asana](https://vettlo.com/compare/clickup-vs-asana/): ClickUp and Asana compared on price, features and fit.
 - [Zendesk vs Freshdesk](https://vettlo.com/compare/zendesk-vs-freshdesk/): Zendesk and Freshdesk compared on price, features and fit.
@@ -319,6 +320,12 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Webex Webinars Review](https://vettlo.com/tools/webex-webinars-review/): Webex Webinars's pricing, pros, cons and score, from our webinar tools ranking.
 - [WebinarJam Review](https://vettlo.com/tools/webinarjam-review/): WebinarJam's pricing, pros, cons and score, from our webinar tools ranking.
 - [Demio Review](https://vettlo.com/tools/demio-review/): Demio's pricing, pros, cons and score, from our webinar tools ranking.
+- [Make Review](https://vettlo.com/tools/make-review/): Make's pricing, pros, cons and score, from our workflow automation tools ranking.
+- [Zapier Review](https://vettlo.com/tools/zapier-review/): Zapier's pricing, pros, cons and score, from our workflow automation tools ranking.
+- [n8n Review](https://vettlo.com/tools/n8n-review/): n8n's pricing, pros, cons and score, from our workflow automation tools ranking.
+- [Microsoft Power Automate Review](https://vettlo.com/tools/microsoft-power-automate-review/): Microsoft Power Automate's pricing, pros, cons and score, from our workflow automation tools ranking.
+- [Activepieces Review](https://vettlo.com/tools/activepieces-review/): Activepieces's pricing, pros, cons and score, from our workflow automation tools ranking.
+- [Workato Review](https://vettlo.com/tools/workato-review/): Workato's pricing, pros, cons and score, from our workflow automation tools ranking.
 - [All categories](https://vettlo.com/best-tools/)
 
 ## Guides

@@ -658,5 +658,10 @@
     "updated": "2026-12-21",
     "checked": "2026-12-21",
     "note": "Added plan detail from Zendesk's pricing page and help center: Suite prices, included automated resolutions per agent (5, 10 or 15), $1.50 or $2.00 per extra resolution, how verified resolutions are counted, and a monthly cost for 5 agents and 500 resolutions."
+  },
+  "/tools/best-workflow-automation-software/": {
+    "updated": "2026-12-21",
+    "checked": "2026-12-21",
+    "note": "First published: six workflow automation tools compared, with plan prices, task, credit and execution allowances and plan features taken from each vendor's own pricing and documentation pages, and G2 ratings checked on Dec 21, 2026."
   }
 }

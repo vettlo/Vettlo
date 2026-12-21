@@ -131,7 +131,7 @@ PM = {
         ("Which project management tools include Gantt charts?", "Asana (Starter), ClickUp (first paid plan), Wrike (Team) and Smartsheet (Pro) include Gantt charts on their entry paid plans. monday.com includes them from Standard."),
         ("How much does project management software cost?", "Paid plans on this list start between $5 (Trello) and $10.99 (Asana) per user per month billed annually, with Lark at $6. Features like portfolios and resource planning usually cost $19 to $25 per user or more."),
     ],
-    "related": [("/tools/best-asana-alternatives/", "Best Asana alternatives"), ("/tools/best-monday-alternatives/", "Best monday.com alternatives"), ("/project-operations-software/", "All project and operations software")],
+    "related": [("/tools/best-asana-alternatives/", "Best Asana alternatives"), ("/tools/best-monday-alternatives/", "Best monday.com alternatives"), ("/tools/best-workflow-automation-software/", "Best workflow automation software"), ("/project-operations-software/", "All project and operations software")],
 }
 
 PM["others"] = [('Jira', 'Project and issue tracking from Atlassian, widely used by engineering teams.'), ('Zoho Projects', 'Plan, track and coordinate work, from freelancers to project teams.'), ('Teamwork.com', 'Project, resource and profitability management for agencies and consultancies.'), ('Airtable', 'No-code platform for building workflows and apps on shared data.')]
