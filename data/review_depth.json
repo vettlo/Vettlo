@@ -331,7 +331,7 @@
     "checked": "2026-11-04",
     "source": ["Zoho Books pricing (US)", "https://www.zoho.com/us/books/pricing/"],
     "plans": [
-      ["Free", "$0", "1 user plus 1 accountant, for businesses with revenue under $50K in the financial year"],
+      ["Free", "$0", "1 user plus 1 accountant; up to 1,000 invoices and 1,000 expenses a year"],
       ["Standard", "$15/org/mo billed annually or $20 monthly", "3 users; bank feeds, sales and use tax, custom fields"],
       ["Professional", "$40/org/mo billed annually or $50 monthly", "5 users; inventory, multi-currency, timesheet billing, sales and purchase approvals, custom workflows"],
       ["Premium", "$60/org/mo billed annually or $70 monthly", "10 users; budgets, custom domain, vendor portal, custom modules and validation rules"],
@@ -4949,6 +4949,229 @@
       "Professional includes 50 NPS, 50 CES and 100 CSAT surveys plus 100 custom surveys, and 5,000 sequences (500 sends per user a day; 1,000 on Enterprise).",
       "The Customer Agent is free for 14 days, with unrestricted access, when you buy at least one paid seat.",
       "Startup and nonprofit discounts are offered through separate HubSpot programs."
+    ]
+  },
+  "Freddy AI Agent": {
+    "checked": "2026-12-21",
+    "source": [
+      "Freshdesk pricing",
+      "https://www.freshworks.com/freshdesk/pricing/"
+    ],
+    "plans": [
+      [
+        "Freshdesk Growth",
+        "$19/agent/mo billed annually",
+        "Freddy AI Agent with the first 500 sessions included, AI-powered service over email, day passes at $2"
+      ],
+      [
+        "Freshdesk Pro",
+        "$55/agent/mo billed annually",
+        "Freddy AI Agent with the first 500 sessions included; Freddy AI Copilot available as a $29/agent/mo add-on; day passes at $7"
+      ],
+      [
+        "Freshdesk Enterprise",
+        "$89/agent/mo billed annually",
+        "Freddy AI Agent with the first 500 sessions included, Freddy AI Insights, Copilot add-on at $29/agent/mo; day passes at $12"
+      ],
+      [
+        "Additional AI Agent sessions",
+        "$49 per pack of 100 sessions",
+        "Available on Growth, Pro and Enterprise; packs expire at the end of the billing cycle they're bought in and aren't prorated"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Freddy AI Agent (500 sessions included once)",
+        "Growth"
+      ],
+      [
+        "Extra session packs ($49 per 100)",
+        "Growth"
+      ],
+      [
+        "MCP actions ($15 per 1,000 actions)",
+        "Growth"
+      ],
+      [
+        "Connector app tasks ($80 per 5,000 tasks)",
+        "Growth"
+      ],
+      [
+        "Freddy AI Copilot add-on ($29/agent/mo)",
+        "Pro"
+      ],
+      [
+        "Freddy AI Insights",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Growth",
+        "Pro",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Agent price, billed annually",
+          "$19",
+          "$55",
+          "$89"
+        ],
+        [
+          "Free AI Agent sessions",
+          "500, one time",
+          "500, one time",
+          "500, one time"
+        ],
+        [
+          "Extra AI Agent sessions",
+          "$0.49 each ($49 per 100)",
+          "$0.49 each ($49 per 100)",
+          "$0.49 each ($49 per 100)"
+        ],
+        [
+          "Freddy AI Copilot",
+          "Not listed",
+          "$29/agent/mo add-on",
+          "$29/agent/mo add-on"
+        ],
+        [
+          "Day pass for occasional agents",
+          "$2",
+          "$7",
+          "$12"
+        ],
+        [
+          "Monthly cost: 5 agents plus 1,000 sessions after the free 500",
+          "$585",
+          "$765",
+          "$935"
+        ]
+      ]
+    },
+    "notes": [
+      "Freshworks defines a session as all interactions between one customer and Freddy AI Agent within a 24-hour window.",
+      "The 500 sessions are a one-time offer for new customers on Growth, Pro and Enterprise; the Free plan gets none.",
+      "Freshworks sends usage alerts at 70%, 80%, 90% and 100% of sessions. When sessions run out, the AI agent stops replying and conversations go to live agents; self-service widgets stop without a hand-off.",
+      "Every sign-up starts with a 14-day trial of the Enterprise plan; annual billing saves 20% against monthly.",
+      "The cost row uses annual agent prices and 10 packs of 100 sessions a month; Freshworks' session FAQ lists Freshdesk Omni, Freshchat and Freshsales Suite plan tables."
+    ]
+  },
+  "Zendesk AI agents": {
+    "checked": "2026-12-21",
+    "source": [
+      "Zendesk pricing",
+      "https://www.zendesk.com/product/pricing/"
+    ],
+    "plans": [
+      [
+        "Suite Team",
+        "$55/agent/mo billed annually, or $69 monthly",
+        "AI agents for email, AI agent builder, 80+ languages, reasoning controls and advanced reporting; 5 automated resolutions per agent a month"
+      ],
+      [
+        "Suite Professional",
+        "$115/agent/mo billed annually, or $149 monthly",
+        "Adds intelligent triage, auto assist, generative AI for voice and admin Copilot; 10 automated resolutions per agent a month"
+      ],
+      [
+        "Suite Enterprise + Copilot",
+        "Pricing on request",
+        "Copilot included; 15 automated resolutions per agent a month"
+      ],
+      [
+        "Extra automated resolutions",
+        "$1.50 each committed in advance, or $2.00 pay-as-you-go",
+        "Charged only for verified resolutions the AI agent completed without escalating to a person"
+      ]
+    ],
+    "first_plan": [
+      [
+        "AI agents for email and web forms",
+        "Suite Team"
+      ],
+      [
+        "AI agent builder",
+        "Suite Team"
+      ],
+      [
+        "80+ languages",
+        "Suite Team"
+      ],
+      [
+        "Reasoning controls",
+        "Suite Team"
+      ],
+      [
+        "Intelligent triage and auto assist",
+        "Suite Professional"
+      ],
+      [
+        "Generative AI for voice (requires Zendesk voice)",
+        "Suite Professional"
+      ],
+      [
+        "Copilot add-on ($50/agent/mo paid yearly)",
+        "Suite Professional"
+      ],
+      [
+        "15 included automated resolutions per agent",
+        "Suite Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Suite Team",
+        "Suite Professional",
+        "Suite Enterprise"
+      ],
+      "rows": [
+        [
+          "Agent price, billed annually",
+          "$55",
+          "$115",
+          "On request"
+        ],
+        [
+          "Agent price, billed monthly",
+          "$69",
+          "$149",
+          "On request"
+        ],
+        [
+          "Included automated resolutions per agent a month",
+          "5",
+          "10",
+          "15"
+        ],
+        [
+          "Included for a 5-agent team a month",
+          "25",
+          "50",
+          "75"
+        ],
+        [
+          "Extra resolution, committed / pay-as-you-go",
+          "$1.50 / $2.00",
+          "$1.50 / $2.00",
+          "$1.50 / $2.00"
+        ],
+        [
+          "Monthly cost: 5 agents plus 500 resolutions, committed, billed annually",
+          "$987.50",
+          "$1,250",
+          "On request"
+        ]
+      ]
+    },
+    "notes": [
+      "Since May 18, 2026, Zendesk splits AI outcomes into assisted escalations, contained resolutions and verified resolutions; only verified resolutions count against the allowance.",
+      "Messaging and email conversations end 72 hours after the first message, and calls end at hang-up. All plans are capped at 10,000 allocated automated resolutions a year, and allocations expire annually.",
+      "Once the allowance is used, you choose between overage, billed monthly, or pausing the AI agent. Committed usage means buying 100 or more resolutions in advance.",
+      "Suite Growth also includes 10 automated resolutions per agent a month; light agents don't add resolutions.",
+      "14-day free trial of Suite Professional with Copilot included; a startup program offers a 6-month Suite trial for up to 50 agents.",
+      "AI agents for voice need Zendesk voice, quality assurance needs the QA add-on, and Zendesk's advanced AI agents are priced through sales."
     ]
   }
 }

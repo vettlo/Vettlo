@@ -58,7 +58,7 @@ PAY = {
             "name": "RUN Powered by ADP", "short": "ADP RUN", "url": "https://www.adp.com/what-we-offer/products/run-powered-by-adp.aspx",
             "bf": "Best for small businesses that want a large provider's compliance and help desk services",
             "price": "Pricing on request", "price_note": "Four packages: Essential, Enhanced, Complete and HR Pro", "trial": "Promotional free months for new customers", "trial_short": "Free months (promo)",
-            "g2": ("4.7", "6,938", "https://www.g2.com/products/run-powered-by-adp/reviews"),
+            "g2": ("4.7", "7,173", "https://www.g2.com/products/run-powered-by-adp/reviews"),
             "scores": [5, 4.5, 4.5, 4, 4, 2],
             "what": "RUN Powered by ADP is ADP's payroll service for businesses with 1 to 49 employees. Essential covers payroll, direct deposit, tax filing, multi-state payroll and onboarding; Enhanced adds state unemployment management, job costing and labor law posters; Complete adds an HR HelpDesk and handbook wizard; HR Pro adds applicant tracking, training and legal assistance.",
             "who": "Small businesses that expect to need HR help desk support, compliance services and add-ons such as workers' compensation from one large provider.",

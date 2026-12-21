@@ -110,14 +110,14 @@
     "note": "Re-verified Asana, ClickUp, monday.com, Smartsheet, Wrike and Trello prices, seat limits, automation caps and trials on vendor pages on Dec 19, 2026 (no price changes) and refreshed G2 review counts (ratings unchanged)."
   },
   "/tools/best-accounting-software/": {
-    "updated": "2026-11-12",
-    "checked": "2026-11-12",
-    "note": "Re-verified regular prices, intro offers, user limits, invoice/bill caps and trials for all 6 tools on vendor pricing pages (no changes; Sage Intacct still publishes no prices) and refreshed G2 review counts (ratings unchanged; e.g. QuickBooks Online 3,904 to 3,909, Sage Intacct 4,524 to 4,544)."
+    "updated": "2026-12-21",
+    "checked": "2026-12-21",
+    "note": "Re-checked all 6 tools on their vendor pricing pages on Dec 21, 2026: regular prices are unchanged, and Zoho Books no longer states a $50K revenue limit on its free plan, which it now describes as 1 user plus an accountant with up to 1,000 invoices a year. G2 review counts refreshed (ratings unchanged; e.g. Sage Intacct 4,544 to 4,652, QuickBooks Online 3,925 to 3,932)."
   },
   "/tools/best-quickbooks-alternatives/": {
-    "updated": "2026-11-12",
-    "checked": "2026-11-12",
-    "note": "Re-verified regular prices, intro offers, user limits, invoice/bill caps and trials for all 6 tools on vendor pricing pages (no changes; Sage Intacct still publishes no prices) and refreshed G2 review counts (ratings unchanged; e.g. QuickBooks Online 3,904 to 3,909, Sage Intacct 4,524 to 4,544)."
+    "updated": "2026-12-21",
+    "checked": "2026-12-21",
+    "note": "Re-checked all 6 tools on their vendor pricing pages on Dec 21, 2026: regular prices are unchanged, and Zoho Books no longer states a $50K revenue limit on its free plan, which it now describes as 1 user plus an accountant with up to 1,000 invoices a year. G2 review counts refreshed (ratings unchanged; e.g. Sage Intacct 4,544 to 4,652, QuickBooks Online 3,925 to 3,932)."
   },
   "/tools/best-help-desk-software/": {
     "updated": "2026-12-10",
@@ -230,9 +230,9 @@
     "note": "Re-verified HubSpot Marketing Hub, ActiveCampaign, Brevo, Account Engagement and Customer.io on vendor pricing pages. Customer.io's entry plan is now Flex, free to start and pay as you go, instead of $100 Essentials; other prices unchanged. G2: Account Engagement 4.1 to 4.0, review counts updated."
   },
   "/compare/mailerlite-vs-mailchimp/": {
-    "updated": "2026-11-11",
-    "checked": "2026-11-11",
-    "note": "Re-verified plans, send limits, seats, automation limits and free plans on MailerLite's and Mailchimp's pricing pages, and the 10,000-contact prices ($129 MailerLite Power, $200 Mailchimp Standard); no changes. G2 review counts refreshed."
+    "updated": "2026-12-21",
+    "checked": "2026-12-21",
+    "note": "Re-checked both pricing pages on Dec 21, 2026: plan prices, send limits, seats and automation limits are unchanged. Added support details (24/7 email on MailerLite Comfort, 30 days of email support on Mailchimp Free) and Mailchimp's 1-month Premium trial through sales."
   },
   "/tools/best-video-conferencing-software/": {
     "updated": "2026-12-14",
@@ -643,5 +643,20 @@
     "updated": "2026-12-20",
     "checked": "2026-12-20",
     "note": "Customer.io's pricing page now offers Flex, free to start and pay as you go ($0.02 per active profile after 250, $0.55 per 1,000 emails), instead of the $100 Essentials plan, which is closed to new customers; Premium still starts at $1,000 a month billed yearly."
+  },
+  "/compare/xero-vs-zohobooks/": {
+    "updated": "2026-12-21",
+    "checked": "2026-12-21",
+    "note": "Re-checked both pricing pages on Dec 21, 2026: prices are unchanged. Zoho Books' free plan no longer lists a $50K revenue limit, and its pricing page now lists custom workflows from Professional without a workflow-rule count, so we updated those rows."
+  },
+  "/tools/freddy-ai-agent-review/": {
+    "updated": "2026-12-21",
+    "checked": "2026-12-21",
+    "note": "Added Freddy AI Agent's plan detail from Freshworks' own pages: Freshdesk plan prices, the one-time 500 free sessions, $49 per 100 extra sessions, Copilot and day-pass prices, and a monthly cost for 5 agents and 1,000 sessions."
+  },
+  "/tools/zendesk-ai-agents-review/": {
+    "updated": "2026-12-21",
+    "checked": "2026-12-21",
+    "note": "Added plan detail from Zendesk's pricing page and help center: Suite prices, included automated resolutions per agent (5, 10 or 15), $1.50 or $2.00 per extra resolution, how verified resolutions are counted, and a monthly cost for 5 agents and 500 resolutions."
   }
 }
