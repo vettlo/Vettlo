@@ -613,6 +613,16 @@ async function adminApi(request, env, vendor, path) {
     await clearPlacements();
     return json({ ok: true });
   }
+  // Correct a paid period by hand, e.g. when a payment arrived earlier than it was recorded.
+  m = path.match(/^\/api\/admin\/subs\/(\d+)\/paid-through$/);
+  if (m && method === "POST") {
+    const t = Date.parse(body.paid_through || "");
+    if (!t) return json({ ok: false, error: "paid_through must be a date." }, 400);
+    const r = await env.DB.prepare("UPDATE subs SET paid_through = ?, updated_at = ? WHERE id = ? AND status = 'active'").bind(new Date(t).toISOString(), now(), Number(m[1])).run();
+    if (!r.meta.changes) return json({ ok: false, error: "Only active plans can be changed." }, 400);
+    await clearPlacements();
+    return json({ ok: true, paid_through: new Date(t).toISOString() });
+  }
   m = path.match(/^\/api\/admin\/subs\/(\d+)\/end$/);
   if (m && method === "POST") {
     const s = await env.DB.prepare("SELECT * FROM subs WHERE id = ?").bind(Number(m[1])).first();
