@@ -120,14 +120,14 @@
     "note": "Re-checked all 6 tools on their vendor pricing pages on Dec 21, 2026: regular prices are unchanged, and Zoho Books no longer states a $50K revenue limit on its free plan, which it now describes as 1 user plus an accountant with up to 1,000 invoices a year. G2 review counts refreshed (ratings unchanged; e.g. Sage Intacct 4,544 to 4,652, QuickBooks Online 3,925 to 3,932)."
   },
   "/tools/best-help-desk-software/": {
-    "updated": "2026-12-10",
-    "checked": "2026-11-12",
-    "note": "Corrected Help Scout's price basis from its pricing page on Dec 10, 2026: Standard is $25 per user a month billed annually, or $30 billed monthly (we had listed $25 as the monthly price). Other tools were last verified Nov 12, 2026."
+    "updated": "2026-12-22",
+    "checked": "2026-12-22",
+    "note": "Re-checked all 7 help desks on their vendor pricing pages on Dec 22, 2026: prices and plan limits are unchanged (Zoho Desk still shows rupee prices only, so its euro prices stay as last confirmed Oct 26). G2 review counts refreshed with ratings unchanged, e.g. Zendesk 7,129 to 7,153 and Help Scout 434 to 473."
   },
   "/tools/best-zendesk-alternatives/": {
-    "updated": "2026-12-10",
-    "checked": "2026-11-12",
-    "note": "Corrected Help Scout's price basis from its pricing page on Dec 10, 2026: Standard is $25 per user a month billed annually, or $30 billed monthly (we had listed $25 as the monthly price). Other tools were last verified Nov 12, 2026."
+    "updated": "2026-12-22",
+    "checked": "2026-12-22",
+    "note": "Re-checked all 7 help desks on their vendor pricing pages on Dec 22, 2026: prices and plan limits are unchanged (Zoho Desk still shows rupee prices only, so its euro prices stay as last confirmed Oct 26). G2 review counts refreshed with ratings unchanged, e.g. Zendesk 7,129 to 7,153 and Help Scout 434 to 473."
   },
   "/tools/best-email-marketing-software/": {
     "updated": "2026-11-24",
@@ -663,5 +663,15 @@
     "updated": "2026-12-21",
     "checked": "2026-12-21",
     "note": "First published: six workflow automation tools compared, with plan prices, task, credit and execution allowances and plan features taken from each vendor's own pricing and documentation pages, and G2 ratings checked on Dec 21, 2026."
+  },
+  "/tools/scalefusion-review/": {
+    "updated": "2026-12-22",
+    "checked": "2026-12-22",
+    "note": "Added Scalefusion's plan detail from its pricing page: all four plans ($2 to $6 per device a month, billed annually, 10-device minimum), operating systems and technician seats per plan, storage limits, the $4 Veltar add-on, and annual costs for 10 and 50 devices."
+  },
+  "/tools/hexnode-uem-review/": {
+    "updated": "2026-12-22",
+    "checked": "2026-12-22",
+    "note": "Added Hexnode UEM's plan detail from its pricing page: Pro, Enterprise and Ultimate prices ($2.20 to $4.70 per device), Ultra on request, technicians per plan, the first plan for 10 features such as Autopilot and patching, and monthly costs at 15 and 50 devices."
   }
 }

@@ -5173,5 +5173,279 @@
       "14-day free trial of Suite Professional with Copilot included; a startup program offers a 6-month Suite trial for up to 50 agents.",
       "AI agents for voice need Zendesk voice, quality assurance needs the QA add-on, and Zendesk's advanced AI agents are priced through sales."
     ]
+  },
+  "Scalefusion": {
+    "checked": "2026-12-22",
+    "source": [
+      "Scalefusion pricing",
+      "https://scalefusion.com/pricing/"
+    ],
+    "plans": [
+      [
+        "Essential",
+        "$2 per device a month, billed annually ($24 per device a year)",
+        "Android and iOS only: kiosk mode, Apple Business Manager, Android Zero Touch enrollment, essential location tracking, 1 technician seat"
+      ],
+      [
+        "Growth",
+        "$3.50 per device a month, billed annually ($42 a year)",
+        "Adds tvOS, BYOD management, Apple User Enrollment, 200 MB each of private app store and content storage, 5 technician seats"
+      ],
+      [
+        "Business",
+        "$5 per device a month, billed annually ($60 a year)",
+        "Adds Windows, macOS, Linux, ChromeOS and printers, Windows Autopilot, OS update and patch management, third-party patching for Windows, certificate management, unattended remote troubleshooting, developer API, 1 GB storage, 10 technician seats"
+      ],
+      [
+        "Enterprise",
+        "$6 per device a month, billed annually ($72 a year)",
+        "Adds PowerShell scripting, webhooks, an app catalog, software metering, live location tracking, advanced remote troubleshooting, 2 GB storage, 25 technician seats"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Kiosk mode (Android and iOS)",
+        "Essential"
+      ],
+      [
+        "Apple Business Manager",
+        "Essential"
+      ],
+      [
+        "BYOD device management",
+        "Growth"
+      ],
+      [
+        "Apple User Enrollment",
+        "Growth"
+      ],
+      [
+        "Windows, macOS, Linux and ChromeOS management",
+        "Business"
+      ],
+      [
+        "Windows Autopilot",
+        "Business"
+      ],
+      [
+        "OS update and patch management, plus third-party patching for Windows",
+        "Business"
+      ],
+      [
+        "Certificate management",
+        "Business"
+      ],
+      [
+        "Developer API",
+        "Business"
+      ],
+      [
+        "PowerShell scripting and webhooks",
+        "Enterprise"
+      ],
+      [
+        "App catalog and software metering",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Essential",
+        "Growth",
+        "Business",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Operating systems",
+          "Android, iOS",
+          "Android, iOS, tvOS",
+          "Windows, macOS, Linux, ChromeOS, Android, iOS, tvOS, printers",
+          "Windows, macOS, Linux, ChromeOS, Android, iOS, tvOS, printers"
+        ],
+        [
+          "Technician or admin seats",
+          "1",
+          "5",
+          "10",
+          "25"
+        ],
+        [
+          "Private app store storage",
+          "Not listed",
+          "200 MB",
+          "1 GB",
+          "2 GB"
+        ],
+        [
+          "Content management storage",
+          "Not listed",
+          "200 MB",
+          "1 GB",
+          "2 GB"
+        ],
+        [
+          "Location tracking",
+          "Essential",
+          "Basic",
+          "High",
+          "Live"
+        ],
+        [
+          "Minimum devices",
+          "10",
+          "10",
+          "10",
+          "10"
+        ],
+        [
+          "Annual cost for 10 devices (the minimum)",
+          "$240",
+          "$420",
+          "$600",
+          "$720"
+        ],
+        [
+          "Annual cost for 50 devices",
+          "$1,200",
+          "$2,100",
+          "$3,000",
+          "$3,600"
+        ]
+      ]
+    },
+    "notes": [
+      "All plans are billed annually only, with a 10-device minimum; the costs above are list price times device count.",
+      "The pricing page also shows higher figures next to Business ($9) and Enterprise ($10), while its FAQ gives $5 and $6 as the prices; we list the FAQ prices.",
+      "The Veltar add-on costs an extra $4 per device on Business and Enterprise. OneIdP and remote support are priced on separate pages.",
+      "Premium support is included in every plan, per the page's footnote.",
+      "The free trial lasts 14 days, includes every feature and needs no credit card. Payment is by Visa, Mastercard, American Express or wire transfer."
+    ]
+  },
+  "Hexnode UEM": {
+    "checked": "2026-12-22",
+    "source": [
+      "Hexnode UEM pricing",
+      "https://www.hexnode.com/pricing/uem/"
+    ],
+    "plans": [
+      [
+        "Pro (MDM Essentials)",
+        "$2.20 per device a month",
+        "Mobile device management and kiosk mode, Apple Business Manager, Android Enterprise and Knox zero-touch enrollment, 2 technicians"
+      ],
+      [
+        "Enterprise (Advanced MDM)",
+        "$3.20 per device a month",
+        "Adds basic Windows and macOS management, geofencing, Entra ID, Active Directory and Google Workspace integration, web content filtering on iOS and Android, 3 technicians"
+      ],
+      [
+        "Ultimate (UEM Essentials)",
+        "$4.70 per device a month",
+        "Adds Windows Autopilot, custom scripts, FileVault, Windows and Mac app management, remote control on mobile, basic Okta SSO, 4 technicians"
+      ],
+      [
+        "Ultra (Advanced UEM)",
+        "Pricing on request",
+        "Adds Windows and macOS patch management, BitLocker, desktop remote control, Okta Device Trust and Hexnode Access, 5 technicians"
+      ],
+      [
+        "Hexnode UEM MSP",
+        "Pricing on request",
+        "Plan for managed service providers"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Mobile kiosk mode",
+        "Pro"
+      ],
+      [
+        "Apple Business Manager and Android Enterprise",
+        "Pro"
+      ],
+      [
+        "Basic Windows and macOS management",
+        "Enterprise"
+      ],
+      [
+        "Geofencing",
+        "Enterprise"
+      ],
+      [
+        "Directory integration (Entra ID, AD, Google Workspace)",
+        "Enterprise"
+      ],
+      [
+        "Windows Autopilot",
+        "Ultimate"
+      ],
+      [
+        "Custom scripts and FileVault",
+        "Ultimate"
+      ],
+      [
+        "Remote control on mobile devices",
+        "Ultimate"
+      ],
+      [
+        "Windows and macOS patch management",
+        "Ultra"
+      ],
+      [
+        "BitLocker and desktop remote control",
+        "Ultra"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Pro",
+        "Enterprise",
+        "Ultimate",
+        "Ultra"
+      ],
+      "rows": [
+        [
+          "Technicians included",
+          "2",
+          "3",
+          "4",
+          "5"
+        ],
+        [
+          "Desktop management",
+          "None listed",
+          "Basic Windows and macOS",
+          "Advanced Windows and macOS, app management",
+          "Adds patching, BitLocker, desktop remote control"
+        ],
+        [
+          "Free trial",
+          "14 days",
+          "14 days",
+          "14 days",
+          "14 days"
+        ],
+        [
+          "Monthly cost at 15 devices (the page's starting point), at listed rates",
+          "$33",
+          "$48",
+          "$70.50",
+          "On request"
+        ],
+        [
+          "Monthly cost at 50 devices, at listed rates",
+          "$110",
+          "$160",
+          "$235",
+          "On request"
+        ]
+      ]
+    },
+    "notes": [
+      "The page doesn't say whether the listed per-device prices are monthly or annual rates; it offers a toggle labeled \"Save 10% with annual\" but shows no separate annual prices.",
+      "Pricing starts at 15 devices (\"Start with 15 devices\"), and the costs above are listed price times device count.",
+      "Trials are fully functional and need no credit card. Hexnode's help center says extra technicians can be added to any plan, but the pricing page doesn't list their price."
+    ]
   }
 }
