@@ -1,0 +1,15 @@
+{
+ "_about": "Price changes we recorded when re-checking vendor pricing pages, newest first. Only add a change the vendor's own page showed on the 'date' it was checked, with the old price as we had verified it before. kind: increase, decrease, quote (moved to custom pricing), restructure, promotion. Shown on /software-price-index/.",
+ "changes": [
+  {"date": "2026-12-20", "vendor": "Customer.io", "plan": "Entry plan", "old": "Essentials, $100/mo", "new": "Flex: free to start, then $0.02 per active profile and $0.55 per 1,000 emails", "kind": "restructure", "page": "/tools/best-marketing-automation-software/"},
+  {"date": "2026-12-20", "vendor": "Keap", "plan": "Entry plan", "old": "$320/mo ($3,195 a year)", "new": "$299/mo ($2,988 a year)", "kind": "decrease", "page": "/tools/best-marketing-automation-software/"},
+  {"date": "2026-12-16", "vendor": "PostHog", "plan": "Enterprise package", "old": "$2,000/mo", "new": "Custom quote", "kind": "quote", "page": "/compare/mixpanel-vs-posthog/"},
+  {"date": "2026-12-11", "vendor": "Breezy HR", "plan": "Onboard add-on", "old": "From $49/mo", "new": "From $42/mo", "kind": "decrease", "page": "/compare/workable-vs-breezy-hr/"},
+  {"date": "2026-12-11", "vendor": "LastPass", "plan": "Teams", "old": "$4/user/mo, billed annually", "new": "$4.25/user/mo, billed annually", "kind": "increase", "page": "/tools/lastpass-review/"},
+  {"date": "2026-12-04", "vendor": "Concord", "plan": "All plans", "old": "$499/mo for 5 users", "new": "Custom quote, priced by documents stored, unlimited users", "kind": "quote", "page": "/tools/best-contract-management-software/"},
+  {"date": "2026-11-27", "vendor": "Tidio", "plan": "Starter", "old": "$24.17/mo", "new": "$33/mo ($390 billed annually), with Lyro AI conversations included", "kind": "increase", "page": "/tools/best-live-chat-software/"},
+  {"date": "2026-11-16", "vendor": "FreshBooks", "plan": "New-customer offer", "old": "80% off for 4 months", "new": "80% off for 3 months", "kind": "promotion", "page": "/compare/freshbooks-vs-quickbooks/"},
+  {"date": "2026-11-11", "vendor": "Keap", "plan": "Entry plan", "old": "$249/mo billed annually ($299 monthly)", "new": "$320/mo ($3,195 a year)", "kind": "increase", "page": "/tools/best-marketing-automation-software/"},
+  {"date": "2026-11-10", "vendor": "Keeper", "plan": "Business", "old": "$3.75/user/mo", "new": "$4/user/mo", "kind": "increase", "page": "/tools/best-password-managers-for-business/"}
+ ]
+}

@@ -87,7 +87,7 @@ FOOTER = f"""<footer class="site-foot"><div class="wrap">
 <div class="cols">
 <div><a class="brand" href="/">{LOGO}<b>vettlo</b></a>
 <p>Reviews of the software businesses run on.</p></div>
-<div><h4>Tools</h4><ul><li><a href="/reviews/">All reviews</a></li><li><a href="/best-tools/">All categories</a></li><li><a href="/guides/">Guides</a></li><li><a href="/contact/">Suggest a tool</a></li></ul></div>
+<div><h4>Tools</h4><ul><li><a href="/reviews/">All reviews</a></li><li><a href="/best-tools/">All categories</a></li><li><a href="/guides/">Guides</a></li><li><a href="/software-price-index/">Price index</a></li><li><a href="/contact/">Suggest a tool</a></li></ul></div>
 <div><h4>Trust</h4><ul><li><a href="/methodology/">How we vet</a></li><li><a href="/how-we-make-money/">How we make money</a></li></ul></div>
 <div><h4>Company</h4><ul><li><a href="/about/">About Vettlo</a></li><li><a href="/vendors/">For vendors</a></li><li><a href="/badges/">Badges for vendors</a></li><li><a href="/write-for-us/">Write for us</a></li><li><a href="/contact/">Contact</a></li><li><a href="https://www.linkedin.com/company/vettlo/" rel="me noopener" target="_blank">LinkedIn</a></li><li><a href="https://www.youtube.com/@vettlocom" rel="me noopener" target="_blank">YouTube</a></li></ul></div>
 </div>
@@ -1610,6 +1610,116 @@ def link_compares():
         pg["body"] = pg["body"].replace('<p class="small"></p>', '')
 
 
+PRICE_CSV = ""
+
+
+def price_index():
+    """/software-price-index/: every ranked tool's verified starting price in one place, plus the price changes we recorded."""
+    global PRICE_CSV
+    import csv, io
+    upd = json.load(open(ROOT / "data" / "updates.json"))
+    chg = json.load(open(ROOT / "data" / "price_changes.json"))["changes"]
+    dept_of = {c[0]: d for d, _, cs in DEPTS for c in cs}
+    by_slug = {c["slug"]: c for c in ALLCATS}
+
+    def checked(slug):
+        iso = (upd.get(f"/tools/{slug}/") or {}).get("checked")
+        if not iso and slug in by_slug:
+            try: iso = _dt.datetime.strptime(by_slug[slug]["checked"], "%b %d, %Y").date().isoformat()
+            except Exception: iso = None
+        return iso
+
+    def fmt(iso):
+        return _dt.date.fromisoformat(iso).strftime("%b %-d, %Y") if iso else "–"
+
+    def has_price(p):
+        return p[:1] in "$€£" or p.startswith("From ") or p.lower().startswith("free") or "%" in p
+
+    def free_plan(price, trial):
+        return "free plan" in trial.lower() or price.lower().startswith(("free", "$0"))
+
+    rows, groups = [], {}
+    for slug, pr in PRICEROWS.items():
+        name = next((c[1] for c in CATS if c[0] == slug), pr["plural"])
+        dept = dept_of.get(slug, "Other")
+        iso = checked(slug)
+        for tool, price, note, trial, anchor in pr["rows"]:
+            r = dict(dept=dept, cat=name, slug=slug, tool=tool, price=price, note=note, trial=trial, checked=iso, url=f"/tools/{slug}/{anchor}")
+            rows.append(r)
+            groups.setdefault(dept, {}).setdefault((name, slug, iso), []).append(r)
+
+    tools = {r["tool"] for r in rows}
+    n_pub = sum(1 for r in rows if has_price(r["price"]))
+    n_free = sum(1 for r in rows if free_plan(r["price"], r["trial"]))
+    n_quote = len(rows) - n_pub
+    latest = max((r["checked"] for r in rows if r["checked"]), default=None)
+    kinds = {k: sum(1 for c in chg if c["kind"] == k) for k in ("increase", "decrease", "quote", "restructure", "promotion")}
+    since = fmt(min(c["date"] for c in chg)) if chg else ""
+    pct = lambda n: f"{round(100 * n / len(rows))}%"
+
+    label = {"increase": "Price increase", "decrease": "Price cut", "quote": "Moved to custom quote", "restructure": "New pricing model", "promotion": "Offer changed"}
+    chg_rows = "".join(f'<tr><td>{fmt(c["date"])}</td><td><b>{c["vendor"]}</b><br><span class="small muted">{c["plan"]}</span></td><td>{c["old"]}</td><td>{c["new"]}</td>'
+                       f'<td>{label[c["kind"]]}</td><td><a href="{c["page"]}">Details</a></td></tr>' for c in chg)
+    order = [d for d, _, _ in DEPTS if d in groups] + [d for d in groups if d not in [x for x, _, _ in DEPTS]]
+    sections = ""
+    for dept in order:
+        cats = ""
+        for (name, slug, iso), rs in sorted(groups[dept].items(), key=lambda kv: kv[0][0]):
+            trs = "".join(f'<tr><td><a href="{r["url"]}">{r["tool"]}</a></td><td><b>{r["price"]}</b><br><span class="small muted">{r["note"]}</span></td><td>{r["trial"]}</td></tr>' for r in rs)
+            cats += (f'<details class="pi-cat"><summary><b>{name}</b> <span class="muted small">{len(rs)} tools · checked {fmt(iso)}</span></summary>'
+                     f'<div class="table-wrap"><table><thead><tr><th>Tool</th><th>Starting price</th><th>Free plan / trial</th></tr></thead><tbody>{trs}</tbody></table></div>'
+                     f'<p class="small"><a href="/tools/{slug}/">Full {name.lower()} comparison →</a></p></details>')
+        sections += f'<h3>{dept}</h3>{cats}'
+
+    buf = io.StringIO()
+    w = csv.writer(buf)
+    w.writerow(["department", "category", "tool", "starting_price", "price_note", "free_plan_or_trial", "last_checked", "vettlo_url"])
+    for r in rows:
+        w.writerow([r["dept"], r["cat"], r["tool"], r["price"], r["note"], r["trial"], r["checked"] or "", DOMAIN + r["url"]])
+    PRICE_CSV = buf.getvalue()
+
+    url = "/software-price-index/"
+    h1 = "Business Software Price Index"
+    faqs = [
+        ("Where do these prices come from?", "From each vendor's own public pricing page, checked on the date shown for each category. We list the lowest plan that includes the features the category is about, billed annually where the vendor shows an annual price. We don't use prices from resellers, press releases or sales calls."),
+        ("How often is the index updated?", f"Categories are re-checked on a rolling schedule, so each one shows its own check date. The most recent check in this index was {fmt(latest)}. When a vendor changes a price, the change is added to the table of recorded price changes."),
+        ("Can I use this data?", f'Yes. You can quote or republish the figures with a link to this page as the source. The full table is available as a <a href="/data/software-prices.csv">CSV file</a>.'),
+        ("Why do some tools show no price?", "Some vendors only sell by custom quote. We show what their pricing page says rather than estimating a price."),
+    ]
+    body = f"""<div class="wrap"><div class="page-head"><span class="eyebrow">Data</span><h1>{h1}</h1>
+<p>Starting prices for {len(tools)} business software tools across {len(PRICEROWS)} categories, each checked on the vendor's own pricing page, plus every price change we've recorded since {since}.</p></div>
+{byline(url, "2026-12-22", latest or "2026-12-22")}
+<section class="prose"><h2>Key figures</h2>
+<ul>
+<li><b>{pct(n_pub)}</b> of the {len(rows)} tool listings publish a price on the vendor's website (a plan price or a share of payment volume); the other {n_quote} sell by custom quote only.</li>
+<li><b>{pct(n_free)}</b> offer a free plan.</li>
+<li>Since {since} we've recorded <b>{len(chg)}</b> price changes: {kinds["increase"]} increases, {kinds["decrease"]} price cuts, {kinds["quote"]} moves to custom-quote pricing, {kinds["restructure"]} new pricing model and {kinds["promotion"]} change to a new-customer offer.</li>
+</ul>
+<p class="small muted">Figures from this page as of {fmt(latest)}. Counts are per listing, so a tool that appears in two categories is counted twice.</p></section>
+<section class="prose" id="changes"><h2>Recorded price changes</h2>
+<p>Changes we found when re-checking vendor pricing pages, newest first. The old price is the one we had verified before.</p></section>
+<div class="table-wrap"><table><thead><tr><th>Date found</th><th>Vendor and plan</th><th>Before</th><th>After</th><th>Change</th><th></th></tr></thead><tbody>{chg_rows}</tbody></table></div>
+<section class="prose" id="prices"><h2>Starting prices by category</h2>
+<p>The lowest plan that includes what each category is about, from each vendor's pricing page. Open a category to see its tools. <a href="/data/software-prices.csv">Download all prices as CSV</a>.</p>
+{sections}</section>
+<section class="prose" id="method"><h2>How we collect prices</h2>
+<p>We read each vendor's public pricing page and record the plan, its price, the billing basis and any free plan or trial. Prices are in US dollars unless the vendor only shows another currency, and exclude tax. We don't estimate prices that vendors don't publish. See our <a href="/methodology/">methodology</a> for how we choose tools and score them; a sponsored position on a list never changes a tool's price data or score.</p>
+<p><b>How to cite:</b> Vettlo, "{h1}", {fmt(latest)}, {DOMAIN}{url}</p></section>
+<section class="prose"><h2>FAQ</h2>{"".join(f'<details class="faq"><summary>{q}</summary><p>{a}</p></details>' for q, a in faqs)}</section>
+</div>"""
+    ld = [
+        {"@context": "https://schema.org", "@type": "Dataset", "name": h1, "url": DOMAIN + url,
+         "description": f"Verified starting prices for {len(tools)} business software tools in {len(PRICEROWS)} categories, from each vendor's own pricing page, plus recorded price changes.",
+         "creator": {"@type": "Organization", "name": "Vettlo", "url": DOMAIN}, "dateModified": latest,
+         "isAccessibleForFree": True, "license": DOMAIN + "/terms/",
+         "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": DOMAIN + "/data/software-prices.csv"}]},
+        {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", a)}} for q, a in faqs]},
+    ]
+    page(url, f"Business Software Price Index ({_dt.date.fromisoformat(latest).strftime('%B %Y')}) | Vettlo",
+         f"Verified starting prices for {len(tools)} business software tools in {len(PRICEROWS)} categories, plus every price change we've recorded. Free to cite, with a CSV download.",
+         body, jsonld=ld)
+
+
 def build():
     link_compares()
     insert_review_links()
@@ -1624,6 +1734,7 @@ def build():
     guides_index()
     link_guides()
     fill_explainers()
+    price_index()
     for _t in TOOLS + [t for t in CONSIDERED if t not in TOOLS]:
         LOGOS[_t["name"]] = URLS[_t["id"]]; LOGOS[SHORT[_t["id"]]] = URLS[_t["id"]]
     add_logos()
@@ -1680,6 +1791,7 @@ def build():
                 if arts and arts <= ids:
                     c["pages"].append({"url": url, "title": _h1(pg["body"]), "kind": "alternatives", "exclude": names.get(ref.group(1)) if ref else None})
         (d / "data" / "categories.json").write_text(json.dumps(_cats))
+        (d / "data" / "software-prices.csv").write_text(PRICE_CSV)
         # retired URLs -> where their content now lives (served as 301s by src/worker.js)
         (d / "data" / "redirects.json").write_text((ROOT / "data" / "redirects.json").read_text() if (ROOT / "data" / "redirects.json").exists() else "{}")
         (d / "assets" / "logo.svg").write_text(LOGO.replace('aria-hidden="true"', 'xmlns="http://www.w3.org/2000/svg"').replace("var(--brand-ink)", "#ffffff").replace("var(--brand)", "#0b827f"))
@@ -1720,6 +1832,9 @@ def build():
 > Vettlo is a publication that reviews business software for every team: sales, marketing, projects and operations, customer support, HR, finance, and IT and security. Plans, limits and prices are checked against each vendor's own pricing pages and documentation, and user sentiment against verified G2 reviews.
 
 Scores are editorial only and based on published, weighted criteria per category. Vendors cannot pay for a score or review wording. Partner compensation may affect which products we include and where they appear. Reviews are re-verified every 90 days.
+
+## Data
+- [Business Software Price Index]({DOMAIN}/software-price-index/): verified starting prices for every ranked tool, by category, plus recorded price changes ([CSV]({DOMAIN}/data/software-prices.csv))
 
 ## Reviews
 - [Best CRM Software for Sales Teams]({DOMAIN}/tools/best-crm-software/): shortlist of {len(TOOLS)} CRMs scored on pipeline management, automation, reporting, integrations, usability and value
