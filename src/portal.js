@@ -517,7 +517,7 @@ export function classifyAi(request) {
   return null;
 }
 export function trackAi(request, env, ctx, status) {
-  if (!env.DB || request.method !== "GET" || status >= 400) return;
+  if (!env.DB || request.method !== "GET" || status < 200 || status >= 300) return;  // skip redirects so a no-slash URL and its target aren't counted twice
   const url = new URL(request.url);
   if (/\.(css|js|png|jpe?g|svg|webp|ico|json|xml|woff2?)$/i.test(url.pathname) && url.pathname !== "/llms.txt") return;
   const hit = classifyAi(request);
