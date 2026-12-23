@@ -5447,5 +5447,301 @@
       "Pricing starts at 15 devices (\"Start with 15 devices\"), and the costs above are listed price times device count.",
       "Trials are fully functional and need no credit card. Hexnode's help center says extra technicians can be added to any plan, but the pricing page doesn't list their price."
     ]
+  },
+  "Zapier": {
+    "checked": "2026-12-23",
+    "source": [
+      "Zapier plans and pricing",
+      "https://zapier.com/pricing"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0",
+        "100 tasks a month, 1 user, two-step Zaps, 15-minute polling, Zapier MCP"
+      ],
+      [
+        "Professional",
+        "From $19.99/mo billed annually (750 tasks)",
+        "Multi-step Zaps, unlimited premium apps, webhooks, Agentic Management, 2-minute polling, email and live chat support"
+      ],
+      [
+        "Team",
+        "From $69/mo billed annually (2,000 tasks)",
+        "25 users, shared Zaps and folders, shared app connections, SAML SSO, 1-minute polling, priority support"
+      ],
+      [
+        "Enterprise",
+        "Contact sales",
+        "Unlimited users, advanced admin and app controls, observability and analytics, annual task limits, Technical Account Manager"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Multi-step Zaps",
+        "Professional"
+      ],
+      [
+        "Unlimited premium apps",
+        "Professional"
+      ],
+      [
+        "Webhooks",
+        "Professional"
+      ],
+      [
+        "Email and live chat support",
+        "Professional"
+      ],
+      [
+        "Shared Zaps and folders",
+        "Team"
+      ],
+      [
+        "Shared app connections",
+        "Team"
+      ],
+      [
+        "SAML SSO",
+        "Team"
+      ],
+      [
+        "Priority support",
+        "Team"
+      ],
+      [
+        "Advanced admin and app controls",
+        "Enterprise"
+      ],
+      [
+        "Annual task limits and a Technical Account Manager",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Professional",
+        "Team",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Tasks a month (entry tier)",
+          "100",
+          "750",
+          "2,000",
+          "Custom"
+        ],
+        [
+          "Users",
+          "1",
+          "1",
+          "25",
+          "Unlimited"
+        ],
+        [
+          "Steps per Zap",
+          "2 (trigger + 1 action)",
+          "Multi-step",
+          "Multi-step",
+          "Multi-step"
+        ],
+        [
+          "Polling interval",
+          "15 min",
+          "2 min",
+          "1 min",
+          "1 min"
+        ],
+        [
+          "Zapier Tables records",
+          "2,500",
+          "100,000",
+          "500,000",
+          "Contact sales"
+        ],
+        [
+          "Views per table",
+          "3",
+          "50",
+          "50",
+          "50+"
+        ],
+        [
+          "Entry price per 1,000 tasks (annual billing)",
+          "$0",
+          "$26.65",
+          "$34.50",
+          "On request"
+        ]
+      ]
+    },
+    "notes": [
+      "A task is one successful action in a Zap, an MCP tool call or an SDK call. Triggers, polling checks, failed actions and built-in tools (Filter, Formatter, Path, Tables, Delay) don't use tasks; AI by Zapier steps can use more than one.",
+      "Zapier MCP calls are free until 12 p.m. ET on January 5, 2027; after that each successful call uses 1 task.",
+      "The pricing page's billing toggle says yearly billing saves 33%; nonprofits get 15% off paid plans.",
+      "New accounts start a free Professional trial with no credit card; Team and Enterprise trials go through sales.",
+      "Going over your task limit is billed pay-per-task at a higher per-task rate than your plan; the pricing page doesn't print that rate.",
+      "Per-1,000-task costs are our arithmetic from the listed entry price and task allowance ($19.99 / 750 and $69 / 2,000)."
+    ]
+  },
+  "n8n": {
+    "checked": "2026-12-23",
+    "source": [
+      "n8n plans and pricing",
+      "https://n8n.io/pricing/"
+    ],
+    "plans": [
+      [
+        "Community Edition",
+        "Free, self-hosted",
+        "Source-available n8n you run on your own servers, published on GitHub"
+      ],
+      [
+        "Starter",
+        "€20/mo billed annually",
+        "2,500 workflow executions a month, 1 shared project, 5 concurrent executions, agents, MCP and AI nodes, 1,600 Assistant credits a month, forum support"
+      ],
+      [
+        "Pro",
+        "€50/mo billed annually",
+        "10,000 executions a month, 3 shared projects, up to 50 concurrent executions, admin roles, workflow history, 7 days of insights"
+      ],
+      [
+        "Business",
+        "€667/mo billed annually (self-hosted only)",
+        "40,000 executions a month, 6 shared projects, SSO and LDAP, multiple environments, Git version control, queue mode, 30 days of insights"
+      ],
+      [
+        "Enterprise",
+        "Contact sales",
+        "Custom executions, unlimited shared projects, 200+ concurrent executions, external secret stores, log streaming, extended data retention, SLA support"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Agents, MCP and AI nodes",
+        "Starter"
+      ],
+      [
+        "Admin roles",
+        "Pro"
+      ],
+      [
+        "Workflow history",
+        "Pro"
+      ],
+      [
+        "Insights dashboard",
+        "Pro (7 days)"
+      ],
+      [
+        "SSO and LDAP",
+        "Business"
+      ],
+      [
+        "Git version control and multiple environments",
+        "Business"
+      ],
+      [
+        "Queue mode for scaling",
+        "Business"
+      ],
+      [
+        "External secret store integration",
+        "Enterprise"
+      ],
+      [
+        "Log streaming",
+        "Enterprise"
+      ],
+      [
+        "Dedicated support with SLA",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Starter",
+        "Pro",
+        "Business",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Workflow executions a month",
+          "2,500",
+          "10,000",
+          "40,000",
+          "Custom"
+        ],
+        [
+          "Concurrent executions",
+          "5",
+          "Up to 50",
+          "Not stated",
+          "200+"
+        ],
+        [
+          "Shared projects",
+          "1",
+          "3",
+          "6",
+          "Unlimited"
+        ],
+        [
+          "Execution log retention",
+          "7 days",
+          "30 days",
+          "Not stated",
+          "Unlimited"
+        ],
+        [
+          "Workflow history",
+          "1 day",
+          "5 days",
+          "Not stated",
+          "365+ days"
+        ],
+        [
+          "Saved executions / storage",
+          "2,500 / 2.5 GB",
+          "25,000 / 25 GB",
+          "Not stated",
+          "50,000 / 50 GB"
+        ],
+        [
+          "Max execution duration",
+          "5 min",
+          "40 min",
+          "Not stated",
+          "40 min"
+        ],
+        [
+          "Insights",
+          "Banner only",
+          "7 days",
+          "30 days",
+          "365 days"
+        ],
+        [
+          "Price per 1,000 executions (annual billing)",
+          "€8.00",
+          "€5.00",
+          "€16.68",
+          "On request"
+        ]
+      ]
+    },
+    "notes": [
+      "An execution is one run of a whole workflow, however many steps it has: a daily schedule is about 30 to 31 executions a month, and a 5-minute schedule about 8,600 to 8,900.",
+      "Every plan lists unlimited users and unlimited active workflows. Prices are shown in euros, billed annually; the page shows no monthly-billing prices and doesn't say whether VAT is included.",
+      "Starter and Pro are capped at their execution quota; on Business, workflows keep running past quota but overage charges may apply. Reaching the saved-execution limit only trims history.",
+      "Business is self-hosted (cloud Business is waitlist only), aimed at companies with fewer than 100 employees; startups under 20 employees get 50% off.",
+      "The cloud free trial gives Pro-level features with 1,000 executions and needs no credit card; the Business trial is 14 days and needs a card.",
+      "The page's plan bullets place SSO, LDAP, environments and Git version control on Business, while its comparison table lists them under Enterprise.",
+      "Price per 1,000 executions is our arithmetic from the listed price and execution allowance."
+    ]
   }
 }

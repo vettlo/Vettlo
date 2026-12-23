@@ -1,4 +1,4 @@
-# Video conferencing software. Published Nov 1, 2026; prices and G2 ratings checked Nov 1, 2026.
+# Video conferencing software. Published Nov 1, 2026; prices and G2 ratings checked Nov 1, 2026; re-verified Nov 13 and Dec 23, 2026.
 VC = {
     "slug": "best-video-conferencing-software",
     "plural": "Video Conferencing Software",
@@ -12,13 +12,13 @@ VC = {
     ],
     "criteria": [("Meeting features", 25), ("Scale & limits", 15), ("Recording & AI", 15),
                  ("Admin, security & integrations", 15), ("Ease of use", 15), ("Price & value", 15)],
-    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page, billed annually where shown, first checked Nov 1, 2026 and re-verified Nov 13, 2026. On Nov 1, Zoom's Pro product page showed $15.99 billed monthly; we use the pricing page's $16.99. On Nov 13, Google's pricing page also showed an introductory offer for new customers (Business Starter $4.90 per user for the first 3 months); we list the standard price. Zoho Meeting's per-tier prices didn't render on Nov 13, so its $1 starting price is as of Nov 1. On Dec 13, 2026, Webex's US pricing page listed Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month); on Nov 13 it had listed only its free plan and Enterprise (priced by quote). Zoho Meeting's price rises with the participant tier. Whereby's page does not say whether its prices are monthly or annual billing. G2 lists Google Meet under Google Workspace.",
+    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page, billed annually where shown, first checked Nov 1, 2026 and re-verified Nov 13 and Dec 23, 2026. On Dec 23, Zoom, Webex and Whereby prices were unchanged; Google's and Zoho Meeting's pricing pages did not render plan prices (their meeting limits were unchanged) and Microsoft's page could not be freshly re-read, so those prices are as last verified. On Nov 1, Zoom's Pro product page showed $15.99 billed monthly; we use the pricing page's $16.99. On Nov 13, Google's pricing page also showed an introductory offer for new customers (Business Starter $4.90 per user for the first 3 months); we list the standard price. Zoho Meeting's per-tier prices didn't render on Nov 13, so its $1 starting price is as of Nov 1. On Dec 13, 2026, Webex's US pricing page listed Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month); on Nov 13 it had listed only its free plan and Enterprise (priced by quote). Zoho Meeting's price rises with the participant tier. Whereby's page offers monthly or annual billing (annual saves 17%) but lists only one price per plan, without saying which billing it reflects. G2 lists Google Meet under Google Workspace.",
     "tools": {
         "zoom": {
             "name": "Zoom Workplace", "short": "Zoom", "url": "https://www.zoom.com/",
             "bf": "Best overall for meetings, recording and AI notes",
             "price": "$14.16/user/mo", "price_note": "Pro, billed annually ($16.99 monthly); Business $18.33", "trial": "Free plan (40-minute meetings, 100 participants)", "trial_short": "Free plan",
-            "g2": ("4.5", "56,476", "https://www.g2.com/products/zoom-workplace/reviews"),
+            "g2": ("4.5", "56,595", "https://www.g2.com/products/zoom-workplace/reviews"),
             "scores": [5, 4.5, 5, 4.5, 4.5, 4],
             "what": "Zoom Workplace is Zoom's meetings platform, with chat, whiteboards and AI Companion built in. Pro ($14.16 per user billed annually) allows 30-hour meetings for 100 participants with 10 GB of cloud recording per license; Business ($18.33) raises meetings to 300 participants and unlimited whiteboards.",
             "who": "Teams that meet with clients and partners outside the company and want recordings and AI summaries without extra add-ons.",
@@ -32,7 +32,7 @@ VC = {
             "name": "Microsoft Teams", "short": "Microsoft Teams", "url": "https://www.microsoft.com/en-us/microsoft-teams/",
             "bf": "Best value, and best for Microsoft 365 companies",
             "price": "$4/user/mo", "price_note": "Teams Essentials, paid yearly; Microsoft 365 Business Basic $7", "trial": "Free plan (60-minute meetings, 100 participants); 1-month trial", "trial_short": "Free plan + 1-month trial",
-            "g2": ("4.4", "19,455", "https://www.g2.com/products/microsoft-teams/reviews"),
+            "g2": ("4.4", "19,565", "https://www.g2.com/products/microsoft-teams/reviews"),
             "scores": [4.5, 5, 4, 5, 3.5, 5],
             "what": "Microsoft Teams combines meetings, chat and file sharing. Teams Essentials ($4 per user paid yearly) allows 300 participants, 30-hour meetings and 10 GB of cloud storage per user; Microsoft 365 Business Basic ($7) adds business email and Office web apps, and Business Standard with Copilot ($23.50) adds webinars.",
             "who": "Companies that run on Microsoft 365, or any team that wants large, long meetings for the lowest per-user price.",
@@ -58,7 +58,7 @@ VC = {
             "name": "Webex", "short": "Webex", "url": "https://www.webex.com/",
             "bf": "Best for large enterprises with strict security needs",
             "price": "$12/license/mo", "price_note": "Meet, $144 per license a year; Suite (Meet + Call) $270 a year; Enterprise by quote", "trial": "Free plan (40-minute meetings, 100 attendees)", "trial_short": "Free plan",
-            "g2": ("4.2", "18,935", "https://www.g2.com/products/cisco-webex-suite/reviews"),
+            "g2": ("4.2", "18,960", "https://www.g2.com/products/cisco-webex-suite/reviews"),
             "scores": [4.5, 4.5, 4.5, 5, 3.5, 3],
             "what": "Webex is Cisco's meetings, calling and messaging platform. The free plan allows unlimited meetings of up to 40 minutes for 100 attendees with local recording; Meet ($144 per license a year) allows 24-hour meetings for 200 attendees with 10 GB of cloud recording and the AI Assistant, Suite ($270) adds calling, and Enterprise, priced by quote, raises meetings to 1,000 attendees with unlimited cloud recording.",
             "who": "Large organizations, often already on Cisco hardware or calling, that need big meetings and tight security controls.",
@@ -71,7 +71,7 @@ VC = {
             "name": "Zoho Meeting", "short": "Zoho Meeting", "url": "https://www.zoho.com/meeting/",
             "bf": "Best budget pick for small teams",
             "price": "From $1/host/mo", "price_note": "Standard, smallest participant tier; price rises with participants (10 to 250)", "trial": "Free plan (60-minute meetings, 100 participants); 14-day trial", "trial_short": "Free plan + 14-day trial",
-            "g2": ("4.5", "1,274", "https://www.g2.com/products/zoho-meeting/reviews"),
+            "g2": ("4.5", "1,288", "https://www.g2.com/products/zoho-meeting/reviews"),
             "scores": [4, 3.5, 3.5, 3.5, 4, 5],
             "what": "Zoho Meeting is a meetings and webinar tool from the Zoho suite, priced per host by participant tier (10, 25, 50, 100, 150, 200 or 250). Standard and Professional allow 24-hour meetings and 5 GB of recording storage per host; Professional adds recording transcripts and meeting keynotes.",
             "who": "Small businesses and freelancers that host small meetings and want the lowest possible bill, especially if they already use Zoho.",

@@ -235,14 +235,14 @@
     "note": "Re-checked both pricing pages on Dec 21, 2026: plan prices, send limits, seats and automation limits are unchanged. Added support details (24/7 email on MailerLite Comfort, 30 days of email support on Mailchimp Free) and Mailchimp's 1-month Premium trial through sales."
   },
   "/tools/best-video-conferencing-software/": {
-    "updated": "2026-12-14",
-    "checked": "2026-11-13",
-    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording. Dec 14: corrected Microsoft Teams billing: Teams Essentials is yearly only, and Business Basic is also offered month to month at $8.40."
+    "updated": "2026-12-23",
+    "checked": "2026-12-23",
+    "note": "Re-checked vendor pricing pages on Dec 23, 2026: Zoom, Webex and Whereby prices and meeting limits are unchanged, and Google Meet's participant and recording limits are unchanged. Updated G2 review counts for Zoom, Microsoft Teams, Webex and Zoho Meeting; no ratings or rankings changed. Microsoft, Google and Zoho Meeting prices are as last verified (see the pricing footnote)."
   },
   "/tools/best-zoom-alternatives/": {
-    "updated": "2026-12-14",
-    "checked": "2026-11-13",
-    "note": "Webex's pricing page now lists Meet at $144 and Suite at $270 per license a year (shown as $12 and $22.50 a month), so Webex's starting price changed from Free to $12 a month; Meet includes the AI Assistant, 200 attendees and 10 GB of cloud recording. Dec 14: corrected Microsoft Teams billing: Teams Essentials is yearly only, and Business Basic is also offered month to month at $8.40."
+    "updated": "2026-12-23",
+    "checked": "2026-12-23",
+    "note": "Re-checked vendor pricing pages on Dec 23, 2026: Zoom, Webex and Whereby prices and meeting limits are unchanged, and Google Meet's participant and recording limits are unchanged. Updated G2 review counts for Zoom, Microsoft Teams, Webex and Zoho Meeting; no ratings or rankings changed. Microsoft, Google and Zoho Meeting prices are as last verified (see the pricing footnote)."
   },
   "/compare/hubspot-vs-activecampaign/": {
     "updated": "2026-11-13",
