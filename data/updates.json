@@ -245,24 +245,24 @@
     "note": "Re-checked vendor pricing pages on Dec 23, 2026: Zoom, Webex and Whereby prices and meeting limits are unchanged, and Google Meet's participant and recording limits are unchanged. Updated G2 review counts for Zoom, Microsoft Teams, Webex and Zoho Meeting; no ratings or rankings changed. Microsoft, Google and Zoho Meeting prices are as last verified (see the pricing footnote)."
   },
   "/compare/hubspot-vs-activecampaign/": {
-    "updated": "2026-11-13",
-    "checked": "2026-11-13",
-    "note": "Re-verified HubSpot Marketing Hub prices, seats, contacts, onboarding fees and limits and ActiveCampaign plan prices, users and features on vendor pages: no changes. HubSpot's comparison table no longer shows an A/B testing row, so that line is unchanged and unconfirmed."
+    "updated": "2026-12-24",
+    "checked": "2026-12-24",
+    "note": "Re-verified HubSpot Marketing Hub prices, seats, contacts, onboarding fees and limits and ActiveCampaign plan prices on vendor pages: no price changes. G2 review counts refreshed (both still 4.4/5)."
   },
   "/tools/best-hris-software/": {
-    "updated": "2026-11-14",
-    "checked": "2026-11-14",
-    "note": "Re-verified prices and plans for all 6 HRIS tools on vendor pages (no list-price changes; Rippling's page now says plans start at $8 per employee with a monthly base fee, without stating the fee; Zoho People's plan prices still don't render) and refreshed G2 (Zoho People 4.5 → 4.4; review counts updated)."
+    "updated": "2026-12-24",
+    "checked": "2026-12-24",
+    "note": "Re-verified prices and plans for all 6 HRIS tools on vendor pages: no list-price changes (Zoho People's plan prices still don't display on its pricing page). Refreshed G2: Factorial 4.4 → 4.3 (111 reviews); BambooHR, Rippling, Zoho People, HiBob and Connecteam review counts updated."
   },
   "/tools/best-bamboohr-alternatives/": {
-    "updated": "2026-11-14",
-    "checked": "2026-11-14",
-    "note": "Re-verified prices and plans for all 6 HRIS tools on vendor pages (no list-price changes; Rippling's page now says plans start at $8 per employee with a monthly base fee, without stating the fee; Zoho People's plan prices still don't render) and refreshed G2 (Zoho People 4.5 → 4.4; review counts updated)."
+    "updated": "2026-12-24",
+    "checked": "2026-12-24",
+    "note": "Re-verified prices and plans for all 6 HRIS tools on vendor pages: no list-price changes (Zoho People's plan prices still don't display on its pricing page). Refreshed G2: Factorial 4.4 → 4.3 (111 reviews); BambooHR, Rippling, Zoho People, HiBob and Connecteam review counts updated."
   },
   "/compare/bamboohr-vs-rippling/": {
-    "updated": "2026-11-14",
-    "checked": "2026-11-14",
-    "note": "Re-verified BambooHR plan prices, job openings, add-ons and terms and Rippling's starting price on vendor pages: no price changes; Rippling's page now says plans also carry a monthly base fee it doesn't state, so the entry-price row and footnote mention it."
+    "updated": "2026-12-24",
+    "checked": "2026-12-24",
+    "note": "Re-verified BambooHR plan prices, job openings, add-ons and terms and Rippling's $8 starting price and unstated base fee on vendor pages: no price changes. G2 review counts refreshed."
   },
   "/compare/zoom-vs-teams/": {
     "updated": "2026-11-15",
@@ -673,5 +673,15 @@
     "updated": "2026-12-22",
     "checked": "2026-12-22",
     "note": "Added Hexnode UEM's plan detail from its pricing page: Pro, Enterprise and Ultimate prices ($2.20 to $4.70 per device), Ultra on request, technicians per plan, the first plan for 10 features such as Autopilot and patching, and monthly costs at 15 and 50 devices."
+  },
+  "/tools/microsoft-intune-review/": {
+    "updated": "2026-12-24",
+    "checked": "2026-12-24",
+    "note": "Added plan detail from Microsoft's pricing pages: Intune Plan 1, the Microsoft 365 plans that include it, Plan 2 and Intune Suite add-ons, per-user add-on prices and monthly costs at 25 and 100 users."
+  },
+  "/tools/se-ranking-review/": {
+    "updated": "2026-12-24",
+    "checked": "2026-12-24",
+    "note": "Added plan detail from SE Ranking's pricing page: Core and Growth limits for projects, seats, tracked keywords, audits, history and API credits, add-on prices, trial caps and cost per 1,000 tracked keywords."
   }
 }

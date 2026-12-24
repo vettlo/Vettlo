@@ -5743,5 +5743,338 @@
       "The page's plan bullets place SSO, LDAP, environments and Git version control on Business, while its comparison table lists them under Enterprise.",
       "Price per 1,000 executions is our arithmetic from the listed price and execution allowance."
     ]
+  },
+  "Microsoft Intune": {
+    "checked": "2026-12-24",
+    "source": [
+      "Microsoft Intune pricing",
+      "https://www.microsoft.com/en-us/security/microsoft-intune-pricing"
+    ],
+    "plans": [
+      [
+        "Microsoft Intune Plan 1",
+        "$8.00 per user a month, paid yearly",
+        "Manage Windows, macOS, iOS and Android devices from one console; security rules for work apps and devices; remote setup and remote wipe; protection for business data on personal devices; automatic security patches"
+      ],
+      [
+        "Microsoft 365 Business Premium",
+        "$22.00 per user a month, paid yearly ($18.79 without Teams)",
+        "Includes Intune Plan 1 with Microsoft 365 apps and security; designed for up to 300 employees"
+      ],
+      [
+        "Microsoft 365 E3",
+        "$39.00 per user a month, paid yearly ($30.45 without Teams)",
+        "Includes Intune Plan 1 (unified endpoint management and protection); Microsoft's FAQ says Remote Help, Advanced Analytics and Plan 2 capabilities are added starting July 2026"
+      ],
+      [
+        "Microsoft 365 E5",
+        "$60.00 per user a month, paid yearly ($51.45 without Teams)",
+        "Everything in E3 plus Endpoint Privilege Management, Cloud PKI and Enterprise Application Management"
+      ],
+      [
+        "Intune Plan 2 (add-on)",
+        "$4.00 per user a month",
+        "Specialty and shared device management, Microsoft Tunnel for Mobile Application Management, firmware-over-the-air (FOTA) updates; requires Plan 1"
+      ],
+      [
+        "Microsoft Intune Suite (add-on)",
+        "$10.00 per user a month",
+        "Remote Help, Endpoint Privilege Management, Advanced Analytics, Enterprise Application Management and Cloud PKI in one add-on; requires Plan 1"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Windows, macOS, iOS and Android management",
+        "Plan 1"
+      ],
+      [
+        "Remote setup and remote wipe",
+        "Plan 1"
+      ],
+      [
+        "App protection for work data on personal devices",
+        "Plan 1"
+      ],
+      [
+        "Intune at no extra cost in a Microsoft 365 bundle",
+        "Business Premium"
+      ],
+      [
+        "Specialty and shared device management",
+        "Plan 2 add-on ($4); in E3 from July 2026"
+      ],
+      [
+        "Microsoft Tunnel for Mobile Application Management",
+        "Plan 2 add-on ($4) or Intune Suite"
+      ],
+      [
+        "Remote Help",
+        "Add-on ($3.50); in E3 from July 2026"
+      ],
+      [
+        "Advanced Analytics",
+        "Add-on ($5); in E3 from July 2026"
+      ],
+      [
+        "Endpoint Privilege Management",
+        "Add-on ($3); included in E5"
+      ],
+      [
+        "Cloud PKI and Enterprise Application Management",
+        "Add-ons ($2 each); included in E5"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Intune Plan 1",
+        "Business Premium",
+        "Microsoft 365 E3",
+        "Microsoft 365 E5"
+      ],
+      "rows": [
+        [
+          "Price per user a month, paid yearly",
+          "$8.00",
+          "$22.00",
+          "$39.00",
+          "$60.00"
+        ],
+        [
+          "Price without Teams",
+          "Not applicable",
+          "$18.79",
+          "$30.45",
+          "$51.45"
+        ],
+        [
+          "Employee limit stated",
+          "None stated",
+          "Up to 300",
+          "None stated",
+          "None stated"
+        ],
+        [
+          "Remote Help",
+          "$3.50 add-on",
+          "$3.50 add-on",
+          "Included from July 2026",
+          "Included from July 2026"
+        ],
+        [
+          "Endpoint Privilege Management",
+          "$3 add-on",
+          "$3 add-on",
+          "$3 add-on",
+          "Included"
+        ],
+        [
+          "Cloud PKI",
+          "$2 add-on",
+          "$2 add-on",
+          "$2 add-on",
+          "Included"
+        ],
+        [
+          "Monthly cost for 25 users, at listed rates",
+          "$200",
+          "$550",
+          "$975",
+          "$1,500"
+        ],
+        [
+          "Monthly cost for 100 users, at listed rates",
+          "$800",
+          "$2,200",
+          "$3,900",
+          "$6,000"
+        ]
+      ]
+    },
+    "notes": [
+      "Every price is per user a month on an annual subscription that renews automatically; Microsoft notes that E3 and E5 prices may vary with your Microsoft agreement.",
+      "Intune is also included in Microsoft 365 F1 and F3 and in Enterprise Mobility + Security E3 and E5; the pricing page doesn't print prices for those plans.",
+      "All add-ons require Intune Plan 1. Microsoft's FAQ calls the $10 Intune Suite the better value when deploying two or more modules; Plan 1 plus the Suite comes to $18 per user a month.",
+      "The free trial lasts one month, needs a credit card and turns into a paid subscription unless cancelled; after paid billing starts there is a 7-day window to cancel for a prorated refund.",
+      "Copilot in Intune isn't part of any Intune plan: it needs Microsoft Security Copilot with provisioned security compute units.",
+      "Microsoft's FAQ gives the E3 additions as both 'starting July 2026' and 'starting CY26 Q3', with a 30-day Message Center notice before they switch on.",
+      "Per-user pricing doesn't change with the number of devices a person uses.",
+      "Monthly costs at 25 and 100 users are our arithmetic from the listed per-user prices."
+    ]
+  },
+  "SE Ranking": {
+    "checked": "2026-12-24",
+    "source": [
+      "SE Ranking pricing plans",
+      "https://seranking.com/subscription.html"
+    ],
+    "plans": [
+      [
+        "Core",
+        "$129/mo billed monthly; $103.20/mo billed annually",
+        "10 projects, 2,000 keywords tracked daily, 1 manager seat, 250,000 audited pages a month, 6 months of history, 25 AI visibility prompts a day across 5 LLMs, 25K API credits a month"
+      ],
+      [
+        "Growth",
+        "$279/mo billed monthly; $223.20/mo billed annually",
+        "30 projects, 5,000 keywords tracked daily, 3 manager seats, 2 million audited pages a month, all-time history, guest links, page changes monitoring, dedicated support and personalized onboarding, 100K API credits a month"
+      ],
+      [
+        "Enterprise",
+        "Custom pricing (talk to sales)",
+        "Full API and advanced integrations, flexible terms"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Daily rank tracking",
+        "Core"
+      ],
+      [
+        "Website and on-page audit",
+        "Core"
+      ],
+      [
+        "Unlimited keyword, competitor and backlink research",
+        "Core"
+      ],
+      [
+        "Local and Map Rank Tracker (1,500 keywords)",
+        "Core"
+      ],
+      [
+        "AI visibility tracking (25 prompts a day, 5 LLMs)",
+        "Core"
+      ],
+      [
+        "Data Studio, Matomo, Google Analytics and Search Console integrations",
+        "Core"
+      ],
+      [
+        "API credits with MCP access",
+        "Core"
+      ],
+      [
+        "Historical data for the life of each project",
+        "Growth"
+      ],
+      [
+        "Page changes monitoring and guest links",
+        "Growth"
+      ],
+      [
+        "Dedicated customer support and personalized onboarding",
+        "Growth"
+      ],
+      [
+        "Full API and advanced integrations",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Core",
+        "Growth"
+      ],
+      "rows": [
+        [
+          "Price a month, billed annually",
+          "$103.20",
+          "$223.20"
+        ],
+        [
+          "Price a month, billed monthly",
+          "$129",
+          "$279"
+        ],
+        [
+          "Projects",
+          "10",
+          "30"
+        ],
+        [
+          "Manager seats",
+          "1",
+          "3"
+        ],
+        [
+          "Keywords tracked daily",
+          "2,000",
+          "5,000"
+        ],
+        [
+          "Keyword database expansion",
+          "17,500",
+          "50,000"
+        ],
+        [
+          "Audited pages a month",
+          "250,000",
+          "2 million"
+        ],
+        [
+          "Max pages per project",
+          "250,000",
+          "1 million"
+        ],
+        [
+          "On-page checker and SERP analyzer",
+          "50",
+          "1,000"
+        ],
+        [
+          "Data export rows",
+          "50,000",
+          "100,000"
+        ],
+        [
+          "Historical data",
+          "6 months",
+          "All time"
+        ],
+        [
+          "Locations",
+          "3",
+          "3"
+        ],
+        [
+          "Local and Map Rank Tracker keywords",
+          "1,500",
+          "1,500"
+        ],
+        [
+          "Content articles",
+          "25",
+          "50"
+        ],
+        [
+          "AI visibility prompts",
+          "25 a day, 5 LLMs",
+          "25 a day, 5 LLMs"
+        ],
+        [
+          "API credits a month",
+          "25,000",
+          "100,000"
+        ],
+        [
+          "Yearly cost, billed annually",
+          "$1,238.40",
+          "$2,678.40"
+        ],
+        [
+          "Monthly cost per 1,000 daily tracked keywords, billed annually",
+          "$51.60",
+          "$44.64"
+        ]
+      ]
+    },
+    "notes": [
+      "Annual billing saves 20%; annual subscriptions also come with free assisted migration, while monthly plans use self-serve import.",
+      "Add-ons listed on the page: extra manager seats from $16, extra tracked keywords from $22.40 on Core and $32 on Growth, extra locations from $18.40 and extra content articles from $39.20. The page doesn't state the block size each 'from' price buys.",
+      "The Agency Pack costs $69 a month, billed annually only, and adds 30 client seats, white label, unlimited scheduled reporting with AI summaries, an Agency Catalog listing and a Lead Generator.",
+      "An API add-on is listed at $45 a month billed annually ($48 monthly); the separate SE Ranking API product starts at $179 a month, annual only.",
+      "The 14-day free trial needs no credit card and is capped at 10 projects, 750 tracked keywords a day, 20 AI prompts a day and AI competitive research for up to 3 domains.",
+      "Yearly and per-1,000-keyword costs are our arithmetic from the listed annual-billing prices and keyword allowances."
+    ]
   }
 }
