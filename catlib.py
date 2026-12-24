@@ -247,7 +247,7 @@ def compare_page(cat, a, b, date, pick_a, pick_b, summary, cost_intro, cost_rows
 <div class="vs"><div><h3>Pick {an} if…</h3><ul>{li(pick_a)}</ul></div><div><h3>Pick {bn} if…</h3><ul>{li(pick_b)}</ul></div></div></section>
 <section id="cost"><h2>What it costs</h2><p class="prose">{cost_intro}</p>
 <div class="table-wrap"><table><thead><tr><th>Need</th><th>{an} plan</th><th>{an} per year</th><th>{bn} plan</th><th>{bn} per year</th></tr></thead><tbody>{cost}</tbody></table></div>
-<p class="small muted">{cost_note} Prices from <a href="{A['url']}" target="_blank" rel="noopener">{an}</a> and <a href="{B['url']}" target="_blank" rel="noopener">{bn}</a> pricing pages, checked {hdate(page_dates(url, date, date)[1])}.</p></section>
+<p class="small muted">{cost_note} Prices from <a href="{A['url']}" target="_blank" rel="sponsored nofollow noopener">{an}</a> and <a href="{B['url']}" target="_blank" rel="sponsored nofollow noopener">{bn}</a> pricing pages, checked {hdate(page_dates(url, date, date)[1])}.</p></section>
 <section id="features"><h2>Plans and features side by side</h2>
 <div class="table-wrap"><table><thead><tr><th>Feature</th><th>{an}</th><th>{bn}</th></tr></thead><tbody>{frows}</tbody></table></div>
 <p class="small muted">"Listed from" means the feature first appears on that plan on the vendor's public pricing page.</p></section>

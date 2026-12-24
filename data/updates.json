@@ -683,5 +683,10 @@
     "updated": "2026-12-24",
     "checked": "2026-12-24",
     "note": "Added plan detail from SE Ranking's pricing page: Core and Growth limits for projects, seats, tracked keywords, audits, history and API credits, add-on prices, trial caps and cost per 1,000 tracked keywords."
+  },
+  "/compare/lemlist-vs-instantly/": {
+    "updated": "2026-12-24",
+    "checked": "2026-12-24",
+    "note": "New comparison: lemlist and Instantly plans and prices from their pricing pages, yearly costs for four team setups, sending caps, warm-up, LinkedIn steps, contact data credits and G2 ratings."
   }
 }

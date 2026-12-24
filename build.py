@@ -920,7 +920,7 @@ page("/compare/hubspot-vs-pipedrive/", f"HubSpot vs Pipedrive ({YEAR}): Pricing 
 <tr><td>Plus sequences, automation and forecasting</td><td>Professional ($90 + $1,500 onboarding)</td><td class="num">$12,300</td><td>Growth ($39)</td><td class="num">$4,680</td></tr>
 <tr><td>Plus custom reports</td><td>Professional ($90 + $1,500 onboarding)</td><td class="num">$12,300</td><td>Premium ($59)</td><td class="num">$7,080</td></tr>
 </tbody></table></div>
-<p class="small muted">Prices from <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="noopener">HubSpot</a> and <a href="https://www.pipedrive.com/en/pricing" target="_blank" rel="noopener">Pipedrive</a> pricing pages, checked {CMP_CHECKED_H}.</p></section>
+<p class="small muted">Prices from <a href="https://www.hubspot.com/pricing/sales" target="_blank" rel="sponsored nofollow noopener">HubSpot</a> and <a href="https://www.pipedrive.com/en/pricing" target="_blank" rel="sponsored nofollow noopener">Pipedrive</a> pricing pages, checked {CMP_CHECKED_H}.</p></section>
 
 <section id="features"><h2>Plan features side by side</h2>
 <div class="table-wrap"><table><thead><tr><th>Feature</th><th>HubSpot Sales Hub</th><th>Pipedrive</th></tr></thead><tbody>
