@@ -1,4 +1,4 @@
-# Email marketing software. Prices and G2 ratings checked Oct 26, 2026; EmailOctopus added Nov 24, 2026.
+# Email marketing software. Prices and G2 ratings checked Oct 26, 2026; EmailOctopus added Nov 24, 2026; re-verified Dec 25, 2026.
 EM = {
     "slug": "best-email-marketing-software",
     "plural": "Email Marketing Software",
@@ -12,7 +12,7 @@ EM = {
     ],
     "criteria": [("Email builder & templates", 15), ("Automation", 25), ("Segmentation & personalization", 15),
                  ("Deliverability & reporting", 15), ("Ease of use", 15), ("Price & value", 15)],
-    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page on Oct 26, 2026, at the smallest list size shown, billed yearly where available. Prices rise with list size. Mailchimp and Klaviyo bill monthly; Brevo prices by monthly email volume rather than contacts. Re-verified Nov 15, 2026: Mailchimp's pricing page now shows its plan prices as \"/mo for 12 months\" and doesn't show the price after that; MailerLite's and ActiveCampaign's tier prices and Mailchimp's 1,500-contact price don't appear in their page text, so those figures are as last confirmed. EmailOctopus prices are from its pricing page on Nov 24, 2026 (a Black Friday offer then took 30% off the first year of new annual Pro plans; the prices here are the regular ones).",
+    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page on Oct 26, 2026, at the smallest list size shown, billed yearly where available. Prices rise with list size. Mailchimp and Klaviyo bill monthly; Brevo prices by monthly email volume rather than contacts. All prices re-verified Dec 25, 2026; Mailchimp labels its prices \"/mo for 12 months\", and its 1,500-contact and Klaviyo's 1,000-profile prices aren't shown, so those are as last confirmed. EmailOctopus prices are from its pricing page on Nov 24, 2026 (a Black Friday offer then took 30% off the first year of new annual Pro plans; the prices here are the regular ones).",
     "tools": {
         "mailerlite": {
             "name": "MailerLite", "short": "MailerLite", "url": "https://www.mailerlite.com/",
@@ -44,7 +44,7 @@ EM = {
             "name": "ActiveCampaign", "short": "ActiveCampaign", "url": "https://www.activecampaign.com/",
             "bf": "Best for advanced automation",
             "price": "$15/mo", "price_note": "Starter, 1,000 contacts, billed yearly; Plus $49, Pro $79", "trial": "14-day trial, no card needed", "trial_short": "14-day trial",
-            "g2": ("4.4", "14,878", "https://www.g2.com/products/activecampaign/reviews"),
+            "g2": ("4.4", "14,899", "https://www.g2.com/products/activecampaign/reviews"),
             "scores": [4, 5, 4.5, 4, 3.5, 3.5],
             "what": "ActiveCampaign is a marketing automation platform with a multi-step automation builder and 950+ recipes. Starter caps automations at 5 actions each; Plus ($49 at 1,000 contacts billed yearly) removes the cap and adds landing pages and CRM features; Pro ($79) adds predictive sending and conditional content.",
             "who": "B2B and B2C marketers who build multi-step journeys with branching, goals and lead scoring.",
@@ -57,7 +57,7 @@ EM = {
             "name": "Brevo", "short": "Brevo", "url": "https://www.brevo.com/",
             "bf": "Best for high-volume senders on a budget",
             "price": "$8.08/mo", "price_note": "Starter, 5,000 emails a month, billed yearly ($9 monthly); Standard $16.17", "trial": "Free plan (300 emails a day)", "trial_short": "Free plan",
-            "g2": ("4.5", "2,783", "https://www.g2.com/products/brevo-marketing-platform/reviews"),
+            "g2": ("4.5", "2,823", "https://www.g2.com/products/brevo-marketing-platform/reviews"),
             "scores": [4, 4, 4, 4, 4, 5],
             "what": "Brevo (formerly Sendinblue) combines email, SMS and transactional email, priced by monthly email volume rather than contacts. Standard adds unlimited multi-step automations, A/B testing, send-time optimization and a landing page, and removes the Brevo footer; Professional ($449.08 a month billed yearly) adds WhatsApp, 10 seats and phone support.",
             "who": "Businesses with large lists that send a few campaigns a month and want marketing and transactional email in one place.",
@@ -97,7 +97,7 @@ EM = {
             "name": "Kit", "short": "Kit", "url": "https://kit.com/",
             "bf": "Best for creators and newsletters",
             "price": "$33/mo", "price_note": "Creator, 1,000 subscribers, billed yearly ($390 a year)", "trial": "Free plan (up to 10,000 subscribers); 14-day trial", "trial_short": "Free plan + 14-day trial",
-            "g2": ("4.4", "236", "https://www.g2.com/products/convertkit-kit/reviews"),
+            "g2": ("4.3", "237", "https://www.g2.com/products/convertkit-kit/reviews"),
             "scores": [3.5, 4, 3.5, 3.5, 4.5, 4],
             "what": "Kit (formerly ConvertKit) is email marketing for creators. The free plan covers up to 10,000 subscribers with unlimited broadcasts, landing pages and forms; Creator adds visual automations and sequences; Pro adds a newsletter referral system, deliverability reporting and advanced reporting.",
             "who": "Creators, writers and solo businesses that grow and monetize a newsletter.",
@@ -138,7 +138,7 @@ alternatives_page(EM, "mailchimp", "best-mailchimp-alternatives",
       ["Multiple automation triggers need Power", "Fewer integrations than Mailchimp"]),
      ("brevo", "Best for large lists",
       ["Priced by emails sent, not contacts", "Unlimited automations on Standard"],
-      ["No automation on Starter", "Extra seats are paid add-ons below Professional"]),
+      ["Starter limits automation to 2,000 contacts", "Extra seats are paid add-ons below Professional"]),
      ("activecampaign", "Best for advanced automation",
       ["Most capable automation builder", "14-day trial, no card needed"],
       ["Starter caps automations at 5 actions", "Steeper learning curve"]),
