@@ -17,7 +17,7 @@ ACC = {
         "quickbooks": {
             "name": "QuickBooks Online", "short": "QuickBooks", "url": "https://quickbooks.intuit.com/",
             "bf": "Best overall for US small businesses",
-            "price": "$38/mo", "price_note": "Simple Start, 1 user, regular price; Essentials $85 (3 users), Plus $140 (5 users)", "trial": "30-day trial; intro discount for new customers", "trial_short": "30-day trial",
+            "price": "$38/mo", "price_note": "Simple Start, 1 user, regular price; Essentials $85 (3 users), Plus $140 (5 users)", "trial": "QuickBooks Free plan (1 user, 2 invoices a month); 30-day trial of paid plans; intro discount for new customers", "trial_short": "Free plan + 30-day trial",
             "g2": ("4.0", "3,932", "https://www.g2.com/products/quickbooks-online/reviews"),
             "scores": [5, 4.5, 4.5, 4.5, 4, 3],
             "what": "QuickBooks Online is one of the most widely used small business accounting tools in the US. Simple Start covers one user with bookkeeping, invoicing and automated bill pay; Plus adds inventory tracking and project profitability for up to 5 users, and Advanced supports 25 users with bill approval workflows.",

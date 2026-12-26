@@ -110,14 +110,14 @@
     "note": "Re-verified Asana, ClickUp, monday.com, Smartsheet, Wrike and Trello prices, seat limits, automation caps and trials on vendor pages on Dec 19, 2026 (no price changes) and refreshed G2 review counts (ratings unchanged)."
   },
   "/tools/best-accounting-software/": {
-    "updated": "2026-12-21",
+    "updated": "2026-12-26",
     "checked": "2026-12-21",
-    "note": "Re-checked all 6 tools on their vendor pricing pages on Dec 21, 2026: regular prices are unchanged, and Zoho Books no longer states a $50K revenue limit on its free plan, which it now describes as 1 user plus an accountant with up to 1,000 invoices a year. G2 review counts refreshed (ratings unchanged; e.g. Sage Intacct 4,544 to 4,652, QuickBooks Online 3,925 to 3,932)."
+    "note": "Dec 26: QuickBooks Online's pricing page lists QuickBooks Free at $0 (1 user, 2 invoices a month, 1 bank account), so its free-plan and trial details are updated. Earlier (Dec 21): Re-checked all 6 tools on their vendor pricing pages on Dec 21, 2026: regular prices are unchanged, and Zoho Books no longer states a $50K revenue limit on its free plan, which it now describes as 1 user plus an accountant with up to 1,000 invoices a year. G2 review counts refreshed (ratings unchanged; e.g. Sage Intacct 4,544 to 4,652, QuickBooks Online 3,925 to 3,932)."
   },
   "/tools/best-quickbooks-alternatives/": {
-    "updated": "2026-12-21",
+    "updated": "2026-12-26",
     "checked": "2026-12-21",
-    "note": "Re-checked all 6 tools on their vendor pricing pages on Dec 21, 2026: regular prices are unchanged, and Zoho Books no longer states a $50K revenue limit on its free plan, which it now describes as 1 user plus an accountant with up to 1,000 invoices a year. G2 review counts refreshed (ratings unchanged; e.g. Sage Intacct 4,544 to 4,652, QuickBooks Online 3,925 to 3,932)."
+    "note": "Dec 26: QuickBooks Online's pricing page lists QuickBooks Free at $0 (1 user, 2 invoices a month, 1 bank account), so its free-plan and trial details are updated. Earlier (Dec 21): Re-checked all 6 tools on their vendor pricing pages on Dec 21, 2026: regular prices are unchanged, and Zoho Books no longer states a $50K revenue limit on its free plan, which it now describes as 1 user plus an accountant with up to 1,000 invoices a year. G2 review counts refreshed (ratings unchanged; e.g. Sage Intacct 4,544 to 4,652, QuickBooks Online 3,925 to 3,932)."
   },
   "/tools/best-help-desk-software/": {
     "updated": "2026-12-22",
@@ -265,9 +265,9 @@
     "note": "Re-verified BambooHR plan prices, job openings, add-ons and terms and Rippling's $8 starting price and unstated base fee on vendor pages: no price changes. G2 review counts refreshed."
   },
   "/compare/zoom-vs-teams/": {
-    "updated": "2026-11-15",
-    "checked": "2026-11-15",
-    "note": "Re-verified Zoom Workplace Pro and Business prices, participants, meeting length, storage and AI features on zoom.us/pricing and Microsoft's Teams business plan prices on its comparison page (unchanged; Teams' free plan isn't listed there, so its limits are as last verified Nov 13), and refreshed G2 review counts (ratings unchanged)."
+    "updated": "2026-12-26",
+    "checked": "2026-12-26",
+    "note": "Re-verified Zoom Workplace Pro and Business prices, participants, meeting length and cloud storage on zoom.us/pricing and Microsoft's Teams Essentials, Business Basic and Business Standard with Copilot prices on its business comparison page: no changes. Teams' free plan isn't described on that page, so its limits are as last verified Nov 13. G2 review counts refreshed (Zoom Workplace 56,587, Microsoft Teams 19,568; ratings unchanged)."
   },
   "/tools/best-issue-tracking-software/": {
     "updated": "2026-12-09",
@@ -455,9 +455,9 @@
     "note": "Added Help Scout's annual and monthly prices for all four plans, user limits, inboxes, workflows, AI agent pricing and team-size costs from its pricing page."
   },
   "/compare/freshbooks-vs-quickbooks/": {
-    "updated": "2026-12-10",
-    "checked": "2026-11-16",
-    "note": "FreshBooks' new-customer offer is now 80% off for 3 months (was 4), so the first year on Lite comes to $220.80 by our calculation. Regular prices were last verified on both pricing pages Nov 16, 2026."
+    "updated": "2026-12-26",
+    "checked": "2026-12-26",
+    "note": "Re-verified both pricing pages on Dec 26, 2026: regular prices, client caps, user limits and FreshBooks' 80%-off-for-3-months offer are unchanged. The comparison now also shows QuickBooks Free, listed on QuickBooks' pricing page at $0 (1 user, 2 invoices a month, 1 bank account, no accountant access). G2 ratings unchanged."
   },
   "/tools/best-social-media-management-tools/": {
     "updated": "2026-12-10",
@@ -688,5 +688,20 @@
     "updated": "2026-12-24",
     "checked": "2026-12-24",
     "note": "New comparison: lemlist and Instantly plans and prices from their pricing pages, yearly costs for four team setups, sending caps, warm-up, LinkedIn steps, contact data credits and G2 ratings."
+  },
+  "/tools/quickbooks-online-review/": {
+    "updated": "2026-12-26",
+    "checked": "2026-12-26",
+    "note": "Re-verified all four QuickBooks Online plans on its pricing page (prices, users and accountant seats unchanged) and added the QuickBooks Free plan listed there: $0 for 1 user, up to 2 invoices a month and 1 connected bank account."
+  },
+  "/tools/360learning-review/": {
+    "updated": "2026-12-26",
+    "checked": "2026-12-26",
+    "note": "Added plan detail from 360Learning's pricing and Team plan pages: Team at $8 per active user a month for up to 100 users, $2 add-on solutions, how active users are billed, quoted Business and Enterprise plans, and monthly costs at 25, 50 and 100 users."
+  },
+  "/tools/docebo-review/": {
+    "updated": "2026-12-26",
+    "checked": "2026-12-26",
+    "note": "Added plan detail from Docebo's pricing page: Elevate, Enterprise, Federal and Skills Intelligence packages, included integrations (4 or 6), extended-enterprise domains, which of 13 add-on packs each plan includes, AI credit options and how usage-based pricing works."
   }
 }

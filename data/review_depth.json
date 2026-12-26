@@ -255,9 +255,10 @@
     ]
   },
   "QuickBooks Online": {
-    "checked": "2026-11-04",
+    "checked": "2026-12-26",
     "source": ["QuickBooks Online pricing", "https://quickbooks.intuit.com/pricing/"],
     "plans": [
+      ["QuickBooks Free", "$0/mo, no credit card required", "1 user, no accountant access; track income and expenses, up to 2 invoices a month, 1 connected bank account, profit and loss, balance sheet and account quick reports; chat support; no mobile app or third-party integrations"],
       ["Simple Start", "$38/mo regular price ($19/mo for 3 months, new customers)", "1 user plus 2 accountants; automated bookkeeping, invoicing and payments, bill pay with free ACH, general business reports"],
       ["Essentials", "$85/mo regular price ($42.50/mo for 3 months)", "3 users plus 2 accountants; time tracking added to invoices, custom KPIs, enhanced reports"],
       ["Plus", "$140/mo regular price ($70/mo for 3 months)", "5 users plus 2 accountants; budgets, project profitability, inventory tracking, classes and locations, comprehensive reports"],
@@ -286,6 +287,7 @@
     },
     "notes": [
       "30-day free trial; the 50% discount for the first 3 months is an alternative offer for new customers.",
+      "QuickBooks Free (listed on the pricing page on Dec 26, 2026) has no phone support; the FAQ reserves phone support for Simple Start and above.",
       "Standard ACH bill payments are free up to a monthly allotment, then $0.50 per transaction.",
       "Payroll is an optional add-on at checkout; the pricing page does not list its price."
     ]
@@ -6415,6 +6417,91 @@
       "Annual billing gives 20% off monthly pricing, and nonprofits can get 20% off the annual plan. Buying TalentHR and TalentLMS together gives 30% off.",
       "Priority email support on paid plans promises a first response within 1 hour, Monday to Friday 6am-11pm UTC; phone support runs Monday to Friday, 3 PM to 11 PM UTC.",
       "Per-user costs are our arithmetic from the listed monthly prices divided by the top of each plan's entry user tier."
+    ]
+  },
+  "360Learning": {
+    "checked": "2026-12-26",
+    "source": ["360Learning pricing", "https://360learning.com/pricing/"],
+    "plans": [
+      ["Team", "$8 per active user/month, billed monthly; up to 100 users", "All core features at the same price for every role (learner, author or administrator): AI-powered authoring, collaborative learning, blended learning, reporting and user management; no long-term commitment, setup fee or implementation period"],
+      ["Business", "Custom pricing (request a demo)", "Flexible user model that combines registered and monthly active users in one contract; generally an annual contract"],
+      ["Enterprise", "Custom pricing (request a demo)", "Same flexible user model as Business, generally on an annual contract; the page lists enterprise-readiness items such as dedicated account management, priority SLA and support, and HRIS/HCM and e-commerce integrations without assigning them to a plan"]
+    ],
+    "first_plan": [
+      ["AI-powered authoring", "Team"],
+      ["Collaborative learning and co-authoring", "Team"],
+      ["Blended learning", "Team"],
+      ["Reporting", "Team"],
+      ["User management", "Team"],
+      ["Coaching Solution", "Team, as a $2 per user/month add-on"],
+      ["Live Solution", "Team, as a $2 per user/month add-on"],
+      ["Globalization Solution", "Team, as a $2 per user/month add-on"],
+      ["Extended Academies Solution", "Team, as a $2 per user/month add-on"],
+      ["Registered and monthly active users combined in one contract", "Business"]
+    ],
+    "limits": {
+      "cols": ["Team", "Business", "Enterprise"],
+      "rows": [
+        ["Users", "Up to 100", "Custom", "Custom"],
+        ["Minimum users", "None; the administrator counts as an active user, so the smallest invoice is $8", "No minimum volume commitment stated", "No minimum volume commitment stated"],
+        ["Billing", "Monthly, no annual commitment", "Generally annual contracts", "Generally annual contracts"],
+        ["Who is billed", "Every active user, from account creation until deleted or deactivated", "Registered and monthly active users, as contracted", "Registered and monthly active users, as contracted"],
+        ["Add-on solutions", "$2 per user/month each (4 available)", "Not priced on the page", "Not priced on the page"],
+        ["Monthly cost, 25 active users", "$200", "Quote", "Quote"],
+        ["Monthly cost, 50 active users with Coaching and Live", "$600", "Quote", "Quote"],
+        ["Monthly cost, 100 active users with all 4 add-ons", "$1,600", "Quote", "Quote"]
+      ]
+    },
+    "notes": [
+      "Team plan: 30-day free trial, cancel at any time from account settings; after cancellation, platform data is kept for 120 days before permanent deletion, per 360Learning's Team plan page.",
+      "Per 360Learning's billing help article, each monthly cycle starts 24 hours after you subscribe; invited users are billed only once they accept the invitation, and anyone with an account at any point in a cycle is billed for that cycle, so deactivate users before the next cycle starts.",
+      "Team invoices are emailed to the platform owner at the start of each cycle; the help article mentions payment by credit card or direct bank debit.",
+      "The pricing page says Business and Enterprise have no hidden setup fees or minimum volume commitments; you can upgrade or add users at any time.",
+      "The pricing page says the platform complies with GDPR, SOC 2 and ISO 27001; SSO and Microsoft Teams or Zoom webinar integration are listed without saying which plan includes them.",
+      "Monthly costs are our arithmetic from the $8 Team price and $2 add-on price per active user."
+    ]
+  },
+  "Docebo": {
+    "checked": "2026-12-26",
+    "source": ["Docebo pricing", "https://www.docebo.com/pricing/"],
+    "plans": [
+      ["Elevate", "Pricing on request; priced by registered or active users", "Personalization, certification and compliance tracking, AI content creation and translation, admin and workflow automation, up to 4 included integrations, a dedicated account manager and customer success manager"],
+      ["Enterprise", "Pricing on request; priced by registered or active users", "Everything in Elevate plus advanced analytics, extended enterprise for up to 10 domains, a branded mobile app, Firewall Solution, up to 6 included integrations, Signature Onboarding, Elite Support, and a named account manager, customer success manager and solution engineer"],
+      ["Federal", "Pricing on request", "FedRAMP authorized learning platform for government, sold as a separate package"],
+      ["Skills Intelligence", "Pricing on request; priced by registered users", "Skills & Jobs Foundation, Workforce Intelligence and Docebo Learn integration"],
+      ["Talent Transformation", "Pricing on request; priced by registered users", "Everything in Skills Intelligence plus one of Career Developer or Talent Marketplace"],
+      ["Talent Transformation+", "Pricing on request; priced by registered users", "Everything in Skills Intelligence plus both Career Developer and Talent Marketplace"]
+    ],
+    "first_plan": [
+      ["Certification and compliance tracking", "Elevate"],
+      ["AI content creation and instant translation", "Elevate"],
+      ["Knowledge (up to 50 GB of connected, indexed data)", "Every Docebo platform"],
+      ["Advanced analytics", "Enterprise (add-on on Elevate)"],
+      ["Extended enterprise, up to 10 domains", "Enterprise (add-on on Elevate)"],
+      ["Branded mobile app", "Enterprise (add-on on Elevate)"],
+      ["Gamified learning, communities and e-commerce", "Add-on on Elevate and Enterprise"],
+      ["Docebo for Microsoft Teams and Docebo for Salesforce", "Add-on on Elevate and Enterprise"],
+      ["Career Developer and Talent Marketplace together", "Talent Transformation+"]
+    ],
+    "limits": {
+      "cols": ["Elevate", "Enterprise"],
+      "rows": [
+        ["Included integrations (of 400+)", "Up to 4", "Up to 6"],
+        ["Extended enterprise domains", "Add-on", "Up to 10"],
+        ["Knowledge data included", "Up to 50 GB", "Up to 50 GB"],
+        ["Onboarding and support", "Flexible options matched to your yearly active users", "Signature Onboarding and Elite Support"],
+        ["Account team", "Dedicated account manager and customer success manager", "Named account manager, customer success manager and solution engineer"],
+        ["Paid add-on packs listed", "13", "9"],
+        ["Advanced analytics, branded mobile app, Firewall Solution", "Add-ons", "Included"]
+      ]
+    },
+    "notes": [
+      "No prices are published: every plan links to \"Get your pricing\". The FAQ says pricing follows active learner usage, not the number of accounts, with Monthly Active User, Yearly Active User and Registered Active User models.",
+      "No free trial length is stated; Docebo offers a tour, a demo, or a proof of concept defined with its team.",
+      "AI agents draw from AI Credits, sold as a shared AI Credit Pool or per seat, and admins can set limits in a usage dashboard; AI search stays included. Roleplay is priced by annual simulation volume.",
+      "Basic SSO, webhooks and common API use cases are supported; embedded experiences may need an add-on or professional services. Knowledge data above 50 GB is scoped separately.",
+      "Term length, billing, renewals and price protection are set in each customer's agreement, and users above the contracted plan are handled according to that agreement.",
+      "Add-on counts are from the pricing page's add-on list: Content, Communities, Gamified Learning, Immersive Learning, E-Commerce, Docebo Labs by Skillable, Docebo for Microsoft Teams, Docebo for Salesforce and Headless Learning on both plans, plus 4 more on Elevate."
     ]
   }
 }
