@@ -270,19 +270,19 @@
     "note": "Re-verified Zoom Workplace Pro and Business prices, participants, meeting length and cloud storage on zoom.us/pricing and Microsoft's Teams Essentials, Business Basic and Business Standard with Copilot prices on its business comparison page: no changes. Teams' free plan isn't described on that page, so its limits are as last verified Nov 13. G2 review counts refreshed (Zoom Workplace 56,587, Microsoft Teams 19,568; ratings unchanged)."
   },
   "/tools/best-issue-tracking-software/": {
-    "updated": "2026-12-09",
-    "checked": "2026-11-16",
-    "note": "Dec 9: GitLab's included AI allowance corrected to $8 of GitLab Credits per user a month on Premium, a limited-time promotion on GitLab's pricing page. Earlier (Nov 16): Re-verified prices, plans, free-plan limits and trials for all 7 issue trackers on vendor pages: no price changes (Jira's pricing page now shows prices only via a calculator, so Jira stays as last verified Nov 2; YouTrack confirmed via JetBrains' price announcement). Shortcut's metrics dashboard is on Team, not Business, so its text is corrected. Refreshed G2 review counts (ratings unchanged; Jira 8,044 to 8,077)."
+    "updated": "2026-12-27",
+    "checked": "2026-12-27",
+    "note": "Re-verified Linear, YouTrack, GitHub, Azure DevOps, Shortcut and GitLab plans and prices on their pricing pages: no price changes. Jira's pricing page now shows prices only through a calculator without a stated billing period, so Jira stays as last verified Nov 2. Refreshed G2 review counts (ratings unchanged): Jira 8,077 to 8,106, Linear 127 to 137, GitHub 2,418 to 2,463, GitLab 904 to 907."
   },
   "/tools/best-jira-alternatives/": {
-    "updated": "2026-12-09",
-    "checked": "2026-11-16",
-    "note": "Dec 9: GitLab's included AI allowance corrected to $8 of GitLab Credits per user a month on Premium, a limited-time promotion on GitLab's pricing page. Earlier (Nov 16): Re-verified prices, plans, free-plan limits and trials for all 7 issue trackers on vendor pages: no price changes (Jira's pricing page now shows prices only via a calculator, so Jira stays as last verified Nov 2; YouTrack confirmed via JetBrains' price announcement). Shortcut's metrics dashboard is on Team, not Business, so its text is corrected. Refreshed G2 review counts (ratings unchanged; Jira 8,044 to 8,077)."
+    "updated": "2026-12-27",
+    "checked": "2026-12-27",
+    "note": "Re-verified Linear, YouTrack, GitHub, Azure DevOps, Shortcut and GitLab plans and prices on their pricing pages: no price changes. Jira's pricing page now shows prices only through a calculator without a stated billing period, so Jira stays as last verified Nov 2. Refreshed G2 review counts (ratings unchanged): Jira 8,077 to 8,106, Linear 127 to 137, GitHub 2,418 to 2,463, GitLab 904 to 907."
   },
   "/compare/jira-vs-linear/": {
-    "updated": "2026-11-16",
-    "checked": "2026-11-16",
-    "note": "Re-verified Linear's Free, Basic and Business prices and limits on linear.app/pricing (unchanged) and refreshed G2 review counts; Jira's pricing page now shows prices only via a calculator, so its list prices are as last verified Nov 2."
+    "updated": "2026-12-27",
+    "checked": "2026-12-27",
+    "note": "Re-verified Linear's Free, Basic, Business and Enterprise plans on linear.app/pricing (unchanged) and refreshed G2 review counts (Linear 137, Jira 8,106); Jira's list prices stay as last verified Nov 2 because its pricing page now shows prices only through a calculator."
   },
   "/tools/best-time-tracking-software/": {
     "updated": "2026-12-11",
@@ -703,5 +703,20 @@
     "updated": "2026-12-26",
     "checked": "2026-12-26",
     "note": "Added plan detail from Docebo's pricing page: Elevate, Enterprise, Federal and Skills Intelligence packages, included integrations (4 or 6), extended-enterprise domains, which of 13 add-on packs each plan includes, AI credit options and how usage-based pricing works."
+  },
+  "/tools/webex-webinars-review/": {
+    "updated": "2026-12-27",
+    "checked": "2026-12-27",
+    "note": "Added plan detail from Webex's Webinars pricing page: the $675-a-year 1,000-attendee license (75% off $2,700), quoted 3,000 to 10,000+ tiers, Webex Events, panelist and session limits, the $300 Real-Time Translation add-on and which features each option includes."
+  },
+  "/tools/chargebee-review/": {
+    "updated": "2026-12-27",
+    "checked": "2026-12-27",
+    "note": "Added plan detail from Chargebee's pricing page: Flow's two rates ($0 + 0.80% or $99 + 0.65% of monthly invoicing volume), platform fees at $20K, $66K and $200K a month, Enterprise, CPQ, RevRec and Growth plans, usage-event limits and which integrations cost extra."
+  },
+  "/tools/best-webinar-software/": {
+    "updated": "2026-12-27",
+    "checked": "2026-11-23",
+    "note": "Webex Webinars' pricing page now lists Salesforce, Eloqua and other CRM integrations on its 1,000-attendee license, so the con saying CRM integrations weren't listed is replaced."
   }
 }

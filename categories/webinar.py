@@ -50,7 +50,7 @@ WB = {
             "who": "Companies already on Webex, and teams that want to rerun recorded sessions as scheduled events.",
             "why": "Its entry license includes simulive and on-demand streaming, captions with translation and breakout rooms, which other tools here put on higher plans or add-ons.",
             "pros": ["Live, simulive and on-demand streaming on the entry license", "Closed captions and translation included", "Up to 500 video panelists and unlimited cohosts"],
-            "cons": ["The $675 price is a discount on a $2,700 list price, with no end date stated", "No monthly billing or free trial listed", "CRM integrations aren't listed on the pricing page"],
+            "cons": ["The $675 price is a discount on a $2,700 list price, with no end date stated", "No monthly billing or free trial listed", "Only the 1,000-attendee license has a published price; 3,000 to 10,000+ attendees are quoted"],
             "skip": "You need webinars for fewer than 1,000 attendees billed month to month.",
         },
         "webinarjam": {
