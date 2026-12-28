@@ -1,6 +1,8 @@
 {
  "_about": "Price changes we recorded when re-checking vendor pricing pages, newest first. Only add a change the vendor's own page showed on the 'date' it was checked, with the old price as we had verified it before. kind: increase, decrease, quote (moved to custom pricing), restructure, promotion. Shown on /software-price-index/.",
  "changes": [
+  {"date": "2026-12-28", "vendor": "ZoomInfo", "plan": "All packages", "old": "Sales editions (Professional, Copilot Advanced, Copilot Enterprise), quote by licenses and credits", "new": "GTM One packages from $3K a year, unlimited users, credit-based", "kind": "restructure", "page": "/compare/apollo-vs-zoominfo/"},
+  {"date": "2026-12-28", "vendor": "Salesforce", "plan": "Agentforce for Sales add-on", "old": "From $125/user/mo", "new": "From $150/user/mo", "kind": "increase", "page": "/compare/salesforce-vs-hubspot/"},
   {"date": "2026-12-20", "vendor": "Customer.io", "plan": "Entry plan", "old": "Essentials, $100/mo", "new": "Flex: free to start, then $0.02 per active profile and $0.55 per 1,000 emails", "kind": "restructure", "page": "/tools/best-marketing-automation-software/"},
   {"date": "2026-12-20", "vendor": "Keap", "plan": "Entry plan", "old": "$320/mo ($3,195 a year)", "new": "$299/mo ($2,988 a year)", "kind": "decrease", "page": "/tools/best-marketing-automation-software/"},
   {"date": "2026-12-16", "vendor": "PostHog", "plan": "Enterprise package", "old": "$2,000/mo", "new": "Custom quote", "kind": "quote", "page": "/compare/mixpanel-vs-posthog/"},

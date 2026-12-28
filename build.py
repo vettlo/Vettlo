@@ -437,9 +437,9 @@ PRICING = {
 PRICES_CHECKED = "Nov 28, 2026"
 
 G2 = {
-    "hubspot":    ("4.4", "14,414", "https://www.g2.com/products/hubspot-sales-hub/reviews"),
+    "hubspot":    ("4.4", "14,467", "https://www.g2.com/products/hubspot-sales-hub/reviews"),
     "pipedrive":  ("4.3", "5,133",  "https://www.g2.com/products/pipedrive/reviews"),
-    "salesforce": ("4.4", "27,607", "https://www.g2.com/products/agentforce-sales-formerly-salesforce-sales-cloud/reviews"),
+    "salesforce": ("4.4", "27,731", "https://www.g2.com/products/agentforce-sales-formerly-salesforce-sales-cloud/reviews"),
     "zoho":       ("4.1", "2,966",  "https://www.g2.com/products/zoho-crm/reviews"),
     "close":      ("4.7", "2,172",  "https://www.g2.com/products/close/reviews"),
     "attio":      ("4.3", "599",    "https://www.g2.com/products/attio/reviews"),

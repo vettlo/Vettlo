@@ -66,7 +66,7 @@
     "notes": [
       "Sales Cloud has a 30-day free trial with no credit card; the Starter Suite trial covers up to 10 users.",
       "Pro Suite and above are billed annually; the small-business page says Pro Suite requires a contract and transaction fees apply.",
-      "Add-ons listed: Agentforce for Sales from $125/user/mo, Sales Programs from $100, Revenue Intelligence from $220, Revenue Cloud from $200, Partner Relationship Management from $10 per login.",
+      "Add-ons listed: Agentforce for Sales from $150/user/mo, Sales Programs from $100, Revenue Intelligence from $220, Revenue Cloud from $200, Partner Relationship Management from $10 per login.",
       "Salesforce says AI can be added to Core and above."
     ]
   },
@@ -447,36 +447,40 @@
     ]
   },
   "ZoomInfo": {
-    "checked": "2026-11-05",
-    "source": ["ZoomInfo pricing", "https://www.zoominfo.com/pricing"],
+    "checked": "2026-12-28",
+    "source": ["ZoomInfo AI Information: official facts (pricing section, last updated December 2026)", "https://www.zoominfo.com/ai-information"],
     "plans": [
-      ["ZoomInfo Professional", "Pricing on request", "Contact and company profiles, search and export, mobile numbers and business email, prospect lists and alerts, CRM integrations, Chrome extension, AI email generation, intelligent dialing"],
-      ["Copilot Advanced", "Pricing on request", "Adds Account Fit Score, buyer intent signals, website visitors, champion tracking, buying group filters, workflows and GTM plays, export to Outreach or Salesloft"],
-      ["Copilot Enterprise", "Pricing on request", "Adds real-time and custom intent signals, competitor and earnings call alerts, advanced reporting, custom integrations, Copilot chat, a dedicated customer service manager and white-glove onboarding"]
+      ["GTM One credit package", "Teams packages from $3K a year", "Commit to a package of ZoomInfo credits sized to the team and spend them on anything; every capability and unlimited users"],
+      ["GTM One unmetered", "Pricing on request", "Unmetered data access, with no meter on day-to-day work; every capability and unlimited users"],
+      ["GTM.ai", "Free to start, then consumption credits based on usage", "Developer layer for builders and developers"]
     ],
     "first_plan": [
-      ["Mobile numbers and business email", "ZoomInfo Professional"],
-      ["CRM integrations (HubSpot, Salesforce and more)", "ZoomInfo Professional"],
-      ["AI email generation", "ZoomInfo Professional"],
-      ["Intelligent dialing", "ZoomInfo Professional"],
-      ["Buyer intent signals", "Copilot Advanced"],
-      ["Website visitors and champion tracking", "Copilot Advanced"],
-      ["Export emails to Outreach or Salesloft", "Copilot Advanced"],
-      ["Real-time and custom intent signals", "Copilot Enterprise"],
-      ["Advanced reporting and analytics", "Copilot Enterprise"],
-      ["Dedicated customer service manager", "Copilot Enterprise"]
+      ["Contact and company data (100M+ companies, 500M+ contacts)", "Every GTM One package"],
+      ["Intent data in Advanced Search, with intent topics as columns", "Every GTM One package"],
+      ["Web-visit, competitor-use and hiring signals", "Every GTM One package"],
+      ["Conversation intelligence", "Every GTM One package"],
+      ["Audience creation, with audiences pushed to ad platforms and sales engagement tools", "Every GTM One package"],
+      ["AI agents and agent teams (e.g. drafting emails, researching accounts)", "Every GTM One package (uses workflow credits)"],
+      ["App building", "Every GTM One package"],
+      ["Developer access", "GTM.ai (free to start)"]
     ],
     "limits": {
-      "cols": ["ZoomInfo Professional", "Copilot Advanced", "Copilot Enterprise"],
+      "cols": ["Credit package", "Unmetered"],
       "rows": [
-        ["Seats and credits", "Set by quote", "Set by quote", "Set by quote"]
+        ["Starting price", "$3K a year", "Pricing on request"],
+        ["Users", "Unlimited", "Unlimited"],
+        ["How data is paid for", "ZoomInfo credits per contact or company added (signals included)", "No meter on day-to-day data work"],
+        ["AI work (emails, research, agents)", "Workflow credits", "Not stated"],
+        ["Re-using a record", "Free to view, update and sync for 12 months, for everyone on the account", "Free to view, update and sync for 12 months, for everyone on the account"],
+        ["When credits run out", "No overage charges; tasks pause until credits are added", "Not stated"]
       ]
     },
     "notes": [
-      "Pricing is based on features and functionality, number of licenses and credit usage; each export of a contact or company profile costs one credit, and credits can be added to any package.",
-      "Packages include a predetermined number of monthly credits; the page doesn't state the amounts for the sales editions.",
-      "Add-ons such as Streaming Intent are priced on expected usage; pre-packaged integrations have a base cost and require a minimum bulk credit purchase.",
-      "Each sales edition offers a free trial; the page doesn't state its length."
+      "ZoomInfo moved to GTM One pricing in December 2026 (announced Dec 2, 2026): no per-seat licenses, and packages run from pure consumption to unmetered data access. ZoomInfo says third-party price estimates and old tier names, such as Professional and Copilot, don't describe current pricing.",
+      "Two credit types: ZoomInfo credits pay for the contacts and companies you add, and workflow credits pay for work done for you, such as drafting emails, researching accounts, running agents and pushing audiences to ad platforms.",
+      "Admins can set per-user credit limits and see usage across the organization.",
+      "Existing customers can move to GTM One; ZoomInfo's account team sizes the package.",
+      "A free trial lets you try ZoomInfo on your own accounts; no trial length is stated."
     ]
   },
   "Microsoft Power BI": {
@@ -6591,6 +6595,91 @@
       "Higher API, webhook, sandbox and event-stream limits are paid add-ons on Enterprise; the page gives no figures for Flow's limits and no seat limits for Billing.",
       "eInvoicing is a paid item on both Billing plans. Prices for CPQ, RevRec, Growth and the paid add-ons appear on the page only as a \"$\" mark, without amounts.",
       "There's a Start Free Trial button, but no trial length is stated."
+    ]
+  },
+  "Docusign IAM": {
+    "checked": "2026-12-28",
+    "source": ["Docusign IAM plans and pricing", "https://ecom.docusign.com/plans-and-pricing/iam"],
+    "plans": [
+      ["IAM Starter", "$45/user/mo, annual plan billed monthly ($540 a year per user)", "1 to 50 users; eSignature Standard features, AI search and Agreement Manager, AI data extraction, Workflow Builder with 1 workflow, 100 sends per user per year"],
+      ["IAM Standard", "$50/user/mo, annual plan billed monthly; 3 users minimum ($1,800 a year)", "3 to 50 users; unlimited sending from the web app, 3 workflows, 100 automation sends per user per year"],
+      ["IAM Professional", "$80/user/mo, annual plan billed monthly; 3 users minimum ($2,880 a year)", "3 to 50 users; 10 workflows, Web Forms, PowerForms, Bulk Send, payment collection, conditional logic with auto-calculate, agreement actions, SSO and unlimited multi-channel web-app sends"],
+      ["IAM Enterprise", "Contact sales", "5 or more users; adds Agreement Desk, redlining, approvals, request intake, signing groups, AI-Assisted Review, document generation for Salesforce and 24/7 live support"]
+    ],
+    "first_plan": [
+      ["AI search and Agreement Manager", "IAM Starter"],
+      ["AI-powered data extraction (English, French and German)", "IAM Starter"],
+      ["Workflow Builder", "IAM Starter (1 workflow)"],
+      ["Unlimited sending from the web app", "IAM Standard"],
+      ["Web Forms, PowerForms and Bulk Send", "IAM Professional"],
+      ["Payment collection", "IAM Professional"],
+      ["SSO", "IAM Professional (contact sales on Standard)"],
+      ["SMS and WhatsApp delivery included", "IAM Professional (add-on on other plans)"],
+      ["Agreement Desk, redlining and approvals", "IAM Enterprise"],
+      ["AI-Assisted Review", "IAM Enterprise"],
+      ["Salesforce, Microsoft Dynamics and NetSuite integrations", "Contact sales on every plan"]
+    ],
+    "limits": {
+      "cols": ["IAM Starter", "IAM Standard", "IAM Professional", "IAM Enterprise"],
+      "rows": [
+        ["Users", "1 to 50", "3 to 50 (3 minimum)", "3 to 50 (3 minimum)", "5 or more"],
+        ["Sends from the web app", "100 per user per year (10 a month on monthly plans)", "Unlimited", "Unlimited", "Unlimited"],
+        ["Automation sends (Web Forms, PowerForms, Bulk Send, API)", "Counted in the 100-send limit", "100 per user per year", "100 per user per year", "Not stated"],
+        ["Workflows", "1", "3", "10", "10"],
+        ["Historical documents imported and analyzed", "5,000 per user, one-time", "5,000 per user, one-time", "5,000 per user, one-time", "5,000 per user, one-time"],
+        ["ID verification trial", "5 one-time", "5 one-time", "5 one-time", "Not stated"],
+        ["Cost a year at the minimum seats (annual, billed monthly)", "$540 (1 user)", "$1,800 (3 users)", "$2,880 (3 users)", "Quote"],
+        ["Cost a year for 5 users (annual, billed monthly)", "$2,700", "$3,000", "$4,800", "Quote"]
+      ]
+    },
+    "notes": [
+      "Docusign's plans guide (updated October 2026) also lists prices billed annually up front ($40, $45 and $75 per user a month for Starter, Standard and Professional) and month to month with no contract ($65, $75 and $95).",
+      "Annual plans bought on docusign.com can be refunded within 30 days of purchase, once per customer. On an annual plan billed monthly you can cancel within 30 days without penalty; after that the rest of the annual commitment is due. Monthly plans can be cancelled at any time.",
+      "Add-ons need a base plan: SMS or WhatsApp delivery from $0.36 per delivery and recipient ID verification from $2.40 per attempt.",
+      "The 5,000 historical documents per user is a one-time allowance for new IAM customers that doesn't reset on renewal; new documents are processed by Agreement Manager without a limit.",
+      "Upgrading from Docusign eSignature to IAM goes through sales, and teams of more than 5 users are directed to sales. No free trial is listed."
+    ]
+  },
+  "Salesforce Agentforce": {
+    "checked": "2026-12-28",
+    "source": ["Salesforce Agentforce pricing", "https://www.salesforce.com/agentforce/pricing/"],
+    "plans": [
+      ["Salesforce Foundations", "$0", "Free Agentforce access for any use case: Agentforce Builder, Prompt Builder, Agent Script, Agentforce Coworker and Agentforce Vibes"],
+      ["Flex Credits", "$500 per 100,000 credits; 20 credits per standard action, 30 per Agentforce Voice action", "Customer-facing and employee-facing agents, Agentforce Voice, Digital Wallet, Agentforce Vibes and Slackbot; pay per action"],
+      ["Conversations", "$2 per conversation", "Customer-facing agents and Digital Wallet"],
+      ["Agentforce add-ons (Sales, Service, Field Service, Operations)", "$150/user/mo", "Unmetered employee usage, the full AI suite, AI analytics and Prompt Builder"],
+      ["Agentforce Industries add-ons", "$175/user/mo", "Everything in the Sales and Service add-ons plus industry-specific AI"],
+      ["Agentforce User License", "$5/user/mo (requires Flex Credits)", "Covers every employee, with limited CRM objects and metered usage"],
+      ["Agentforce Coworker User License", "$50/user/mo", "All Coworker searches and 30 MB of indexing per user per month"],
+      ["Max Edition", "From $550/user/mo", "The Agentforce add-on plus 2.75 million Flex Credits per org per year; for Sales, Service, Sales and Service, or Industries"]
+    ],
+    "first_plan": [
+      ["Agentforce Builder and Prompt Builder", "Salesforce Foundations ($0)"],
+      ["Customer-facing AI agents", "Conversations ($2 each) or Flex Credits"],
+      ["Employee-facing agents", "Flex Credits"],
+      ["Agentforce Voice", "Flex Credits (30 credits per action)"],
+      ["Slackbot", "Flex Credits"],
+      ["Unmetered employee usage and AI analytics", "Agentforce add-ons ($150/user/mo)"],
+      ["Industry-specific AI", "Agentforce Industries add-ons ($175/user/mo)"],
+      ["Flex Credits bundled with seats (2.75M per org per year)", "Max Edition (from $550/user/mo)"]
+    ],
+    "limits": {
+      "cols": ["Conversations", "Flex Credits"],
+      "rows": [
+        ["Unit price", "$2 per conversation", "About $0.10 per standard action, $0.15 per voice action"],
+        ["1,000 a month", "$2,000 for 1,000 conversations", "$100 for 1,000 standard actions ($150 voice)"],
+        ["10,000 a month", "$20,000 for 10,000 conversations", "$1,000 for 10,000 standard actions ($1,500 voice)"],
+        ["Agents covered", "Customer-facing", "Customer-facing and employee-facing, plus voice"],
+        ["Buying models", "Not available on PayGo or Pre-Commit", "PayGo or Pre-Commit"],
+        ["Unused allowance", "Not stated", "Doesn't roll over; usage above the entitlement is billed monthly in arrears at the contracted rate, with no overage penalty"]
+      ]
+    },
+    "notes": [
+      "Flex Credits and Conversations can't be used in the same org, so pick one billing unit per org. A conversation can include several actions, so which is cheaper depends on how many actions a typical request takes.",
+      "Salesforce lists three buying models: Pre-Purchase (pay upfront and draw down a balance, the biggest savings), Pre-Commit (a baseline billed monthly in arrears with a true-up at term end; the page says it will be widely available later) and PayGo (no commitment, billed monthly in arrears).",
+      "The comparison table also lists Flat Fee Access at $125 a user a month and Help Agent Resolutions at $2, without further description.",
+      "On the Sales Cloud pricing page, Agentforce for Sales is listed from $150 a user a month, available to buy on Core and Advanced and included in Max.",
+      "Salesforce says the prices are for information only and may change; contact sales for exact pricing. No trial is listed beyond the free Foundations access."
     ]
   }
 }

@@ -60,14 +60,14 @@
     "note": "Re-verified HubSpot Sales Hub (Starter $7/$20, Professional $90 + $1,500 onboarding, Enterprise $150 + $3,500) and Pipedrive (Lite $14 to Ultimate $79, 14-day trial) on vendor pricing pages: no changes. G2 counts refreshed (HubSpot 14,414, Pipedrive 5,133)."
   },
   "/tools/best-b2b-data-providers/": {
-    "updated": "2026-12-11",
+    "updated": "2026-12-28",
     "checked": "2026-12-09",
-    "note": "Dec 11: Airscale now integrates natively with Salesforce and Pipedrive, so its integrations score rose from 4 to 4.5. Dec 9: Added Listar and Airscale after checking their pricing and product pages, so the list now covers eight providers. Re-verified the other six on vendor pages: no price changes (Apollo.io's $49 Basic price is still confirmed only by Apollo's own pricing explainer, and ZoomInfo and Cognism still sell by quote). ZoomInfo's G2 rating moved from 4.5 to 4.4 (9,320 reviews); other G2 counts refreshed with ratings unchanged."
+    "note": "Dec 28: ZoomInfo moved to GTM One pricing, with packages from $3K a year and unlimited users instead of per-seat sales editions; its listing, price and FAQ now reflect that (score unchanged). G2 counts refreshed (Apollo.io 9,891, ZoomInfo 9,367; ratings unchanged). Other providers were last re-verified Dec 9."
   },
   "/tools/best-zoominfo-alternatives/": {
-    "updated": "2026-12-09",
+    "updated": "2026-12-28",
     "checked": "2026-12-09",
-    "note": "Re-verified prices, plans, credits and trials for all 6 providers on vendor pages: no price changes (Apollo.io's $49 Basic price is still confirmed only by Apollo's own pricing explainer, and ZoomInfo and Cognism still sell by quote). ZoomInfo's G2 rating moved from 4.5 to 4.4 (9,320 reviews); other G2 counts refreshed with ratings unchanged."
+    "note": "ZoomInfo now sells GTM One packages from $3K a year with unlimited users, so the reasons to switch and the price FAQ were updated. The alternatives' prices were last re-verified Dec 9."
   },
   "/tools/best-conversation-intelligence-software/": {
     "updated": "2026-12-10",
@@ -140,14 +140,14 @@
     "note": "Re-checked all 7 email tools on vendor pricing pages on Dec 25, 2026: no price changes, and ActiveCampaign's $15/$49/$79 yearly prices are now confirmed on its pricing summary page. Refreshed G2: Kit 4.4 → 4.3 (237 reviews), with ActiveCampaign and Brevo review counts updated; no ranking changes. Brevo's cons now say Starter automation is limited to 2,000 contacts."
   },
   "/compare/salesforce-vs-hubspot/": {
-    "updated": "2026-11-17",
-    "checked": "2026-11-17",
-    "note": "Re-verified Salesforce's six editions ($0 Free Suite to $550 Max), 30-day trial and Agentforce for Sales ($125 add-on) and HubSpot Sales Hub's prices, onboarding fees, free-plan and workflow and sequence limits on vendor pricing pages (no changes); refreshed G2 review counts (Salesforce 27,587 to 27,592, HubSpot 14,383 to 14,397; ratings unchanged)."
+    "updated": "2026-12-28",
+    "checked": "2026-12-28",
+    "note": "Salesforce now lists Agentforce for Sales from $150 a user a month (was $125). Re-verified Salesforce's six editions ($0 Free Suite to $550 Max) and 30-day trial, and HubSpot Sales Hub's prices, onboarding fees and limits (no changes); G2 counts refreshed (Salesforce 27,731, HubSpot 14,467; ratings unchanged)."
   },
   "/compare/apollo-vs-zoominfo/": {
-    "updated": "2026-11-17",
-    "checked": "2026-11-17",
-    "note": "Re-verified ZoomInfo's sales editions (Professional, Copilot Advanced, Copilot Enterprise), quote-based pricing and features on zoominfo.com/pricing (no changes); Apollo.io's $49, $79 and $119 plan prices and 3-seat Organization minimum confirmed via Apollo's own plan guide (its pricing page couldn't be read). Refreshed G2 review counts (Apollo.io 9,859 to 9,863, ZoomInfo 9,228 to 9,240; ratings unchanged)."
+    "updated": "2026-12-28",
+    "checked": "2026-12-28",
+    "note": "Rewrote ZoomInfo's side for its new GTM One pricing: no per-seat licenses, packages from $3K a year with unlimited users, and every capability in every package, per ZoomInfo's own pricing statements (Dec 2026). Apollo.io's $49, $79 and $119 plans, credits and 3-seat Organization minimum re-confirmed in Apollo's plan guides; G2 counts refreshed (Apollo.io 9,891, ZoomInfo 9,320 to 9,367; ratings unchanged)."
   },
   "/compare/asana-vs-monday/": {
     "updated": "2026-12-19",
@@ -718,5 +718,25 @@
     "updated": "2026-12-27",
     "checked": "2026-11-23",
     "note": "Webex Webinars' pricing page now lists Salesforce, Eloqua and other CRM integrations on its 1,000-attendee license, so the con saying CRM integrations weren't listed is replaced."
+  },
+  "/tools/zoominfo-review/": {
+    "updated": "2026-12-28",
+    "checked": "2026-12-28",
+    "note": "Replaced the Professional and Copilot editions with ZoomInfo's new GTM One packages: from $3K a year, unlimited users, two credit types, records paid for once and free to re-use for 12 months, from ZoomInfo's own pricing statements."
+  },
+  "/tools/salesforce-sales-cloud-review/": {
+    "updated": "2026-12-28",
+    "checked": "2026-12-28",
+    "note": "Agentforce for Sales is now listed from $150 a user a month (was $125) on Salesforce's Sales pricing page."
+  },
+  "/tools/docusign-iam-review/": {
+    "updated": "2026-12-28",
+    "checked": "2026-12-28",
+    "note": "Added all four Docusign IAM plans with prices, user minimums, send and workflow limits, the first plan for each feature, yearly costs for 1, 3 and 5 users, add-on prices and refund terms, from Docusign's own pricing page."
+  },
+  "/tools/salesforce-agentforce-review/": {
+    "updated": "2026-12-28",
+    "checked": "2026-12-28",
+    "note": "Added every Agentforce pricing option, from free Foundations and $2 conversations to Flex Credits, $150 and $175 add-ons and the $550 Max Edition, with costs at 1,000 and 10,000 a month and buying-model terms, from Salesforce's own pricing page."
   }
 }
