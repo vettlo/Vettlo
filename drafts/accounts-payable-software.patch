@@ -1,0 +1,249 @@
+diff --git a/build.py b/build.py
+index 1d8874e..d5b89c0 100644
+--- a/build.py
++++ b/build.py
+@@ -223,7 +223,7 @@ DEPTS = [
+     ("Finance", "Books, spend and payables", [
+         ("best-accounting-software", "Accounting Software", "Bookkeeping, invoicing and reporting", True),
+         ("best-expense-management-software", "Expense Management", "Cards, receipts and reimbursements", True),
+-        ("best-accounts-payable-software", "Accounts Payable Automation", "Bill capture, approvals and payments", False),
++        ("best-accounts-payable-software", "Accounts Payable Automation", "Bill capture, approvals and payments", True),
+         ("best-accounts-receivable-software", "Accounts Receivable Software", "Invoicing, collections and cash application", False),
+         ("best-subscription-billing-software", "Subscription Billing Software", "Recurring billing and revenue", True),
+         ("best-fpa-software", "FP&A Software", "Budgeting, planning and forecasting", False),
+@@ -1484,7 +1484,7 @@ DEPT_INTRO = {
+     "Sales": "The software a sales team runs on: a CRM to track deals, a sales engagement platform for outreach, contact data to find buyers, a dialer to call them and conversation intelligence to learn from every call. Each shortlist below is scored on criteria built for that job, with prices checked against the vendors' own pricing pages.",
+     "Projects & operations": "The tools teams use to plan and deliver work: project management for tasks and timelines, time tracking for billable hours, a knowledge base for the documentation everyone relies on and workflow automation to move data between apps without copying it by hand. Each shortlist shows which plan unlocks the features that matter, at real per-seat or usage-based prices.",
+     "Customer support": "The software support teams use to answer customers: help desks for ticketing, SLAs and self-service, live chat for real-time conversations, and AI customer service agents that resolve questions on their own. Each shortlist compares channels, AI and what you really pay per agent and per AI resolution.",
+-    "Finance": "The software that keeps a company's books and spending in order: accounting for bookkeeping and reporting, expense management for cards and receipts, and subscription billing for recurring invoices, usage charges and failed-payment recovery. Each shortlist compares regular prices after introductory discounts end, and what each plan limits.",
++    "Finance": "The software that keeps a company's books and spending in order: accounting for bookkeeping and reporting, expense management for cards and receipts, accounts payable software for vendor bills and payments, and subscription billing for recurring invoices, usage charges and failed-payment recovery. Each shortlist compares regular prices after introductory discounts end, and what each plan limits.",
+     "Marketing": "The software marketing teams use to reach and convert buyers: email marketing for newsletters and automated campaigns, marketing automation for lead nurturing and scoring, webinar software for live and on-demand events, SEO tools, and social media management for scheduling posts and answering comments from one inbox. Each shortlist compares what you pay at the same list or audience size and which plan unlocks the automation you need.",
+     "HR & people": "The software HR teams use to hire, pay and manage people: payroll to run pay and file taxes, an HRIS for employee records and time off, an applicant tracking system for hiring, and a learning management system for training. Each shortlist compares what you really pay per employee, including base fees and add-ons, and which plan first includes multi-state payroll, time tracking and HR support.",
+     "Engineering & DevOps": "The tools engineering teams use to build, ship and run software: issue tracking for sprints and bugs, CI/CD for builds and deploys, monitoring and logs for production, and testing, code review and feature flags in between. Each shortlist compares what the free tier covers, how pricing scales with users or usage, and which plan unlocks SSO and audit logs.",
+diff --git a/categories/_explainers.py b/categories/_explainers.py
+index 2deda54..eab8d6d 100644
+--- a/categories/_explainers.py
++++ b/categories/_explainers.py
+@@ -160,6 +160,15 @@ EXPLAIN = {
+                      ("Reimbursements", "Pay back out-of-pocket expenses and mileage by ACH or bank transfer."),
+                      ("Accounting sync", "Code expenses and sync them to QuickBooks, Xero, NetSuite or Sage Intacct.")],
+     },
++    "best-accounts-payable-software": {
++        "what": "Accounts payable (AP) software automates paying the bills a business owes its suppliers. It captures vendor invoices from email or uploads, reads and codes them, routes them to the right approvers, schedules payment by ACH, check, card or wire, and records each bill and payment in the accounting system so the books and the bank match.",
++        "features": [("Invoice capture and coding", "OCR or AI reads vendor, amount, due date and line items, and suggests the general ledger accounts."),
++                     ("Approval workflows", "Bills route to approvers by amount, vendor or department, with an audit trail of who approved what."),
++                     ("Vendor payments", "Pay by ACH, check, virtual card or international transfer, with a published fee for each method."),
++                     ("PO matching", "Two-way matching compares the invoice with the purchase order; three-way matching adds the goods receipt."),
++                     ("Accounting and ERP sync", "Bills, payments and vendor records sync with QuickBooks, Xero, NetSuite or Sage Intacct.")],
++        "guide": "/guides/accounts-payable-process/",
++    },
+     "best-accounting-software": {
+         "what": "Accounting software records a business's income and expenses, sends invoices, pays bills and produces financial statements such as the profit and loss and balance sheet. It connects to bank accounts to import transactions and is usually shared with an accountant or bookkeeper.",
+         "features": [("Bank feeds and reconciliation", "Import and match transactions automatically."),
+diff --git a/categories/accounting.py b/categories/accounting.py
+index bb5bc86..1b1fa33 100644
+--- a/categories/accounting.py
++++ b/categories/accounting.py
+@@ -107,7 +107,7 @@ ACC = {
+         ("How much does QuickBooks Online cost?", "QuickBooks Online's regular prices are $38 a month for Simple Start, $85 for Essentials, $140 for Plus and $340 for Advanced, with introductory discounts for new customers."),
+         ("Is Xero cheaper than QuickBooks?", "At regular prices, Xero Early is $27 a month versus $38 for QuickBooks Simple Start, and Xero has no per-user fees. Xero Early caps you at 20 invoices and 5 bills a month."),
+     ],
+-    "related": [("/tools/best-quickbooks-alternatives/", "Best QuickBooks alternatives"), ("/tools/best-subscription-billing-software/", "Best subscription billing software"), ("/finance-software/", "All finance and accounting software")],
++    "related": [("/tools/best-quickbooks-alternatives/", "Best QuickBooks alternatives"), ("/tools/best-accounts-payable-software/", "Best accounts payable software"), ("/tools/best-subscription-billing-software/", "Best subscription billing software"), ("/finance-software/", "All finance and accounting software")],
+ }
+ 
+ ACC["others"] = [('Odoo Accounting', 'Double-entry accounting with bank connections and multi-company management inside the Odoo suite.'), ('FreeAgent', 'Online accounting for UK small businesses.')]
+diff --git a/categories/accounts_payable.py b/categories/accounts_payable.py
+new file mode 100644
+index 0000000..7400668
+--- /dev/null
++++ b/categories/accounts_payable.py
+@@ -0,0 +1,124 @@
++# Accounts payable (AP automation) software. Published Dec 28, 2026; prices and G2 ratings checked Dec 28, 2026.
++AP = {
++    "slug": "best-accounts-payable-software",
++    "plural": "Accounts Payable Software",
++    "plural_lc": "accounts payable software",
++    "crumb": "Accounts payable",
++    "choose_title": "accounts payable software",
++    "titles": ["{n} Best Accounts Payable Software ({year}): Compared | Vettlo", "{n} Best Accounts Payable Software ({year}) | Vettlo"],
++    "date": "2026-12-28", "date_h": "Dec 28, 2026", "checked": "Dec 28, 2026",
++    "desc": "Six accounts payable tools compared on invoice capture, approvals, payment fees and ERP sync. Ramp and Melio have free plans; BILL starts at $49 a user.",
++    "intro": [
++        "Accounts payable software takes a vendor bill from the inbox to a paid, recorded transaction: it reads the invoice, codes it to the right accounts, routes it to approvers, pays the vendor by ACH, check, card or wire, and syncs the bill and payment to your accounting system. The tools differ most in three places: how they charge (per user, flat monthly fee or a custom quote), what each payment method costs, and which plan first connects to NetSuite or Sage Intacct instead of only QuickBooks Online and Xero.",
++        "We scored six AP automation tools on six weighted criteria, using each vendor's pricing page and G2 reviews checked on Dec 28, 2026. Ramp's free plan includes invoice OCR, approval workflows and QuickBooks Online and Xero sync. Melio is free for one user and $25 a month on Core. BILL charges $49 to $89 per user a month, and Tipalti starts at $99 a month with no per-user fees. Stampli and AvidXchange quote prices individually. Standard ACH payments cost $0.59 each on BILL and Ramp and $0.50 on Melio after the plan's free monthly allowance.",
++    ],
++    "criteria": [("Invoice capture & coding", 20), ("Approvals & controls", 20), ("Payments & fees", 20),
++                 ("Accounting & ERP sync", 15), ("Ease of use", 10), ("Price & value", 15)],
++    "price_footnote": "Starting prices are the cheapest paid plan on each vendor's pricing page, checked Dec 28, 2026. Billing units differ: Ramp and BILL charge per user a month (Ramp Plus also carries a platform fee based on team size that isn't published); Melio charges a flat monthly fee per company plus $10 for each additional user on Core and Boost; Tipalti charges a monthly platform fee plus per-invoice and per-payment fees it doesn't publish. Stampli and AvidXchange publish no prices. Payment fees (ACH, check, wire) are charged on top of every plan.",
++    "tools": {
++        "ramp": {
++            "name": "Ramp", "short": "Ramp", "url": "https://ramp.com/",
++            "bf": "Best overall, with AP automation on a free plan",
++            "price": "$15/user/mo", "price_note": "Plus, plus a platform fee based on team size; 20% off annual billing; Free plan $0", "trial": "Free plan; 30-day trial of Plus", "trial_short": "Free plan + 30-day trial",
++            "g2": ("4.8", "2,611", "https://www.g2.com/products/ramp-financial-ramp/reviews"),
++            "scores": [4.5, 4.5, 4.5, 4.5, 5, 5],
++            "what": "Ramp's bill pay runs on the same platform as its corporate cards. The Free plan reads invoices with OCR, runs configurable approval workflows and automated fraud checks, pays vendors by ACH, card, check or wire, and syncs to QuickBooks Online and Xero. Plus ($15 per user a month plus a platform fee) adds auto-coded line items, AI approval recommendations, batch payments, payment-release approvals, routing by vendor, department or accounting field, multi-entity support and sync with NetSuite, Sage Intacct, Acumatica and Business Central. Standard ACH and checks cost $0.59 and $1.99 per payment, waived when you pay from a Ramp checking account.",
++            "who": "Small and mid-sized companies on QuickBooks Online or Xero that want invoice capture and approvals without a software fee, and growing teams that expect to move to NetSuite or Sage Intacct.",
++            "why": "It's the only tool here whose free plan combines invoice OCR, approval workflows and two accounting integrations, and it has the highest G2 rating in the group (4.8/5 from 2,611 reviews).",
++            "pros": ["Invoice OCR, approval workflows and QuickBooks Online and Xero sync on the $0 plan", "Payment fees for standard ACH, checks and domestic wires waived when paying from a Ramp checking account", "1099 filing at $0.65 per IRS form, with free state filing"],
++            "cons": ["Plus adds a platform fee based on team size that isn't published", "NetSuite, Sage Intacct and line-item auto-coding need Plus", "Purchase orders and three-way match with Ramp POs are a separate Procurement add-on with no listed price"],
++            "skip": "You pay hundreds of foreign suppliers in local currency and need tax-form collection built into vendor onboarding; Tipalti is built around that.",
++        },
++        "tipalti": {
++            "name": "Tipalti", "short": "Tipalti", "url": "https://tipalti.com/",
++            "bf": "Best for global supplier payments",
++            "price": "$99/mo", "price_note": "Accounts Payable plan starting price; per-invoice and per-payment fees extra; no per-user fees", "trial": "Demo; no free plan or trial listed", "trial_short": "Demo only",
++            "g2": ("4.5", "432", "https://www.g2.com/products/tipalti/reviews"),
++            "scores": [4.5, 4.5, 5, 5, 4, 3.5],
++            "what": "Tipalti is an AP platform for companies with many suppliers, often in other countries. Its Accounts Payable plan starts at $99 a month with unlimited users, a self-service supplier portal and standard implementation included; per-invoice and per-payment transaction fees, and modules such as Procurement, Expenses and Treasury, cost extra. It captures invoices in PDF, Word and Excel formats, supports two- and three-way PO matching and approval routing, pays suppliers in 200+ countries and territories over local payment rails, and integrates with NetSuite, Sage Intacct, QuickBooks, Microsoft Dynamics and SAP.",
++            "who": "Mid-sized companies paying many domestic and international suppliers that want supplier onboarding, matching and global payouts in one system.",
++            "why": "It has the widest payment reach here (200+ countries and territories), PO matching and ERP sync without per-user fees, at a published $99 starting price.",
++            "pros": ["No per-user or per-approver fees", "Two- and three-way PO matching", "Payments to 200+ countries and territories on local rails"],
++            "cons": ["Per-invoice and per-payment fees aren't published", "No free tier and no free trial listed", "Procurement and expense modules are paid add-ons"],
++            "skip": "You pay a few dozen domestic bills a month; Ramp's free plan or Melio Core covers that for less.",
++        },
++        "stampli": {
++            "name": "Stampli", "short": "Stampli", "url": "https://www.stampli.com/",
++            "bf": "Best for invoice approvals on top of an existing ERP",
++            "price": "Pricing on request", "price_note": "Custom quote; no prices published", "trial": "Demo; no free trial listed", "trial_short": "Demo only",
++            "g2": ("4.6", "2,189", "https://www.g2.com/products/stampli/reviews"),
++            "scores": [5, 5, 3.5, 5, 4.5, 2.5],
++            "what": "Stampli puts every invoice in one place with the questions, comments and approvals attached to it, and its AI agent, Billy, codes, matches and routes invoices. Stampli says Billy does 89% of the work on average across 2,700+ ERP-aligned fields and that its platform processes 400,000+ invoices a week for 2,000+ customers. The AP product includes automated invoice capture, PO matching and a dedicated customer success manager. Payments (Direct Pay), cards, procurement and advanced vendor management are add-on modules. Its site lists 14 named accounting systems, including QuickBooks Online, NetSuite, Sage Intacct, Acumatica and SAP.",
++            "who": "Finance teams that want to keep their ERP as the system of record and need a faster way to code invoices and chase approvals across departments.",
++            "why": "It has the most complete invoice capture, coding and approval workflow in this group and a 4.6/5 G2 rating from 2,189 reviews, the most reviews of any tool here.",
++            "pros": ["Billy, its AI agent, codes, matches and routes invoices", "Comments and approvals stay attached to each invoice", "14 named ERP and accounting integrations, including SAP and NetSuite"],
++            "cons": ["No published prices; every plan is quoted", "Vendor payments (Direct Pay) and cards are add-on modules", "No free plan or trial listed"],
++            "skip": "You want a published price you can start on today; Ramp, Melio and BILL list theirs.",
++        },
++        "melio": {
++            "name": "Melio", "short": "Melio", "url": "https://melio.com/",
++            "bf": "Best value for small businesses",
++            "price": "$25/mo", "price_note": "Core, billed monthly ($20 billed annually); $10 per additional user; 20 free ACH payments a month", "trial": "Free plan (Go, 1 user); paid plans free for the first 90 days", "trial_short": "Free plan + 90 days free",
++            "g2": ("4.4", "257", "https://www.g2.com/products/melio/reviews"),
++            "scores": [3.5, 3.5, 4.5, 4, 5, 5],
++            "what": "Melio is bill pay software for small businesses, priced per company rather than per user. Go is free for one user with 5 free ACH payments a month. Core ($25 a month, or $20 billed annually) adds custom approval workflows, QuickBooks Online and Xero sync and 20 free ACH payments; Boost ($55) adds QuickBooks Desktop sync, advanced user roles and 50 free ACH payments; Unlimited ($80) includes unlimited users, unlimited free ACH payments and NetSuite sync. Core and Boost charge $10 a month for each additional user. After the allowance, ACH payments are $0.50, paper checks $1.50, wires $10 and card payments 2.9%.",
++            "who": "Small businesses on QuickBooks or Xero that pay a few dozen bills a month and want low, predictable fees.",
++            "why": "It has the lowest paid entry price here ($25 a month), and the Unlimited plan covers unlimited users, unlimited ACH payments and NetSuite sync for a flat $80 a month.",
++            "pros": ["Free Go plan for one user with 5 free ACH payments a month", "Unlimited plan at $80 a month for unlimited users and ACH payments", "Paid plans free for the first 90 days"],
++            "cons": ["Approval workflows and accounting sync start on Core; the free plan has neither", "The pricing page doesn't list PO matching", "Fast check delivery costs $20 and overnight checks $50 per payment"],
++            "skip": "You need two- or three-way PO matching or invoice-level coding for an ERP other than NetSuite.",
++        },
++        "bill": {
++            "name": "BILL", "short": "BILL", "url": "https://www.bill.com/",
++            "bf": "Best for accounting firms and teams that pay by many methods",
++            "price": "$49/user/mo", "price_note": "Essentials, billed monthly; Team $65, Corporate $89; Enterprise by quote; ACH $0.59 per payment", "trial": "Free trial in most cases (length not stated)", "trial_short": "Free trial",
++            "g2": ("4.4", "1,861", "https://www.g2.com/products/bill-ap-ar/reviews"),
++            "scores": [4, 4, 5, 4, 4, 3],
++            "what": "BILL's AP & AR plans combine bill pay with invoicing and receivables. Essentials ($49 per user a month) works with QuickBooks and Xero through manual CSV import and export and uses standard approval policies. Team ($65) adds automatic two-way sync with QuickBooks Online, Pro and Premier and Xero, plus custom user roles. Corporate ($89) adds custom approval policies, two-way PO matching with tolerance rules and SSO. Enterprise (by quote) adds NetSuite, Sage Intacct, QuickBooks Enterprise and Microsoft Dynamics sync, three-way matching and dual control. On every plan, ACH is $0.59, checks $1.99, virtual card payments free and international FX payments free apart from the exchange rate.",
++            "who": "Accounting firms and small to mid-sized businesses that pay vendors by ACH, check, virtual card and international transfer and also want receivables in the same tool.",
++            "why": "It has the broadest set of payment methods with a published fee for each, free FX payments, and API access on every AP & AR plan.",
++            "pros": ["Free virtual card payments and free international FX transfers (exchange rate applies)", "Two-way PO matching with tolerance rules on Corporate", "API access on all AP & AR plans"],
++            "cons": ["Essentials has no automatic accounting sync, only CSV import and export", "NetSuite and Sage Intacct sync need the quoted Enterprise plan", "Per-user pricing adds up: 3 users on Team cost $195 a month before payment fees"],
++            "skip": "You're a small team that wants accounting sync without a per-user fee; Ramp Free and Melio Core include QuickBooks Online and Xero sync.",
++            "links": [("/tools/best-expense-management-software/#bill_spend", "BILL Spend & Expense")],
++        },
++        "avidxchange": {
++            "name": "AvidXchange", "short": "AvidXchange", "url": "https://www.avidxchange.com/",
++            "bf": "Best for mid-market industries with niche accounting systems",
++            "price": "Pricing on request", "price_note": "Custom quote; no prices published", "trial": "Demo; no free trial listed", "trial_short": "Demo only",
++            "g2": ("4.2", "360", "https://www.g2.com/products/avidxchange/reviews"),
++            "scores": [4, 4, 4.5, 5, 3.5, 2.5],
++            "what": "AvidXchange sells invoice, purchase order and payment automation to mid-market businesses, with packages for real estate, community association management, construction, healthcare, nonprofits, K-12 and automotive dealerships. Its site lists 200+ accounting system integrations, including NetSuite, QuickBooks, Sage, Microsoft, Acumatica, Yardi, MRI and Rent Manager. Suppliers are paid through its AvidPay network by virtual card, AvidPay Direct or mailed check, and it also offers AP as a managed service. AvidXchange is a licensed US money transmitter (NMLS ID 1494826).",
++            "who": "Mid-sized companies in real estate, property management, construction and similar industries that run industry-specific accounting software.",
++            "why": "It connects to the most accounting systems of any tool here (200+), including property and fund accounting software the others don't list.",
++            "pros": ["200+ accounting system integrations, including Yardi, MRI and Rent Manager", "Industry packages for real estate, construction, healthcare and dealerships", "AP as a managed service for teams that want to outsource processing"],
++            "cons": ["No published prices or payment fees", "Lowest G2 rating in this group, 4.2/5", "No free plan or trial listed"],
++            "skip": "You're on QuickBooks Online or Xero and want to start without a sales process.",
++        },
++    },
++    "choose": [
++        ("Price your real bill volume, not just the plan.", "Payment fees often cost more than the software. For 60 ACH payments a month, BILL and Ramp charge $35.40 at $0.59 each; Melio Core charges $20 (40 payments at $0.50 after 20 free), and Melio Unlimited charges nothing."),
++        ("Check which plan syncs with your accounting system.", "QuickBooks Online and Xero sync starts on Ramp Free, Melio Core and BILL Team. NetSuite needs Ramp Plus, Melio Unlimited ($80 a month) or BILL Enterprise; Tipalti, Stampli and AvidXchange list it as standard."),
++        ("Decide whether you need PO matching.", "If you buy inventory or materials against purchase orders, look at Tipalti (two- and three-way), BILL Corporate (two-way) or Enterprise (three-way), Stampli, or Ramp's Procurement add-on. Service businesses paying recurring bills usually don't need it."),
++        ("Count users who approve, not just who pays.", "Per-user plans charge for approvers too. Melio Unlimited and Tipalti include unlimited users; BILL charges $49 to $89 for each one."),
++        ("Run last month's bills through the free tier or trial.", "Ramp and Melio have free plans and Melio's paid plans are free for 90 days. Upload 20 real invoices and see how many are captured and coded correctly before you commit."),
++    ],
++    "faqs": [
++        ("What is the best accounts payable software?", "Ramp scores highest in our ranking (93/100), with invoice OCR, approval workflows and QuickBooks Online and Xero sync on its free plan. Tipalti (90/100) is best for paying suppliers in 200+ countries and territories, and Stampli (86/100) has the strongest invoice coding and approval workflow."),
++        ("How much does accounts payable software cost?", "On Dec 28, 2026, paid plans started at $25 a month (Melio Core), $15 per user a month plus a platform fee (Ramp Plus), $49 per user a month (BILL Essentials) and $99 a month plus transaction fees (Tipalti). For 3 users paying 60 vendors by ACH each month, Melio Core costs about $65 ($25 + $20 for 2 extra users + $20 in ACH fees), Ramp Free about $35.40 in ACH fees, and BILL Team about $230.40 ($195 + $35.40)."),
++        ("Is there free accounts payable software?", "Yes. Ramp's Free plan includes invoice OCR, approval workflows, bill pay and QuickBooks Online and Xero sync; you pay only per-payment fees such as $0.59 per standard ACH. Melio Go is free for one user with 5 free ACH payments a month, but has no approval workflows or accounting sync."),
++        ("Which AP software works with NetSuite?", "Ramp syncs with NetSuite on Plus ($15 per user a month plus a platform fee), Melio on Unlimited ($80 a month) and BILL on its quoted Enterprise plan. Tipalti, Stampli and AvidXchange also list NetSuite integrations, with pricing by quote or from $99 a month for Tipalti."),
++    ],
++    "related": [("/guides/accounts-payable-process/", "What is accounts payable? The AP process, step by step"), ("/tools/best-accounting-software/", "Best accounting software"),
++                ("/tools/best-expense-management-software/", "Best expense management software"), ("/tools/best-subscription-billing-software/", "Best subscription billing software"),
++                ("/finance-software/", "All finance and accounting software")],
++}
++
++AP["others"] = [("Routable", "AP and mass payouts with unlimited user seats, ERP integrations and domestic, international and instant payments.", "$1,250/mo (Growth, billed monthly)", "https://routable.com/pricing", "2026-12-28"),
++                ("Plooto", "AP and AR payments with approval rules and QuickBooks, Xero and NetSuite sync, aimed at Canadian businesses and accounting firms.", "Grow from $32/mo (currency not stated)", "https://www.plooto.com/pricing", "2026-12-28")]
++
++category_page(AP)
++
++CATEGORY_PAGES += [
++    ("/tools/best-accounts-payable-software/", "Best Accounts Payable Software", "Six AP automation tools compared on invoice capture, approvals, payment fees and ERP sync.", "Shortlist"),
++]
+diff --git a/categories/expense_management.py b/categories/expense_management.py
+index 7b7890f..0cb9885 100644
+--- a/categories/expense_management.py
++++ b/categories/expense_management.py
+@@ -122,7 +122,7 @@ EXP = {
+         ("How much does Expensify cost?", "Collect is $5 per member a month with no annual commitment. Control is $18 per member a month on an annual subscription ($36 pay-per-use), and can drop to as low as $9 when most spend runs on the Expensify Card."),
+         ("How much does SAP Concur cost for a small business?", "SAP Concur lists Base from $7 per expense report and Plus from $11 per report, with unlimited users. Premium, which adds Concur Travel, is custom-priced."),
+     ],
+-    "related": [("/tools/best-expensify-alternatives/", "Best Expensify alternatives"), ("/tools/best-accounting-software/", "Best accounting software"), ("/tools/best-subscription-billing-software/", "Best subscription billing software"),
++    "related": [("/tools/best-expensify-alternatives/", "Best Expensify alternatives"), ("/tools/best-accounts-payable-software/", "Best accounts payable software"), ("/tools/best-accounting-software/", "Best accounting software"), ("/tools/best-subscription-billing-software/", "Best subscription billing software"),
+                 ("/finance-software/", "All finance and accounting software")],
+ }
+ 
+diff --git a/categories/zz_guides.py b/categories/zz_guides.py
+index 01fbbb9..4f14913 100644
+--- a/categories/zz_guides.py
++++ b/categories/zz_guides.py
+@@ -1079,7 +1079,7 @@ _ap_bill = 1200
+ _ap_disc = _ap_bill * _ap_d / 100
+ 
+ guide_page({
+-    "slug": "accounts-payable-process", "crumb": "Accounts payable", "dept": "Finance", "cats": ["best-accounting-software"],
++    "slug": "accounts-payable-process", "crumb": "Accounts payable", "dept": "Finance", "cats": ["best-accounting-software", "best-accounts-payable-software"],
+     "date": "2026-11-10", "kicker": "Explainer",
+     "title": "What Is Accounts Payable? The AP Process, Step by Step",
+     "seo_title": "Accounts Payable: What It Is and the AP Process | Vettlo",
+@@ -1142,7 +1142,7 @@ guide_page({
+         ("software", "Which accounting plans include bill pay and approvals?", f"""<p>Entry plans usually let you enter and pay bills; approval workflows and higher bill volumes start further up the plan ladder. Where AP features first appear on the three tools whose plan details we track, at regular prices:</p>
+ <div class="table-wrap"><table><thead><tr><th>Tool</th><th>AP feature</th><th>First plan</th><th>Plan price</th></tr></thead><tbody>{_ap_table}</tbody></table></div>
+ <p class="small muted">From each vendor's US pricing page, checked {_ap_checked_h}.{f" QuickBooks' free standard ACH bill payments cover a monthly allotment, then cost {_fmt(float(_ap_qa.group(1)))} each." if _ap_qa else ""}</p>
+-<p>If more than one person needs to sign off on bills, price the first plan with approvals ({_ac_and(_ap_appr)}), not the entry plan. Our <a href="/guides/accounting-software-cost/">accounting software cost guide</a> prices every plan and team size, and <a href="/compare/quickbooks-vs-xero/">QuickBooks vs Xero</a> compares the two most common choices plan by plan. For tool-level detail, read the reviews of {_ac_and([_ac_rv(k) for k in ("quickbooks", "xero", "zohobooks") if k in _ap_name])}.</p>"""),
++<p>If more than one person needs to sign off on bills, price the first plan with approvals ({_ac_and(_ap_appr)}), not the entry plan. Our <a href="/guides/accounting-software-cost/">accounting software cost guide</a> prices every plan and team size, and <a href="/compare/quickbooks-vs-xero/">QuickBooks vs Xero</a> compares the two most common choices plan by plan. When bill volume outgrows the accounting plan, dedicated tools add invoice OCR, multi-step approvals and cheaper payment methods; our <a href="/tools/best-accounts-payable-software/">accounts payable software shortlist</a> compares six of them. For tool-level detail, read the reviews of {_ac_and([_ac_rv(k) for k in ("quickbooks", "xero", "zohobooks") if k in _ap_name])}.</p>"""),
+     ],
+     "faqs": [
+         ("Is accounts payable an asset or a liability?", "Accounts payable is a liability. It's money the business owes vendors, usually within weeks, so it's listed under current liabilities on the balance sheet."),
+diff --git a/data/updates.json b/data/updates.json
+index ab6fb2d..daa7201 100644
+--- a/data/updates.json
++++ b/data/updates.json
+@@ -738,5 +738,10 @@
+     "updated": "2026-12-28",
+     "checked": "2026-12-28",
+     "note": "Added every Agentforce pricing option, from free Foundations and $2 conversations to Flex Credits, $150 and $175 add-ons and the $550 Max Edition, with costs at 1,000 and 10,000 a month and buying-model terms, from Salesforce's own pricing page."
++  },
++  "/tools/best-accounts-payable-software/": {
++    "updated": "2026-12-28",
++    "checked": "2026-12-28",
++    "note": "First published: six accounts payable tools compared, with plan prices, payment fees and accounting integrations taken from each vendor's own pricing pages and G2 ratings checked on Dec 28, 2026."
+   }
+-}
+\ No newline at end of file
++}
+diff --git a/scripts/keyword_check.py b/scripts/keyword_check.py
+index 2239d3d..5e3740d 100644
+--- a/scripts/keyword_check.py
++++ b/scripts/keyword_check.py
+@@ -37,6 +37,7 @@ PILLAR_HEADS = {
+     "/tools/best-email-marketing-software/": ["email marketing software", "email marketing", "newsletter software"],
+     "/tools/best-time-tracking-software/": ["time tracking software", "time tracking app"],
+     "/tools/best-expense-management-software/": ["expense management software"],
++    "/tools/best-accounts-payable-software/": ["accounts payable software", "ap automation software", "accounts payable automation software", "ap software", "best accounts payable software"],
+     "/tools/best-payroll-software/": ["payroll software", "payroll services", "full service payroll"],
+     "/tools/best-webinar-software/": ["webinar software", "webinar platform", "webinar platforms", "webinar tools"],
+     "/tools/best-seo-tools/": ["seo software", "seo platform", "seo tools"],

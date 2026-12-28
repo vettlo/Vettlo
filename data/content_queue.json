@@ -283,13 +283,17 @@
    "type": "category",
    "slug": "best-accounts-payable-software",
    "department": "Finance",
-   "status": "todo"
+   "status": "skipped",
+   "date": "2026-12-28",
+   "reason": "keyword_check.py reports 'accounts payable software' as near-identical to 'accounts payable', the target keyword of /guides/accounts-payable-process/ ('software' is a stop word). Prices for 4 of 6 tools were verified on Dec 28, 2026 (Ramp, BILL, Melio, Tipalti; Stampli and AvidXchange by quote) and a full draft is saved in drafts/accounts-payable-software.patch. To publish, decide whether the guide should retarget 'what is accounts payable' (its title) so the pillar can own 'accounts payable software', then apply the patch and re-check prices."
   },
   {
    "type": "category",
    "slug": "best-sales-commission-software",
    "department": "Sales",
-   "status": "todo"
+   "status": "skipped",
+   "date": "2026-12-28",
+   "reason": "Most prices can't be verified: on Dec 28, 2026 only QuotaPath ($35/user/mo + $525/mo platform fee), Salesforce Spiff ($75/user/mo) and Sales Cookie ($40/user/mo) published prices; CaptivateIQ, Everstage, Performio, Qobra, Visdum and Commissionly quote only."
   },
   {
    "type": "alternatives",
@@ -318,7 +322,9 @@
    "type": "compare",
    "slug": "semrush-vs-ahrefs",
    "category": "best-seo-tools",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-28",
+   "url": "/compare/semrush-vs-ahrefs/"
   },
   {
    "type": "category",

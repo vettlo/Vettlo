@@ -107,6 +107,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Xero vs Zoho Books](https://vettlo.com/compare/xero-vs-zohobooks/): Xero and Zoho Books compared on price, features and fit.
 - [FreshBooks vs QuickBooks](https://vettlo.com/compare/freshbooks-vs-quickbooks/): FreshBooks and QuickBooks Online compared on price, features and fit.
 - [lemlist vs Instantly](https://vettlo.com/compare/lemlist-vs-instantly/): lemlist and Instantly compared on price, features and fit.
+- [Semrush vs Ahrefs](https://vettlo.com/compare/semrush-vs-ahrefs/): Semrush and Ahrefs compared on price, features and fit.
 - [Salesforce Sales Cloud Review](https://vettlo.com/tools/salesforce-sales-cloud-review/): Salesforce Sales Cloud's pricing, pros, cons and score, from our CRM tools ranking.
 - [HubSpot Sales Hub Review](https://vettlo.com/tools/hubspot-sales-hub-review/): HubSpot Sales Hub's pricing, pros, cons and score, from our CRM tools ranking.
 - [Pipedrive Review](https://vettlo.com/tools/pipedrive-review/): Pipedrive's pricing, pros, cons and score, from our CRM tools ranking.
