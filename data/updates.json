@@ -285,19 +285,19 @@
     "note": "Re-verified Linear's Free, Basic, Business and Enterprise plans on linear.app/pricing (unchanged) and refreshed G2 review counts (Linear 137, Jira 8,106); Jira's list prices stay as last verified Nov 2 because its pricing page now shows prices only through a calculator."
   },
   "/tools/best-time-tracking-software/": {
-    "updated": "2026-12-11",
-    "checked": "2026-11-18",
-    "note": "Dec 11: Rechecked TimeCamp's pricing page and updated its section: auto tracking is on every plan including Free, and the AI Time Tracker now costs about $2 to $3 per user a month after $5 of free credit; scores unchanged. Nov 18: Re-verified prices, free plans, trials and plan features for all 7 time trackers on vendor pages (no price changes; TimeCamp's pricing page no longer states its trial length and Hubstaff's pricing guide and help center disagree on whether a 1-seat free plan exists, so both stay as last verified) and refreshed G2 review counts (ratings unchanged; Toggl 1,684 to 1,685, Hubstaff 2,338 to 2,344, Harvest 845 to 846, TimeCamp 392 to 394)."
+    "updated": "2026-12-29",
+    "checked": "2026-12-29",
+    "note": "Re-verified prices, free plans, trials and plan features for all 7 time trackers on vendor pages on Dec 29, 2026. No entry prices changed. Timely's section now shows its monthly prices ($20 Premium, $28 Unlimited) and its new Enterprise plan, which holds SAML SSO with Microsoft Entra ID or Okta (previously listed under Unlimited). G2 review counts refreshed (ratings unchanged; Clockify 205 to 208, Hubstaff 2,344 to 2,366, Timely 497 to 500)."
   },
   "/tools/best-toggl-alternatives/": {
-    "updated": "2026-11-18",
-    "checked": "2026-11-18",
-    "note": "Re-verified prices, free plans, trials and plan features for all 7 time trackers on vendor pages (no price changes; TimeCamp's pricing page no longer states its trial length and Hubstaff's pricing guide and help center disagree on whether a 1-seat free plan exists, so both stay as last verified) and refreshed G2 review counts (ratings unchanged; Toggl 1,684 to 1,685, Hubstaff 2,338 to 2,344, Harvest 845 to 846, TimeCamp 392 to 394)."
+    "updated": "2026-12-29",
+    "checked": "2026-12-29",
+    "note": "Re-verified prices, free plans, trials and plan features for all 7 time trackers on vendor pages on Dec 29, 2026. No entry prices changed. Timely's section now shows its monthly prices ($20 Premium, $28 Unlimited) and its new Enterprise plan, which holds SAML SSO with Microsoft Entra ID or Okta (previously listed under Unlimited). G2 review counts refreshed (ratings unchanged; Clockify 205 to 208, Hubstaff 2,344 to 2,366, Timely 497 to 500)."
   },
   "/compare/clockify-vs-toggl/": {
-    "updated": "2026-11-18",
-    "checked": "2026-11-18",
-    "note": "Re-verified Clockify's and Toggl's plan prices ($3.99 to $11.99 and $9 to $16 a user billed annually), free-plan user limits and trials on vendor pages (no changes); refreshed G2 review counts (Toggl 1,684 to 1,685, Clockify unchanged at 205)."
+    "updated": "2026-12-29",
+    "checked": "2026-12-29",
+    "note": "Re-verified Clockify's and Toggl's plan prices ($3.99 to $11.99 and $9 to $16 a user billed annually), free-plan user limits and trials (Clockify 7 days, Toggl 30 days) on vendor pages on Dec 29, 2026, with no changes; Clockify's G2 review count rose from 205 to 208."
   },
   "/tools/best-business-intelligence-tools/": {
     "updated": "2026-11-19",
@@ -743,5 +743,15 @@
     "updated": "2026-12-28",
     "checked": "2026-12-28",
     "note": "First published: Semrush and Ahrefs compared plan by plan, with yearly costs for four setups from each vendor's pricing page and G2 ratings checked on Dec 28, 2026."
+  },
+  "/tools/stripe-billing-review/": {
+    "updated": "2026-12-29",
+    "checked": "2026-12-29",
+    "note": "Added plan detail from Stripe's own pricing pages: pay as you go at 0.7% of Billing volume, the $620-a-month annual plan with 0.67% overage, Billing fees at $20,000 to $200,000 a month, and prices for Invoicing, Stripe Tax, Revenue Recognition, Sigma and Metronome."
+  },
+  "/tools/recurly-review/": {
+    "updated": "2026-12-29",
+    "checked": "2026-12-29",
+    "note": "Added plan detail from Recurly's pricing page: Starter at $249 a month plus 0.9% above $40K, All-Access with its $1M minimum, All-Access for Shopify, Engage and RevRec prices, Starter's fees at $20,000 to $200,000 a month, and which plan adds ACH, multicurrency and SSO."
   }
 }

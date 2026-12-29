@@ -6681,5 +6681,267 @@
       "On the Sales Cloud pricing page, Agentforce for Sales is listed from $150 a user a month, available to buy on Core and Advanced and included in Max.",
       "Salesforce says the prices are for information only and may change; contact sales for exact pricing. No trial is listed beyond the free Foundations access."
     ]
+  },
+  "Stripe Billing": {
+    "checked": "2026-12-29",
+    "source": [
+      "Stripe Billing pricing",
+      "https://stripe.com/billing/pricing"
+    ],
+    "plans": [
+      [
+        "Pay as you go",
+        "0.7% of Billing volume",
+        "No recurring fees. Quotes, recurring billing and subscriptions, contracts, multiphase subscription schedules, prebilling, Smart Retries, recovery and retention automations, automatic reminders, customer portal, recurring invoices and invoice auto-reconciliation for ACH and wire payments"
+      ],
+      [
+        "Pay monthly",
+        "From $620 a month on a 1-year contract, paid monthly; 0.67% on Billing volume above the included amount",
+        "The same Billing features as pay as you go; the pricing page pairs the $620 tier with up to $100,000 of Billing volume a month and shows an 11% saving on the $1,000,000+ tier"
+      ],
+      [
+        "Custom pricing",
+        "Pricing on request (Contact sales)",
+        "For high-volume businesses or complex billing needs"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Subscriptions, quotes and contracts",
+        "All Billing plans"
+      ],
+      [
+        "Multiphase subscription schedules and prebilling",
+        "All Billing plans"
+      ],
+      [
+        "Smart Retries and recovery and retention automations",
+        "All Billing plans"
+      ],
+      [
+        "Self-serve customer portal and hosted invoice pages",
+        "All Billing plans"
+      ],
+      [
+        "Invoice auto-reconciliation for ACH and wire payments",
+        "All Billing plans"
+      ],
+      [
+        "One-off invoices",
+        "Stripe Invoicing (0.4% per paid invoice on Starter, 0.5% on Plus with quotes)"
+      ],
+      [
+        "Usage-based billing (rate cards, metering)",
+        "Metronome, not included in Stripe Billing: $0.04 per 1K ingest events plus 0.8% of billing volume"
+      ],
+      [
+        "Sales tax and VAT",
+        "Stripe Tax: Tax Basic 0.5% per transaction on no-code integrations; Tax Complete from $90 a month on a 1-year contract"
+      ],
+      [
+        "Revenue recognition",
+        "Revenue Recognition add-on, from $25 a month with a 30-day free trial"
+      ],
+      [
+        "SQL reporting",
+        "Sigma add-on, from $15 a month with a 30-day free trial"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Pay as you go",
+        "Pay monthly ($620 tier)"
+      ],
+      "rows": [
+        [
+          "Commitment",
+          "None",
+          "1-year contract, paid monthly"
+        ],
+        [
+          "Billing fee at $20,000 a month",
+          "$140",
+          "$620"
+        ],
+        [
+          "Billing fee at $88,600 a month",
+          "$620 (about the breakeven)",
+          "$620"
+        ],
+        [
+          "Billing fee at $100,000 a month",
+          "$700",
+          "$620"
+        ],
+        [
+          "Billing fee at $200,000 a month",
+          "$1,400",
+          "$1,290 ($620 + 0.67% of $100,000)"
+        ],
+        [
+          "Rate above included volume",
+          "0.7%",
+          "0.67%"
+        ],
+        [
+          "US domestic card processing (separate)",
+          "2.9% + 30¢ per successful transaction",
+          "2.9% + 30¢ per successful transaction"
+        ],
+        [
+          "ACH Direct Debit processing (separate)",
+          "0.8%, capped at $5",
+          "0.8%, capped at $5"
+        ]
+      ]
+    },
+    "notes": [
+      "Billing fees are charged on top of payment processing. Stripe's support center says Billing volume covers subscription transactions processed on or off Stripe, but not one-off invoices, which fall under Stripe Invoicing, and that Billing fees appear as their own deduction under Reports > All fees.",
+      "The fees in the table are computed from the published rates; at about $88,600 of monthly volume the 0.7% rate equals the $620 tier. The pricing page layout doesn't spell out which volume each Pay monthly tier covers, so confirm the included amount with Stripe sales.",
+      "In July 2024 Stripe replaced its Billing Starter and Scale plans with this single Billing plan; some older accounts still run on legacy plans that lack features such as adding phases to subscription schedules in the Dashboard.",
+      "The Billing page lists 100+ payment methods, 135+ currencies, 15+ built-in pricing models and an accounting integration with a NetSuite connector.",
+      "No free trial of Billing is listed; pay as you go has no recurring fee, so you pay only on volume billed."
+    ]
+  },
+  "Recurly": {
+    "checked": "2026-12-29",
+    "source": [
+      "Recurly pricing and plans",
+      "https://recurly.com/pricing/"
+    ],
+    "plans": [
+      [
+        "Starter",
+        "$249 a month plus 0.9% of billing volume; the first $40K billed each month is free of the 0.9% fee",
+        "Automated global subscription billing, flexible plans and pricing, static churn-prevention tools, 1 dunning campaign, 10+ payment methods and 20+ payment gateways; 90-day free trial"
+      ],
+      [
+        "All-Access",
+        "As low as under 1% of billing volume, billed annually; $1M billing volume minimum",
+        "Everything in Starter plus AI-powered agents, analytics and insights, intelligent churn-prevention tools, multiple dunning campaigns, advanced plans, pricing and promotions, payments orchestration across multiple gateways, custom reporting and automated exports, additional payment methods including ACH, multicurrency and single sign-on; free sandbox"
+      ],
+      [
+        "All-Access for Shopify",
+        "From 0.65% of billing volume plus $0.19 per subscription order",
+        "Churn-prevention tools, customized bundles, subscribe and save, prepaid and gift subscriptions, cancel-save flows and surveys, a bulk updater and a hosted subscriber portal with passwordless login"
+      ],
+      [
+        "Engage (separate product)",
+        "As low as $1,600 a month, billed annually",
+        "AI propensity-to-churn model, personalized offers, cancel-save, upsell and cross-sell, A/B testing and segmentation"
+      ],
+      [
+        "RevRec (separate product)",
+        "As low as $850 a month, billed annually, based on billing volume",
+        "Automated revenue recognition with contract modifications, SSP automation, rules-driven allocations, forecasting, automated monthly close and multi-GAAP compliance"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Global subscription billing and flexible plans",
+        "Starter"
+      ],
+      [
+        "Dunning (failed-payment recovery) campaigns",
+        "Starter (1 campaign); All-Access (multiple)"
+      ],
+      [
+        "20+ payment gateways",
+        "Starter"
+      ],
+      [
+        "Orchestration across multiple gateways",
+        "All-Access"
+      ],
+      [
+        "ACH and other additional payment methods",
+        "All-Access"
+      ],
+      [
+        "Multicurrency",
+        "All-Access"
+      ],
+      [
+        "Single sign-on",
+        "All-Access"
+      ],
+      [
+        "AI agents, analytics and custom reporting",
+        "All-Access"
+      ],
+      [
+        "AI churn prediction and cancel-save offers",
+        "Engage (separate product, from $1,600 a month)"
+      ],
+      [
+        "Revenue recognition",
+        "RevRec (separate product, from $850 a month)"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Starter",
+        "All-Access"
+      ],
+      "rows": [
+        [
+          "Platform fee at $20,000 a month",
+          "$249",
+          "Not offered below $1M"
+        ],
+        [
+          "Platform fee at $40,000 a month",
+          "$249",
+          "Not offered below $1M"
+        ],
+        [
+          "Platform fee at $100,000 a month",
+          "$789 ($249 + 0.9% of $60,000)",
+          "Not offered below $1M"
+        ],
+        [
+          "Platform fee at $200,000 a month",
+          "$1,689 ($249 + 0.9% of $160,000)",
+          "Not offered below $1M"
+        ],
+        [
+          "Minimum billing volume",
+          "None",
+          "$1M"
+        ],
+        [
+          "Billing basis",
+          "Monthly; month-to-month",
+          "Billed annually"
+        ],
+        [
+          "Dunning campaigns",
+          "1",
+          "Multiple"
+        ],
+        [
+          "Payment methods",
+          "10+",
+          "10+ plus additional methods including ACH"
+        ],
+        [
+          "Payment gateways",
+          "20+",
+          "20+ with multi-gateway orchestration"
+        ],
+        [
+          "Trial",
+          "90-day free trial",
+          "Free sandbox"
+        ]
+      ]
+    },
+    "notes": [
+      "Starter's fees in the table are computed from the published rates and exclude card processing charged by your payment gateway; below $40,000 of monthly billing you pay the flat $249.",
+      "Recurly's FAQ says Starter is month-to-month and can be cancelled at any time, there is no setup fee, Professional Services are billed separately, and each site is billed separately (Recurly can consolidate the invoices).",
+      "The FAQ lists support for more than 140 currencies and over 20 payment gateways, including Braintree, Adyen and Cybersource.",
+      "All-Access is priced as a percentage that falls as volume rises; the page shows no exact rate, only \"as low as\" under 1%.",
+      "Engage and RevRec are sold separately from the billing plans and priced on prompt volume and billing volume respectively."
+    ]
   }
 }
