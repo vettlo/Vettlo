@@ -300,19 +300,19 @@
     "note": "Re-verified Clockify's and Toggl's plan prices ($3.99 to $11.99 and $9 to $16 a user billed annually), free-plan user limits and trials (Clockify 7 days, Toggl 30 days) on vendor pages on Dec 29, 2026, with no changes; Clockify's G2 review count rose from 205 to 208."
   },
   "/tools/best-business-intelligence-tools/": {
-    "updated": "2026-11-19",
-    "checked": "2026-11-19",
-    "note": "Re-verified prices, plans and trials for all 7 BI tools on vendor pricing pages (no price changes: Power BI Pro $14 and Premium Per User $24, Tableau Creator $75/Explorer $42/Viewer $15, Qlik Starter $300, Metabase Starter $100, Data Studio Pro $9; Domo still quote-only; Zoho Analytics' pricing page shows no dollar figures, so its prices are unchanged and last fully confirmed Nov 3) and refreshed G2 review counts (ratings unchanged; Power BI 1,662 to 1,671, Tableau 4,235 to 4,237)."
+    "updated": "2026-12-30",
+    "checked": "2026-12-30",
+    "note": "Re-verified prices, plans and trials for all 7 BI tools on vendor pages on Dec 30, 2026, with no price changes (Power BI Pro $14 and Premium Per User $24, Tableau Creator $75/Explorer $42/Viewer $15, Qlik Starter $300, Metabase Starter $100; Domo still quote-only). Zoho Analytics' pricing page still shows no dollar figures, and Data Studio Pro's $9 price could not be re-read today, so both stay as last confirmed. G2 review counts refreshed (ratings unchanged; Power BI 1,671 to 1,676, Tableau 4,237 to 4,242, Qlik 929 to 930, Metabase 147 to 148)."
   },
   "/tools/best-tableau-alternatives/": {
-    "updated": "2026-11-19",
-    "checked": "2026-11-19",
-    "note": "Re-verified prices, plans and trials for all 7 BI tools on vendor pricing pages (no price changes: Power BI Pro $14 and Premium Per User $24, Tableau Creator $75/Explorer $42/Viewer $15, Qlik Starter $300, Metabase Starter $100, Data Studio Pro $9; Domo still quote-only; Zoho Analytics' pricing page shows no dollar figures, so its prices are unchanged and last fully confirmed Nov 3) and refreshed G2 review counts (ratings unchanged; Power BI 1,662 to 1,671, Tableau 4,235 to 4,237)."
+    "updated": "2026-12-30",
+    "checked": "2026-12-30",
+    "note": "Re-verified prices, plans and trials for all 7 BI tools on vendor pages on Dec 30, 2026, with no price changes (Power BI Pro $14 and Premium Per User $24, Tableau Creator $75/Explorer $42/Viewer $15, Qlik Starter $300, Metabase Starter $100; Domo still quote-only). Zoho Analytics' pricing page still shows no dollar figures, and Data Studio Pro's $9 price could not be re-read today, so both stay as last confirmed. G2 review counts refreshed (ratings unchanged; Power BI 1,671 to 1,676, Tableau 4,237 to 4,242, Qlik 929 to 930, Metabase 147 to 148)."
   },
   "/compare/power-bi-vs-tableau/": {
-    "updated": "2026-11-19",
-    "checked": "2026-11-19",
-    "note": "Re-verified prices, plans and trials for all 7 BI tools on vendor pricing pages (no price changes: Power BI Pro $14 and Premium Per User $24, Tableau Creator $75/Explorer $42/Viewer $15, Qlik Starter $300, Metabase Starter $100, Data Studio Pro $9; Domo still quote-only; Zoho Analytics' pricing page shows no dollar figures, so its prices are unchanged and last fully confirmed Nov 3) and refreshed G2 review counts (ratings unchanged; Power BI 1,662 to 1,671, Tableau 4,235 to 4,237)."
+    "updated": "2026-12-30",
+    "checked": "2026-12-30",
+    "note": "Re-verified Power BI (Pro $14, Premium Per User $24, paid yearly) and Tableau (Creator $75, Explorer $42, Viewer $15 on Standard; $115/$70/$35 on Enterprise, annual contract only) on vendor pricing pages on Dec 30, 2026, with no changes; G2 review counts refreshed (Power BI 1,671 to 1,676, Tableau 4,237 to 4,242)."
   },
   "/tools/best-e-signature-software/": {
     "updated": "2026-12-19",
@@ -753,5 +753,15 @@
     "updated": "2026-12-29",
     "checked": "2026-12-29",
     "note": "Added plan detail from Recurly's pricing page: Starter at $249 a month plus 0.9% above $40K, All-Access with its $1M minimum, All-Access for Shopify, Engage and RevRec prices, Starter's fees at $20,000 to $200,000 a month, and which plan adds ACH, multicurrency and SSO."
+  },
+  "/tools/agorapulse-review/": {
+    "updated": "2026-12-30",
+    "checked": "2026-12-30",
+    "note": "Added plan detail from Agorapulse's pricing page: Standard, Professional and Advanced at $79, $119 and $149 a user billed annually ($99, $149 and $199 monthly), data history of 6 to 24 months, which plan adds approvals, saved replies and bulk scheduling, and yearly costs for 3 users."
+  },
+  "/tools/sprout-social-review/": {
+    "updated": "2026-12-30",
+    "checked": "2026-12-30",
+    "note": "Added plan detail from Sprout Social's pricing page: Essentials to Advanced at $79 to $399 a seat, profile and brand-keyword limits per plan, Trellis AI credits and Trellis Plus prices, which plan adds the inbox, approvals, the API and helpdesk integrations, and yearly costs for 3 and 5 seats."
   }
 }

@@ -6943,5 +6943,276 @@
       "All-Access is priced as a percentage that falls as volume rises; the page shows no exact rate, only \"as low as\" under 1%.",
       "Engage and RevRec are sold separately from the billing plans and priced on prompt volume and billing volume respectively."
     ]
+  },
+  "Agorapulse": {
+    "checked": "2026-12-30",
+    "source": [
+      "Agorapulse pricing",
+      "https://www.agorapulse.com/pricing/"
+    ],
+    "plans": [
+      [
+        "Standard",
+        "$79 per user/month billed annually, or $99 billed monthly",
+        "10 social profiles, all-in-one social inbox, unlimited scheduling, basic reports and a basic ROI report, 6 months of data, support first response under 6 hours"
+      ],
+      [
+        "Professional",
+        "$119 per user/month billed annually, or $149 billed monthly",
+        "10 social profiles, simple approval workflows, comment and message assignments, ad comment moderation, 12 months of data, first response under 2 hours"
+      ],
+      [
+        "Advanced",
+        "$149 per user/month billed annually, or $199 billed monthly",
+        "10 social profiles, saved replies, bulk scheduling, bulk approvals and bulk inbox management, advanced ROI and ads reporting, 5 shared calendars, 24 months of data, first response under 1 hour"
+      ],
+      [
+        "Custom",
+        "Tailored pricing (request a demo)",
+        "Unlimited social profiles, unlimited shared calendars and moderation rules, Reports open API, SSO, 24 months of data, first response under 30 minutes"
+      ]
+    ],
+    "first_plan": [
+      [
+        "All-in-one social inbox",
+        "Standard"
+      ],
+      [
+        "Basic ROI report",
+        "Standard"
+      ],
+      [
+        "AI Writing Assistant and AI alt text",
+        "Standard (all plans)"
+      ],
+      [
+        "Simple approval workflows",
+        "Professional"
+      ],
+      [
+        "Assignments for comments and messages",
+        "Professional"
+      ],
+      [
+        "Ad comment moderation",
+        "Professional"
+      ],
+      [
+        "Saved replies",
+        "Advanced"
+      ],
+      [
+        "Bulk scheduling and bulk post approval",
+        "Advanced"
+      ],
+      [
+        "Advanced ROI report and ads reporting",
+        "Advanced"
+      ],
+      [
+        "Reports open API and SSO",
+        "Custom"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Standard",
+        "Professional",
+        "Advanced",
+        "Custom"
+      ],
+      "rows": [
+        [
+          "Social profiles",
+          "10",
+          "10",
+          "10",
+          "Unlimited"
+        ],
+        [
+          "Data history",
+          "6 months",
+          "12 months",
+          "24 months",
+          "24 months"
+        ],
+        [
+          "Content library",
+          "10 images / 2 videos",
+          "10 images / 2 videos",
+          "No limit shown",
+          "No limit shown"
+        ],
+        [
+          "Shared calendars",
+          "Not listed",
+          "Not listed",
+          "5",
+          "Unlimited"
+        ],
+        [
+          "Automated moderation rules",
+          "1 per profile (1 trigger condition)",
+          "1 per profile (1 trigger condition)",
+          "1 per profile (1 trigger condition)",
+          "Unlimited rules and conditions"
+        ],
+        [
+          "Support first response time",
+          "Under 6 hours",
+          "Under 2 hours",
+          "Under 1 hour",
+          "Under 30 minutes"
+        ],
+        [
+          "3 users, billed annually",
+          "$2,844 a year",
+          "$4,284 a year",
+          "$5,364 a year",
+          "Quote"
+        ],
+        [
+          "3 users, billed monthly",
+          "$3,564 a year",
+          "$5,364 a year",
+          "$7,164 a year",
+          "Quote"
+        ]
+      ]
+    },
+    "notes": [
+      "The 30-day trial needs no credit card; the pricing page says there are no automatic charges when it ends, and you can pick a paid plan or move to the free plan.",
+      "Annual billing saves up to 20%: $240 a user a year on Standard, $360 on Professional and $600 on Advanced.",
+      "Advanced Listening, Advocacy and Competitive Benchmarking are add-ons sold through a demo, and X Lite and X Plus through sales; none has a published price.",
+      "Yearly costs for 3 users are computed from the per-user prices on the pricing page and exclude add-ons and taxes."
+    ]
+  },
+  "Sprout Social": {
+    "checked": "2026-12-30",
+    "source": [
+      "Sprout Social pricing",
+      "https://sproutsocial.com/pricing/"
+    ],
+    "plans": [
+      [
+        "Essentials",
+        "$79 per seat/month billed yearly, or $99 billed monthly",
+        "5 social profiles, publishing and content planning, Optimal Send Times, profile- and post-level reporting, 100 Trellis AI agent credits per seat a month; no brand keywords"
+      ],
+      [
+        "Standard",
+        "$199 per seat/month",
+        "5 social profiles, consolidated inbox, keyword and location monitoring with 10 brand keywords per group, review management, Trellis AI agent"
+      ],
+      [
+        "Professional",
+        "$299 per seat/month",
+        "Unlimited social profiles, message tagging, competitor, tag and paid insights, approval workflows, Enhance Post by AI Assist"
+      ],
+      [
+        "Advanced",
+        "$399 per seat/month",
+        "Unlimited social profiles, 20 brand keywords per group, sentiment in Smart Inbox and Reviews, Message Spike Alerts, Sprout API, helpdesk integrations, team productivity and customer care reports, Enhance Reply by AI Assist"
+      ],
+      [
+        "Enterprise",
+        "Custom (schedule a demo)",
+        "Everything in Advanced plus a dedicated service for SSO setup, white-glove onboarding and priority support"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Publishing, content calendar and Optimal Send Times",
+        "Essentials"
+      ],
+      [
+        "Consolidated (Smart) inbox",
+        "Standard"
+      ],
+      [
+        "Keyword and location monitoring",
+        "Standard"
+      ],
+      [
+        "Review management",
+        "Standard"
+      ],
+      [
+        "Unlimited social profiles",
+        "Professional"
+      ],
+      [
+        "Approval workflows",
+        "Professional"
+      ],
+      [
+        "Competitor, tag and paid insights",
+        "Professional"
+      ],
+      [
+        "Sentiment in Smart Inbox and Reviews",
+        "Advanced"
+      ],
+      [
+        "Sprout API and Salesforce and Zendesk helpdesk integrations",
+        "Advanced"
+      ],
+      [
+        "Dedicated SSO setup service",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Essentials",
+        "Standard",
+        "Professional",
+        "Advanced"
+      ],
+      "rows": [
+        [
+          "Social profiles",
+          "5",
+          "5",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "Brand keywords per group",
+          "Not included",
+          "10",
+          "10",
+          "20"
+        ],
+        [
+          "Trellis AI agent credits",
+          "100 per seat a month",
+          "100 per seat a month",
+          "100 per seat a month",
+          "100 per seat a month"
+        ],
+        [
+          "3 seats, at the listed per-seat price",
+          "$2,844 a year (billed yearly)",
+          "$7,164 a year",
+          "$10,764 a year",
+          "$14,364 a year"
+        ],
+        [
+          "5 seats, at the listed per-seat price",
+          "$4,740 a year (billed yearly)",
+          "$11,940 a year",
+          "$17,940 a year",
+          "$23,940 a year"
+        ]
+      ]
+    },
+    "notes": [
+      "The 30-day free trial needs no credit card and is shown with annual billing.",
+      "Only Essentials shows a monthly-billing price ($99 a seat); the pricing page doesn't say whether the Standard, Professional and Advanced prices are for annual or monthly billing, and Sprout's June 2026 plan guide lists them as billed annually.",
+      "Trellis Plus individual adds 1,000 AI agent credits a seat a month for $28 billed yearly or $35 billed monthly; shared 1,000-credit packs are sold through sales.",
+      "Premium Analytics, Listening, Employee Advocacy and Professional Services are add-ons for Standard and up, priced through a demo or consultation; Influencer Marketing and NewsWhip need no Sprout plan.",
+      "Yearly costs are computed from the per-seat prices on the pricing page and exclude add-ons and taxes."
+    ]
   }
 }
