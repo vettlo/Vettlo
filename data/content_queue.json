@@ -331,7 +331,10 @@
    "slug": "best-bot-management-software",
    "department": "IT & security",
    "note": "Bot detection and bot management (incl. AI agent traffic): Cloudflare Bot Management, DataDome, HUMAN Security, Fingerprint, Arkose Labs, Kasada; head terms 'bot management software' and 'bot detection software'. Switchfrog asked to be reviewed; score it on the same criteria like any other tool.",
-   "status": "todo"
+   "status": "done",
+   "date": "2026-12-31",
+   "url": "/tools/best-bot-management-software/",
+   "note_result": "Switchfrog, named in the queue note, could not be found on the web (no official site or pricing page), so it was not scored."
   },
   {
    "type": "category",

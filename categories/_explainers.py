@@ -136,6 +136,14 @@ EXPLAIN = {
                      ("Status pages", "Public or internal pages that tell customers and colleagues what is down and when it is fixed."),
                      ("Postmortems", "Timelines, action items and retrospective templates, increasingly drafted with AI.")],
     },
+    "best-bot-management-software": {
+        "what": "Bot management software decides, request by request or session by session, whether a visitor to a website, app or API is a person, a good bot such as a search engine or approved AI agent, or unwanted automation, and then allows, challenges, rate-limits or blocks it. It uses signals a plain firewall rule can't see, such as browser and device fingerprints, behavior across a session and reputation shared across many sites.",
+        "features": [("Bot detection and scoring", "Fingerprinting, behavioral analysis and machine learning that label each request or session as human, verified bot or likely automated."),
+                     ("Good-bot and AI agent policies", "Allow lists for search engines and monitoring, plus rules for AI crawlers and agents: block, allow, verify or charge."),
+                     ("Graduated responses", "Block, rate-limit, serve a challenge or CAPTCHA, or apply silent controls, chosen per path or endpoint."),
+                     ("Edge and API deployment", "Runs at the CDN or load balancer, in a cloud firewall, or through web and mobile SDKs that protect APIs."),
+                     ("Attack analytics", "Dashboards of bot traffic by type, path and source, with logs for investigating credential stuffing, scraping and fake sign-ups.")],
+    },
     "best-mdm-software": {
         "what": "MDM (mobile device management) software is how IT teams enroll, configure, secure and retire the laptops, phones and tablets people use for work. Using each operating system's built-in management framework, and sometimes an installed agent, admins push settings and apps, enforce passcodes and encryption, schedule updates and lock or wipe a device remotely. Tools that also manage Windows, macOS and Linux computers are often sold as unified endpoint management (UEM).",
         "features": [("Zero-touch enrollment", "New devices enroll themselves on first boot through Apple Business Manager, Windows Autopilot or Android zero-touch."),

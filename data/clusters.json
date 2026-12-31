@@ -1713,6 +1713,77 @@
      "priority": null
     }
    ]
+  },
+  {
+   "pillar": "best-bot-management-software",
+   "dept": "IT & security",
+   "why": "New pillar (Dec 31, 2026); no Search Console data yet. Adds bot and AI crawler protection to the IT & security department next to password managers, MDM, ITSM and incident management.",
+   "articles": [
+    {
+     "slug": "what-is-bot-management",
+     "type": "explainer",
+     "title": "What Is Bot Management? How Bot Detection Works",
+     "intent": "what is bot management",
+     "angle": "Definition; good bots, bad bots and AI agents; detection methods (fingerprinting, behavior, reputation, signed agents); responses (block, challenge, rate-limit, silent); how it differs from a WAF and a CAPTCHA, with plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/what-is-bot-management/",
+     "target_keyword": "what is bot management",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "bot-protection-cost",
+     "type": "pricing",
+     "title": "How Much Does Bot Protection Cost?",
+     "intent": "bot protection cost",
+     "angle": "Pricing models (flat plan per domain, per million requests, request-volume tiers, quote-only) and monthly cost at 5, 50 and 250 million requests computed from category data; AWS WAF's Feb 1, 2027 pricing change; what drives enterprise quotes.",
+     "status": "todo",
+     "url": "/guides/bot-protection-cost/",
+     "target_keyword": "bot protection cost",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "how-to-block-ai-crawlers",
+     "type": "how-to",
+     "title": "How to Block AI Crawlers (and Allow the Ones You Want)",
+     "intent": "how to block ai crawlers",
+     "angle": "Step-by-step: robots.txt user agents, server or CDN rules, verified-bot and signed-agent allow lists, measuring crawler traffic before and after; facts on crawler user agents only from each AI company's official documentation fetched the same day.",
+     "status": "todo",
+     "url": "/guides/how-to-block-ai-crawlers/",
+     "target_keyword": "how to block ai crawlers",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    },
+    {
+     "slug": "how-to-choose-a-bot-management-solution",
+     "type": "buying",
+     "title": "How to Choose a Bot Management Solution: RFP Questions and Proof of Concept",
+     "intent": "how to choose a bot management solution",
+     "angle": "Buying guide: mapping attack types to tools, monitor-mode proof of concept, metrics to compare (challenge rate, false positives, latency), deployment fit with your CDN, contract and request-volume terms; plan facts from the pillar.",
+     "status": "todo",
+     "url": "/guides/how-to-choose-a-bot-management-solution/",
+     "target_keyword": "how to choose a bot management solution",
+     "bing_3m": null,
+     "bing_us_3m": null,
+     "google_us_range": null,
+     "google_us_est": null,
+     "kd": null,
+     "priority": null
+    }
+   ]
   }
  ]
 }

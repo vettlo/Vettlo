@@ -773,5 +773,10 @@
     "updated": "2026-12-31",
     "checked": "2026-12-31",
     "note": "Added plan detail from Freshservice's pricing page: Starter, Growth and Pro at $19, $49 and $99 per agent billed annually, which plan adds the service catalog, SLAs, change management and AI, support-portal limits, asset-pack pricing, and yearly costs for 10 and 25 agents."
+  },
+  "/tools/best-bot-management-software/": {
+    "updated": "2026-12-31",
+    "checked": "2026-12-31",
+    "note": "First published: seven bot management tools compared, with plan prices, request allowances and bot and AI crawler features taken from each vendor's own pricing, product and documentation pages, and G2 ratings checked on Dec 31, 2026."
   }
 }

@@ -19,6 +19,7 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Best Greenhouse Alternatives](https://vettlo.com/tools/best-greenhouse-alternatives/): Five ATS tools with published prices, free trials or a better fit for smaller teams.
 - [Best B2B Contact Data Providers](https://vettlo.com/tools/best-b2b-data-providers/): Six providers compared on coverage, phone data and how credits work.
 - [Best ZoomInfo Alternatives](https://vettlo.com/tools/best-zoominfo-alternatives/): Five providers with published pricing or better mobile data.
+- [Best Bot Management Software](https://vettlo.com/tools/best-bot-management-software/): Seven bot and AI crawler protection tools compared on detection, deployment and published price.
 - [Best Business Intelligence Tools](https://vettlo.com/tools/best-business-intelligence-tools/): Seven BI tools compared on per-user and capacity pricing, free versions and governance.
 - [Best Tableau Alternatives](https://vettlo.com/tools/best-tableau-alternatives/): Five BI tools that cost less than Tableau, price by data or are free to start.
 - [Best CI/CD Tools](https://vettlo.com/tools/best-ci-cd-tools/): Seven CI/CD tools compared on free minutes, runners and real cost.
@@ -142,6 +143,12 @@ Scores are editorial only and based on published, weighted criteria per category
 - [Cognism Review](https://vettlo.com/tools/cognism-review/): Cognism's pricing, pros, cons and score, from our B2B contact data providers ranking.
 - [Kaspr Review](https://vettlo.com/tools/kaspr-review/): Kaspr's pricing, pros, cons and score, from our B2B contact data providers ranking.
 - [UpLead Review](https://vettlo.com/tools/uplead-review/): UpLead's pricing, pros, cons and score, from our B2B contact data providers ranking.
+- [DataDome Review](https://vettlo.com/tools/datadome-review/): DataDome's pricing, pros, cons and score, from our bot management tools ranking.
+- [Cloudflare Bot Management Review](https://vettlo.com/tools/cloudflare-bot-management-review/): Cloudflare Bot Management's pricing, pros, cons and score, from our bot management tools ranking.
+- [AWS WAF Bot Control Review](https://vettlo.com/tools/aws-waf-bot-control-review/): AWS WAF Bot Control's pricing, pros, cons and score, from our bot management tools ranking.
+- [HUMAN Sightline Cyberfraud Defense Review](https://vettlo.com/tools/human-sightline-cyberfraud-defense-review/): HUMAN Sightline Cyberfraud Defense's pricing, pros, cons and score, from our bot management tools ranking.
+- [Kasada Review](https://vettlo.com/tools/kasada-review/): Kasada's pricing, pros, cons and score, from our bot management tools ranking.
+- [Arkose Labs Review](https://vettlo.com/tools/arkose-labs-review/): Arkose Labs's pricing, pros, cons and score, from our bot management tools ranking.
 - [Microsoft Power BI Review](https://vettlo.com/tools/microsoft-power-bi-review/): Microsoft Power BI's pricing, pros, cons and score, from our business intelligence tools ranking.
 - [Tableau Review](https://vettlo.com/tools/tableau-review/): Tableau's pricing, pros, cons and score, from our business intelligence tools ranking.
 - [Qlik Cloud Analytics Review](https://vettlo.com/tools/qlik-cloud-analytics-review/): Qlik Cloud Analytics's pricing, pros, cons and score, from our business intelligence tools ranking.

@@ -46,6 +46,7 @@ PILLAR_HEADS = {
     "/tools/best-ai-customer-service-agents/": ["ai customer service agent", "ai customer service software", "ai customer service", "ai agent for customer service", "ai customer support agent", "ai customer support software"],
     "/tools/best-mdm-software/": ["mdm", "mdm software", "mobile device management", "mobile device management software", "mdm solution", "mdm tools", "best mobile device management software"],
     "/tools/best-workflow-automation-software/": ["workflow automation software", "workflow automation tools", "workflow automation", "workflow automation platform", "no code automation tools"],
+    "/tools/best-bot-management-software/": ["bot management software", "bot detection software", "bot management", "bot protection", "bot protection software", "bot management solution", "bot mitigation software"],
     "/tools/best-incident-management-software/": ["incident management software", "incident management tools", "incident response software", "on call software"],
 }
 STOP = {"the", "a", "an", "for", "of", "to", "and", "is", "are", "do", "does", "your", "in", "on", "with", "2026", "best", "software", "tool", "tools", "app"}
