@@ -5,9 +5,9 @@
     "note": "Added Airscale's new native Salesforce and Pipedrive integrations (checked on Airscale's integration pages) and raised its integrations score from 4 to 4.5."
   },
   "/tools/best-incident-management-software/": {
-    "updated": "2026-12-09",
-    "checked": "2026-11-19",
-    "note": "Added ITOC360, scored on the same six criteria from its pricing and product pages (checked Dec 9, 2026), so the list now compares seven tools."
+    "updated": "2026-12-31",
+    "checked": "2026-12-31",
+    "note": "Re-checked all seven vendor pricing pages and G2 on Dec 31, 2026: list prices are unchanged. PagerDuty now lists 800+ integrations and 10 seats on its $2,800-a-year Starter platform plan, ilert Pro includes 250 AI credits a month, Better Stack's responder license lists AI post-mortems, and G2 counts were refreshed (PagerDuty 983 to 1,016, Rootly 211 to 229)."
   },
   "/tools/firehydrant-review/": {
     "updated": "2026-12-02",
@@ -155,9 +155,9 @@
     "note": "Re-verified Asana and monday.com prices, the 3-seat minimum, automation caps (250 on Standard, 25,000 on Pro) and trials on Dec 19, 2026: no changes. G2 review counts refreshed."
   },
   "/compare/zendesk-vs-freshdesk/": {
-    "updated": "2026-11-19",
-    "checked": "2026-11-19",
-    "note": "Re-verified Zendesk ($19/$55/$115 annual, $25/$69/$149 monthly, 5-10 AI resolutions per agent, $1.50-$2.00 extra) and Freshdesk ($19 Growth, $55 Pro, 500 AI agent sessions, $29 Copilot add-on, 14-day Enterprise trial) on vendor pricing pages (no changes) and refreshed G2 review counts (ratings unchanged; Zendesk 7,123 to 7,129, Freshdesk 3,977 to 4,014)."
+    "updated": "2026-12-31",
+    "checked": "2026-12-31",
+    "note": "Re-checked Zendesk and Freshdesk pricing pages on Dec 31, 2026: plan prices are unchanged ($19, $55 and $115 vs $19, $55 and $89 a seat, billed annually). Zendesk now lists Copilot as a $50 per agent add-on, and G2 counts were refreshed (Zendesk 7,153 to 7,180, Freshdesk 4,089 to 4,097)."
   },
   "/compare/gong-vs-avoma/": {
     "updated": "2026-12-05",
@@ -460,9 +460,9 @@
     "note": "Re-verified both pricing pages on Dec 26, 2026: regular prices, client caps, user limits and FreshBooks' 80%-off-for-3-months offer are unchanged. The comparison now also shows QuickBooks Free, listed on QuickBooks' pricing page at $0 (1 user, 2 invoices a month, 1 bank account, no accountant access). G2 ratings unchanged."
   },
   "/tools/best-social-media-management-tools/": {
-    "updated": "2026-12-10",
+    "updated": "2026-12-31",
     "checked": "2026-12-10",
-    "note": "First published: seven social media management tools compared, with prices and plan limits taken from each vendor's pricing page and G2 ratings checked on Dec 10, 2026."
+    "note": "Corrected SocialPilot's yearly-billed prices to match its pricing page: Essentials is $25.50 a month (not $25) and Standard $42.50 (not $42)."
   },
   "/tools/best-applicant-tracking-systems/": {
     "updated": "2026-12-11",
@@ -763,5 +763,15 @@
     "updated": "2026-12-30",
     "checked": "2026-12-30",
     "note": "Added plan detail from Sprout Social's pricing page: Essentials to Advanced at $79 to $399 a seat, profile and brand-keyword limits per plan, Trellis AI credits and Trellis Plus prices, which plan adds the inbox, approvals, the API and helpdesk integrations, and yearly costs for 3 and 5 seats."
+  },
+  "/tools/socialpilot-review/": {
+    "updated": "2026-12-31",
+    "checked": "2026-12-31",
+    "note": "Added plan detail from SocialPilot's pricing page: Essentials to Ultimate at $25.50 to $170 a month billed yearly ($30 to $200 monthly), account, user, client-seat and AI-credit limits per plan, add-on prices, which plan adds the inbox, approvals and client tools, and yearly costs."
+  },
+  "/tools/freshservice-review/": {
+    "updated": "2026-12-31",
+    "checked": "2026-12-31",
+    "note": "Added plan detail from Freshservice's pricing page: Starter, Growth and Pro at $19, $49 and $99 per agent billed annually, which plan adds the service catalog, SLAs, change management and AI, support-portal limits, asset-pack pricing, and yearly costs for 10 and 25 agents."
   }
 }

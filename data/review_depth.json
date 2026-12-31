@@ -7214,5 +7214,288 @@
       "Premium Analytics, Listening, Employee Advocacy and Professional Services are add-ons for Standard and up, priced through a demo or consultation; Influencer Marketing and NewsWhip need no Sprout plan.",
       "Yearly costs are computed from the per-seat prices on the pricing page and exclude add-ons and taxes."
     ]
+  },
+  "SocialPilot": {
+    "checked": "2026-12-31",
+    "source": [
+      "SocialPilot plans and pricing",
+      "https://www.socialpilot.co/plans"
+    ],
+    "plans": [
+      [
+        "Essentials",
+        "$25.50/month billed yearly, or $30 billed monthly",
+        "7 social accounts, 1 user, Smart Queue, content calendar, URL shortener, First Comment, UTM parameters, repeat posting, Canva, Slack and Zapier, 500 AI credits; no analytics, social inbox or approvals"
+      ],
+      [
+        "Standard",
+        "$42.50/month billed yearly, or $50 billed monthly",
+        "15 social accounts, 3 team members, Social Inbox with inbox automation, analytics, PDF and scheduled reports, post performance reporting, content and manager approval workflows, 1,000 AI credits"
+      ],
+      [
+        "Premium",
+        "$85/month billed yearly, or $100 billed monthly",
+        "25 social accounts, 6 team members, unlimited client seats, client management and client approval workflows, bulk scheduling and CSV upload, competitor, custom and white-label reports, watermarks, 5,000 AI credits"
+      ],
+      [
+        "Ultimate",
+        "$170/month billed yearly, or $200 billed monthly",
+        "50 social accounts, unlimited team members and client seats, Advanced White Label, migration assistance, a dedicated account manager, enforced 2FA, unlimited AI credits"
+      ],
+      [
+        "Enterprise",
+        "Contact Sales",
+        "Custom account and RSS limits, unlimited users, API access, SSO, dedicated onboarding, custom security requirements and 24x7 support"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Scheduling, calendar and Smart Queue",
+        "Essentials"
+      ],
+      [
+        "Canva, Slack and Zapier integrations",
+        "Essentials"
+      ],
+      [
+        "Social Inbox and inbox automation",
+        "Standard"
+      ],
+      [
+        "Analytics, PDF and scheduled reports",
+        "Standard"
+      ],
+      [
+        "Content and manager approval workflows",
+        "Standard"
+      ],
+      [
+        "Client management and client approval workflows",
+        "Premium"
+      ],
+      [
+        "Bulk scheduling and CSV upload",
+        "Premium"
+      ],
+      [
+        "Competitor, custom and white-label reports",
+        "Premium"
+      ],
+      [
+        "Advanced White Label and a dedicated account manager",
+        "Ultimate"
+      ],
+      [
+        "API access and SSO",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Essentials",
+        "Standard",
+        "Premium",
+        "Ultimate"
+      ],
+      "rows": [
+        [
+          "Social accounts",
+          "7",
+          "15",
+          "25",
+          "50"
+        ],
+        [
+          "Team members",
+          "1",
+          "3",
+          "6",
+          "Unlimited"
+        ],
+        [
+          "Client seats",
+          "0",
+          "0",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "RSS feed sources",
+          "5",
+          "10",
+          "15",
+          "20"
+        ],
+        [
+          "AI credits",
+          "500",
+          "1,000",
+          "5,000",
+          "Unlimited"
+        ],
+        [
+          "Extra social account",
+          "$4 a month",
+          "$4 a month",
+          "$4 a month",
+          "$4 a month"
+        ],
+        [
+          "Extra user",
+          "Not offered",
+          "$5 a month",
+          "$5 a month",
+          "Not needed (unlimited)"
+        ],
+        [
+          "Cost per year, billed yearly",
+          "$306",
+          "$510",
+          "$1,020",
+          "$2,040"
+        ],
+        [
+          "Cost per year, billed monthly",
+          "$360",
+          "$600",
+          "$1,200",
+          "$2,400"
+        ]
+      ]
+    },
+    "notes": [
+      "SocialPilot prices each plan as a flat monthly fee for the whole team, not per user; yearly billing saves about 15%.",
+      "The 14-day free trial needs no credit card. There are no contracts, and plans can be paused, cancelled or switched at any time.",
+      "A team of 5 on Standard pays $42.50 plus two extra users at $5 each, or $52.50 a month billed yearly before taxes; Premium already includes 6 team members for $85.",
+      "SocialPilot also sells India-only Standard and Premium plans in rupees with different account and user limits; the figures above are its global USD plans.",
+      "Support is 24x5 on every plan except Enterprise, which gets 24x7. Yearly costs are computed from the listed monthly prices and exclude taxes."
+    ]
+  },
+  "Freshservice": {
+    "checked": "2026-12-31",
+    "source": [
+      "Freshservice ITSM pricing",
+      "https://www.freshworks.com/freshservice/pricing/"
+    ],
+    "plans": [
+      [
+        "Starter",
+        "$19 per agent/month, billed annually",
+        "Incident, knowledge and task management, 1 support portal, email, phone, chat and widget channels, ServiceBot in Microsoft Teams and Slack, occasional agents and CSAT surveys"
+      ],
+      [
+        "Growth",
+        "$49 per agent/month, billed annually",
+        "Everything in Starter plus service catalog, SLA management, on-call management, cloud management and MSP mode"
+      ],
+      [
+        "Pro",
+        "$99 per agent/month, billed annually",
+        "Everything in Growth plus problem, change, release, major incident and workload management, intelligent routing by availability and load, employee journeys and up to 50 support portals"
+      ],
+      [
+        "Enterprise",
+        "Custom pricing (contact sales)",
+        "Everything in Pro plus sandbox, audit logs, experience level agreements (XLAs), Freddy AI Agent (Classic) and Freddy AI Insights"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Incident, knowledge and task management",
+        "Starter"
+      ],
+      [
+        "ServiceBot in Microsoft Teams and Slack",
+        "Starter"
+      ],
+      [
+        "Service catalog",
+        "Growth"
+      ],
+      [
+        "SLA management",
+        "Growth"
+      ],
+      [
+        "On-call management",
+        "Growth"
+      ],
+      [
+        "Problem, change and release management",
+        "Pro"
+      ],
+      [
+        "Major incident management",
+        "Pro"
+      ],
+      [
+        "Intelligent routing (availability and load)",
+        "Pro"
+      ],
+      [
+        "Freddy AI Copilot ($29 per agent add-on)",
+        "Pro"
+      ],
+      [
+        "Sandbox, audit logs and XLAs",
+        "Enterprise"
+      ],
+      [
+        "Freddy AI Agent (Classic) and AI Insights",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Starter",
+        "Growth",
+        "Pro",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Support portals",
+          "1",
+          "1",
+          "Up to 50",
+          "Up to 50"
+        ],
+        [
+          "Freddy AI Copilot",
+          "Not offered",
+          "Not offered",
+          "$29 per agent a month",
+          "$29 per agent a month"
+        ],
+        [
+          "10 agents, per year",
+          "$2,280",
+          "$5,880",
+          "$11,880",
+          "Custom"
+        ],
+        [
+          "25 agents, per year",
+          "$5,700",
+          "$14,700",
+          "$29,700",
+          "Custom"
+        ],
+        [
+          "10 agents with Copilot, per year",
+          "Not offered",
+          "Not offered",
+          "$15,360",
+          "Custom"
+        ]
+      ]
+    },
+    "notes": [
+      "The pricing page shows annual billing only; it lists no monthly prices or minimum number of agents.",
+      "The 14-day free trial gives unrestricted access to all features, after which you choose a paid plan.",
+      "IT asset management is licensed in Asset Units sold in packs of 500, and Freshworks' ITAM pricing page says it starts at $125 a month per 500 Asset Units. A server, VM or network device uses 4 units; a desktop, mobile device or SaaS user uses 1.",
+      "The ITAM tiers (Growth, Pro, Enterprise) add discovery, CMDB and hardware asset management, then software and SaaS asset management on Pro, and service discovery and dependency mapping on Enterprise.",
+      "Yearly costs are computed from the per-agent annual prices and exclude asset packs, add-ons and taxes."
+    ]
   }
 }
