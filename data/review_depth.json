@@ -7497,5 +7497,312 @@
       "The ITAM tiers (Growth, Pro, Enterprise) add discovery, CMDB and hardware asset management, then software and SaaS asset management on Pro, and service discovery and dependency mapping on Enterprise.",
       "Yearly costs are computed from the per-agent annual prices and exclude asset packs, add-ons and taxes."
     ]
+  },
+  "DataDome": {
+    "checked": "2027-01-01",
+    "source": [
+      "DataDome pricing",
+      "https://datadome.co/pricing/"
+    ],
+    "plans": [
+      [
+        "Essentials",
+        "$3,830/month",
+        "Under 100 million requests a month; protection for websites and web APIs; Agent Trust; general AI detection model; 7 days of historical data; email support during business hours; pre-built integrations"
+      ],
+      [
+        "Advanced",
+        "$8,670/month",
+        "Under 200 million requests a month; everything in Essentials plus protection for mobile apps, mobile APIs and machine-to-machine APIs, an endpoint-specific AI detection model, AI crawler and agent monetization, 15 days of data, email and phone support in business hours and a named team"
+      ],
+      [
+        "Premium",
+        "$10,160/month",
+        "Under 300 million requests a month; everything in Advanced plus protection for agentic endpoints such as MCP servers, 30 days of data, 24/7 support with a dedicated Slack channel, a guaranteed 99.9% uptime SLA, audit trails, SSO, custom integrations, monthly assessments and quarterly business reviews"
+      ],
+      [
+        "Enterprise",
+        "Starting at $13,270/month",
+        "Over 300 million requests a month; everything in Premium plus customizable AI detection models, advanced rate limiting, access to Premium SOC services and monthly business reviews"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Website and web API protection",
+        "Essentials"
+      ],
+      [
+        "Agent Trust (AI agent risk scoring)",
+        "Essentials"
+      ],
+      [
+        "Mobile app, mobile API and machine-to-machine API protection",
+        "Advanced"
+      ],
+      [
+        "Endpoint-specific AI detection model",
+        "Advanced"
+      ],
+      [
+        "AI crawler and agent monetization",
+        "Advanced"
+      ],
+      [
+        "Named support team",
+        "Advanced"
+      ],
+      [
+        "Protection for agentic endpoints (e.g. MCP)",
+        "Premium"
+      ],
+      [
+        "24/7 support and a dedicated Slack channel",
+        "Premium"
+      ],
+      [
+        "SSO and audit trails",
+        "Premium"
+      ],
+      [
+        "Guaranteed 99.9% uptime SLA",
+        "Premium"
+      ],
+      [
+        "Customizable AI detection models and advanced rate limiting",
+        "Enterprise"
+      ],
+      [
+        "Premium SOC services",
+        "Enterprise"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Essentials",
+        "Advanced",
+        "Premium",
+        "Enterprise"
+      ],
+      "rows": [
+        [
+          "Requests per month",
+          "Under 100 million",
+          "Under 200 million",
+          "Under 300 million",
+          "Over 300 million"
+        ],
+        [
+          "Historical data",
+          "7 days",
+          "15 days",
+          "30 days",
+          "30 days"
+        ],
+        [
+          "AI detection model",
+          "General",
+          "General and endpoint-specific",
+          "General and endpoint-specific",
+          "General, endpoint-specific and customizable"
+        ],
+        [
+          "Technical support",
+          "Email, business hours",
+          "Email and phone, business hours",
+          "Email, phone and Slack, 24/7",
+          "24/7"
+        ],
+        [
+          "Uptime",
+          "99.9% minimum",
+          "99.9% minimum",
+          "99.9% SLA guaranteed",
+          "99.9% SLA guaranteed"
+        ],
+        [
+          "Integrations",
+          "Pre-built",
+          "Pre-built",
+          "Pre-built and custom",
+          "Pre-built and custom"
+        ],
+        [
+          "Monthly active users",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited",
+          "Unlimited"
+        ],
+        [
+          "DataDome points of presence",
+          "35+",
+          "35+",
+          "35+",
+          "35+"
+        ],
+        [
+          "List price for 12 months",
+          "$45,960",
+          "$104,040",
+          "$121,920",
+          "From $159,240"
+        ]
+      ]
+    },
+    "notes": [
+      "The pricing page shows monthly prices in US dollars and doesn't say whether plans are billed monthly or annually, or list a contract length or overage rate.",
+      "No free trial is listed: every plan offers a demo, and the site header links to a free site test.",
+      "Account Protect is priced separately by event volume per month; DDoS Protect and Ad Protect are priced by request volume (requests per second) per month.",
+      "12-month figures are the monthly list price multiplied by 12 and exclude add-ons and taxes.",
+      "Moving from Advanced to Premium adds $1,490 a month (about 17%) for 100 million more requests, 24/7 support, SSO and an SLA."
+    ]
+  },
+  "Cloudflare Bot Management": {
+    "checked": "2027-01-01",
+    "source": [
+      "Cloudflare plans",
+      "https://www.cloudflare.com/plans/"
+    ],
+    "plans": [
+      [
+        "Free",
+        "$0/month",
+        "Bot Fight Mode: a computationally expensive challenge for simple bots from cloud hosting providers and headless browsers, applied across the whole domain; Block AI bots, AI Labyrinth and managed robots.txt; unmetered DDoS protection and the Free Managed Ruleset"
+      ],
+      [
+        "Pro",
+        "$20/month billed annually, or $25 billed monthly",
+        "Super Bot Fight Mode: allow, block or challenge definitely automated traffic and verified bots, static resource protection, Optimize for WordPress, JavaScript detections and a limited Bot Report"
+      ],
+      [
+        "Business",
+        "$200/month billed annually, or $250 billed monthly",
+        "Super Bot Fight Mode that also catches many sophisticated bots and covers likely automated traffic, a dedicated Bot Analytics tool in Security Analytics, a 100% uptime SLA and PCI DSS 4.0 compliance"
+      ],
+      [
+        "Contract (Bot Management for Enterprise)",
+        "Custom, billed annually",
+        "Bot Management added by the account team: per-request bot score, JA3/JA4 fingerprints, bot tags and detection IDs for custom rules by path, IP address and more, domain-specific anomaly detection, Precursor and Turnstile Enterprise"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Bot Fight Mode",
+        "Free"
+      ],
+      [
+        "Block AI bots, AI Labyrinth and managed robots.txt",
+        "Free"
+      ],
+      [
+        "Allow, block or challenge definitely automated traffic",
+        "Pro"
+      ],
+      [
+        "Allow or block verified bots",
+        "Pro"
+      ],
+      [
+        "Static resource protection and Optimize for WordPress",
+        "Pro"
+      ],
+      [
+        "JavaScript detections",
+        "Pro"
+      ],
+      [
+        "Likely automated traffic and many sophisticated bots",
+        "Business"
+      ],
+      [
+        "Bot Analytics in Security Analytics",
+        "Business"
+      ],
+      [
+        "100% uptime SLA",
+        "Business"
+      ],
+      [
+        "Bot score, JA3/JA4 fingerprints and detection IDs in custom rules",
+        "Contract (Bot Management for Enterprise)"
+      ],
+      [
+        "Turnstile Enterprise",
+        "Contract (Bot Management for Enterprise)"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Free",
+        "Pro",
+        "Business",
+        "Contract"
+      ],
+      "rows": [
+        [
+          "Bot product",
+          "Bot Fight Mode",
+          "Super Bot Fight Mode",
+          "Super Bot Fight Mode",
+          "Bot Management"
+        ],
+        [
+          "Bots detected",
+          "Simple bots from cloud providers and headless browsers",
+          "Simple bots and headless browsers",
+          "Simple bots, headless browsers and many sophisticated bots",
+          "Simple and sophisticated bots, headless browsers and domain-specific anomalies"
+        ],
+        [
+          "Your choice of action",
+          "No (challenge only)",
+          "Allow, block or challenge",
+          "Allow, block or challenge",
+          "Block or several challenge types"
+        ],
+        [
+          "Likely automated traffic",
+          "Not available",
+          "Not available",
+          "Included",
+          "Included"
+        ],
+        [
+          "Bot analytics",
+          "None listed",
+          "Limited Bot Report",
+          "Bot Analytics in Security Analytics",
+          "Bot Analytics in Security Analytics"
+        ],
+        [
+          "Scope",
+          "Whole domain",
+          "Whole domain",
+          "Whole domain",
+          "By path, IP address and more"
+        ],
+        [
+          "Uptime SLA",
+          "None listed",
+          "None listed",
+          "100%",
+          "100%, with 10x (Standard) or 25x (Premium) service credits"
+        ],
+        [
+          "Cost for 12 months",
+          "$0",
+          "$240 billed annually ($300 monthly)",
+          "$2,400 billed annually ($3,000 monthly)",
+          "Custom"
+        ]
+      ]
+    },
+    "notes": [
+      "Prices are per domain (zone); your DNS or traffic has to run through Cloudflare for any bot protection to apply.",
+      "Feature details by plan come from Cloudflare's bot solutions documentation (developers.cloudflare.com/bots/plans/); the plans page itself lists prices, DDoS, WAF and SLA rows but no bot rows.",
+      "Super Bot Fight Mode is also used by Enterprise zones without the Bot Management add-on; when Bot Management is enabled, Cloudflare replaces Bot Fight Mode and Super Bot Fight Mode on that zone.",
+      "Cloudflare's documentation marks AI Labyrinth as beta.",
+      "Bot Management for Enterprise has no published price and is enabled by Cloudflare's account team."
+    ]
   }
 }
