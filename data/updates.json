@@ -575,9 +575,9 @@
     "note": "Added GitHub Actions' included compute, minutes and storage per plan, per-minute runner rates, a worked cost example for a 10-person team and the postponed self-hosted charge, from GitHub's own billing docs and pricing page."
   },
   "/tools/best-seo-tools/": {
-    "updated": "2026-12-16",
-    "checked": "2026-11-26",
-    "note": "Ahrefs' pricing page (Dec 16) also lists a $29/mo Starter plan without published limits; Lite at $129/mo stays the entry plan we compare."
+    "updated": "2027-01-02",
+    "checked": "2027-01-02",
+    "note": "Re-verified Semrush, SE Ranking, Ahrefs, Serpstat and Ubersuggest on their pricing pages on Jan 2, 2027: no plan prices changed, and the expired November promotions were removed from the footnote. SE Ranking's G2 rating is now 4.7 from 1,686 reviews (was 4.8 from 1,495)."
   },
   "/tools/ahrefs-review/": {
     "updated": "2026-12-16",
@@ -715,9 +715,9 @@
     "note": "Added plan detail from Chargebee's pricing page: Flow's two rates ($0 + 0.80% or $99 + 0.65% of monthly invoicing volume), platform fees at $20K, $66K and $200K a month, Enterprise, CPQ, RevRec and Growth plans, usage-event limits and which integrations cost extra."
   },
   "/tools/best-webinar-software/": {
-    "updated": "2026-12-27",
-    "checked": "2026-11-23",
-    "note": "Webex Webinars' pricing page now lists Salesforce, Eloqua and other CRM integrations on its 1,000-attendee license, so the con saying CRM integrations weren't listed is replaced."
+    "updated": "2027-01-02",
+    "checked": "2027-01-02",
+    "note": "Re-verified Zoom Webinars, Livestorm, Webex Webinars, WebinarJam and Demio on their pricing pages on Jan 2, 2027: no plan prices changed, and Webex still shows its 1,000-attendee license at $675 a year (75% off $2,700). Updated G2 review counts for Zoom (413) and Livestorm (1,755)."
   },
   "/tools/zoominfo-review/": {
     "updated": "2026-12-28",
@@ -788,5 +788,15 @@
     "updated": "2027-01-01",
     "checked": "2027-01-01",
     "note": "Added plan detail from Cloudflare's plans page and bot documentation: what Bot Fight Mode (Free), Super Bot Fight Mode (Pro $20 and Business $200 a month billed annually) and Enterprise Bot Management each detect, which plan adds likely-automated traffic, Bot Analytics and bot scores, and 12-month costs."
+  },
+  "/tools/aws-waf-bot-control-review/": {
+    "updated": "2027-01-02",
+    "checked": "2027-01-02",
+    "note": "Added plan detail from the AWS WAF pricing page: common and targeted Bot Control fees through Jan 31, 2027 and under the new per-resource model from Feb 1, 2027, what each level detects, and monthly costs at 10, 50 and 100 million requests."
+  },
+  "/tools/microsoft-power-automate-review/": {
+    "updated": "2027-01-02",
+    "checked": "2027-01-02",
+    "note": "Added plan detail from Microsoft's Power Automate pricing page: Premium ($15 per user), Process ($150 per bot) and Hosted Process ($215 per bot) a month paid yearly, the $5,000 Process Mining add-on, which plan adds unattended RPA, and daily request limits per license."
   }
 }

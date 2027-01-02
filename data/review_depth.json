@@ -7804,5 +7804,297 @@
       "Cloudflare's documentation marks AI Labyrinth as beta.",
       "Bot Management for Enterprise has no published price and is enabled by Cloudflare's account team."
     ]
+  },
+  "AWS WAF Bot Control": {
+    "checked": "2027-01-02",
+    "source": [
+      "AWS WAF pricing",
+      "https://aws.amazon.com/waf/pricing/"
+    ],
+    "plans": [
+      [
+        "Bot Control common (through Jan 31, 2027)",
+        "$10.00/month per web ACL + $1.00 per million requests (first 10 million a month free)",
+        "Managed rule group that labels self-identifying bots such as scrapers, search engines and automated browsers from static request data, verifies bots by IP address and Web Bot Authentication signatures, and blocks unverified bots; real-time, request-level bot visibility. AWS WAF fees are extra: $5.00 per web ACL a month, $1.00 per rule or rule group a month and $0.60 per million requests"
+      ],
+      [
+        "Bot Control targeted (through Jan 31, 2027)",
+        "$10.00/month per web ACL (includes common) + $10.00 per million requests (first 1 million a month free)",
+        "Everything in common plus browser interrogation, fingerprinting, behavior heuristics, token checks, session-volume rules and machine-learning rules for coordinated activity, answered with rate limiting, CAPTCHA ($0.40 per 1,000 attempts) or silent challenges ($0.40 per million)"
+      ],
+      [
+        "Bot Control common (from Feb 1, 2027)",
+        "No Bot Control fee; AWS WAF charges $0.01/hour per protected resource (about $7.30 a month) + $0.60 per million requests",
+        "Common protections become part of AWS WAF's non-premium managed rules, alongside unlimited web ACLs and rules, CAPTCHA, Challenge and up to 2,500 WCUs per web ACL"
+      ],
+      [
+        "Bot Control targeted (from Feb 1, 2027)",
+        "$5.00 per million premium requests on top of the base fees; no subscription",
+        "Targeted protections become a premium rule group; each request is charged the premium fee once, however many premium rule groups (targeted bots, Fraud Control, API or AI Security) inspect it"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Labels for self-identifying bots (scrapers, search engines, automated browsers)",
+        "Common"
+      ],
+      [
+        "Bot verification by IP address, automatic behind CloudFront",
+        "Common"
+      ],
+      [
+        "Web Bot Authentication labels for signed AI agents",
+        "Common"
+      ],
+      [
+        "Category rule that blocks verified and unverified AI bots (CategoryAI)",
+        "Common"
+      ],
+      [
+        "Real-time, request-level bot visibility",
+        "Common"
+      ],
+      [
+        "Challenge-token checks (TGT_TokenAbsent, TGT_VolumetricIpTokenAbsent)",
+        "Targeted"
+      ],
+      [
+        "Browser inconsistency and automation-extension signals",
+        "Targeted"
+      ],
+      [
+        "Bot confidence labels (low, medium, high)",
+        "Targeted (rule group version 8.0+)"
+      ],
+      [
+        "Token reuse across IPs, countries and ASNs",
+        "Targeted"
+      ],
+      [
+        "Machine-learning rules for coordinated, distributed activity",
+        "Targeted (on by default, can be turned off)"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Common, to Jan 31, 2027",
+        "Targeted, to Jan 31, 2027",
+        "Common, from Feb 1, 2027",
+        "Targeted, from Feb 1, 2027"
+      ],
+      "rows": [
+        [
+          "Bot Control subscription",
+          "$10 per web ACL a month",
+          "$10 per web ACL a month",
+          "None",
+          "None"
+        ],
+        [
+          "Bot Control request fee",
+          "$1 per million",
+          "$10 per million",
+          "None",
+          "$5 per million premium requests"
+        ],
+        [
+          "Free Bot Control requests a month",
+          "10 million",
+          "1 million",
+          "Not applicable",
+          "None listed"
+        ],
+        [
+          "AWS WAF base fees",
+          "$5 per web ACL a month, $1 per rule, $0.60 per million requests",
+          "$5 per web ACL a month, $1 per rule, $0.60 per million requests",
+          "$0.01 per protected resource an hour, $0.60 per million requests",
+          "$0.01 per protected resource an hour, $0.60 per million requests"
+        ],
+        [
+          "CAPTCHA and Challenge",
+          "$0.40 per 1,000 CAPTCHA attempts; $0.40 per million challenges",
+          "$0.40 per 1,000 CAPTCHA attempts; $0.40 per million challenges",
+          "Included",
+          "Included"
+        ],
+        [
+          "Web ACL capacity included",
+          "1,500 WCUs ($0.20 per million requests per extra 500)",
+          "1,500 WCUs ($0.20 per million requests per extra 500)",
+          "2,500 WCUs",
+          "2,500 WCUs"
+        ],
+        [
+          "Capacity the Bot Control rule group uses",
+          "50 WCUs",
+          "50 WCUs",
+          "50 WCUs",
+          "50 WCUs"
+        ],
+        [
+          "Monthly cost at 10 million requests (our calculation)",
+          "$21",
+          "$111",
+          "$13.30",
+          "$63.30"
+        ],
+        [
+          "Monthly cost at 50 million requests (our calculation)",
+          "$85",
+          "$535",
+          "$37.30",
+          "$287.30"
+        ],
+        [
+          "Monthly cost at 100 million requests (our calculation)",
+          "$165",
+          "$1,065",
+          "$67.30",
+          "$567.30"
+        ]
+      ]
+    },
+    "notes": [
+      "Our cost rows assume one web ACL on one protected resource with every request inspected by Bot Control, and leave out the $1-a-month rule and rule group fees of the current model. Example: 50 million targeted requests to Jan 31 = $5 web ACL + $30 requests + $10 subscription + 49 million x $10 = $535.",
+      "AWS's own examples for the new model: Bot Control common on 22 million requests costs $20.50 a month; targeted on 3 web ACLs and 35 million requests costs $217.90, or $77.90 if earlier rules handle 80% of traffic first.",
+      "From Feb 1, 2027, a web ACL attached to 10 resources counts as 10 protected resources; AWS says most customers will pay less, but those with many low-traffic resources may pay more.",
+      "Targeted rules act on requests without a valid challenge token: a client IP that sends 5 or more such requests in 5 minutes is challenged, and a token reused from more than 8 IPs, 3 countries or 3 ASNs in 5 minutes is blocked. Tokens come from AWS's application integration SDKs or from CAPTCHA and Challenge responses.",
+      "The machine-learning rules can take up to 24 hours to take effect while baselines are established.",
+      "Rule details come from the AWS WAF Developer Guide (docs.aws.amazon.com/waf/latest/developerguide/aws-managed-rule-groups-bot.html); Fraud Control account takeover and account creation protection are separate rule groups priced from $1,000 per million requests under the current model."
+    ]
+  },
+  "Microsoft Power Automate": {
+    "checked": "2027-01-02",
+    "source": [
+      "Power Automate pricing",
+      "https://www.microsoft.com/en-us/power-platform/products/power-automate/pricing"
+    ],
+    "plans": [
+      [
+        "Free trial",
+        "Free for 30 days",
+        "UI-based cloud flows with standard connectors, plus process and task mining"
+      ],
+      [
+        "Premium",
+        "$15.00 per user/month, paid yearly",
+        "Cloud flows with standard, premium and custom connectors, attended desktop flows (RPA), process and task mining with 50 MB of process mining storage per user, Dataverse capacity (250 MB database, 2 GB file) and managed environments"
+      ],
+      [
+        "Process",
+        "$150.00 per bot/month, paid yearly",
+        "Unattended desktop flows (RPA) and cloud flows with standard, premium and custom connectors; one bot runs one unattended flow at a time per machine; Dataverse 50 MB database and 200 MB file"
+      ],
+      [
+        "Hosted Process",
+        "$215.00 per bot/month, paid yearly",
+        "Everything in Process, running on a Microsoft-hosted virtual machine in Azure"
+      ],
+      [
+        "Process Mining add-on",
+        "$5,000.00 per tenant/month, paid yearly",
+        "Available only with Premium; 100 GB of process mining data storage plus Dataverse 2 GB database and 1 TB file"
+      ]
+    ],
+    "first_plan": [
+      [
+        "Cloud flows with standard connectors",
+        "Free trial"
+      ],
+      [
+        "Process and task mining",
+        "Free trial (Premium for paid use)"
+      ],
+      [
+        "Premium and custom connectors",
+        "Premium"
+      ],
+      [
+        "Attended desktop flows (RPA)",
+        "Premium"
+      ],
+      [
+        "Managed environments",
+        "Premium"
+      ],
+      [
+        "Unattended desktop flows (RPA)",
+        "Process"
+      ],
+      [
+        "Microsoft-hosted virtual machine for bots",
+        "Hosted Process"
+      ],
+      [
+        "100 GB of process mining storage per tenant",
+        "Process Mining add-on (with Premium)"
+      ]
+    ],
+    "limits": {
+      "cols": [
+        "Premium",
+        "Process",
+        "Hosted Process"
+      ],
+      "rows": [
+        [
+          "Price, paid yearly",
+          "$15 per user a month",
+          "$150 per bot a month",
+          "$215 per bot a month"
+        ],
+        [
+          "Cost for 12 months, one license",
+          "$180",
+          "$1,800",
+          "$2,580"
+        ],
+        [
+          "Desktop flows (RPA)",
+          "Attended",
+          "Unattended",
+          "Unattended, on a Microsoft-hosted VM"
+        ],
+        [
+          "Power Platform requests per 24 hours (official limit)",
+          "40,000 per user",
+          "250,000 per license",
+          "250,000 per license"
+        ],
+        [
+          "Requests per 24 hours during the transition period",
+          "200,000 per cloud flow",
+          "500,000 per license",
+          "500,000 per license"
+        ],
+        [
+          "Dataverse database capacity",
+          "250 MB",
+          "50 MB",
+          "50 MB"
+        ],
+        [
+          "Dataverse file capacity",
+          "2 GB",
+          "200 MB",
+          "200 MB"
+        ],
+        [
+          "Process mining storage",
+          "50 MB per user, up to 100 GB per tenant",
+          "Not listed",
+          "Not listed"
+        ]
+      ]
+    },
+    "notes": [
+      "Request limits come from Microsoft's Power Platform documentation (learn.microsoft.com/power-platform/admin/api-request-limits-allocations, updated Nov 11, 2026). The higher transition-period limits run until a phased rollout that starts in April 2027; after that the official limits apply. Microsoft 365 (Office 365) licenses get 6,000 requests per user per 24 hours.",
+      "A Process license is assigned to a cloud flow; one flow can stack up to 10 Process licenses (2,500,000 requests a day), and up to 25 solution-aware flows can share one. Any user or flow is also capped at 100,000 requests per 5 minutes.",
+      "A Power Platform requests add-on adds 50,000 requests per 24 hours to one user; the pricing page doesn't list its price.",
+      "Sample yearly costs at list price (our calculation): 10 Premium users = $1,800; 10 Premium users plus 1 Process bot = $3,600; 25 Premium users plus 2 Hosted Process bots = $9,660.",
+      "Copilot Studio is sold as a pre-purchase of Copilot Credit commit units (up to 20% savings up front) with pay-as-you-go when credits run out; it needs an Azure subscription, and the page shows no price.",
+      "The pricing page doesn't list pay-as-you-go run rates or AI Builder credit amounts per plan."
+    ]
   }
 }
